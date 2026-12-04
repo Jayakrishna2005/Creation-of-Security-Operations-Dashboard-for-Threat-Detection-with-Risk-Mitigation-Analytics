@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SentinelAI — Light Reveals Threats | AI-Assisted SOC Platform</title>
+  <meta name="description" content="See threats before they see you. SentinelAI unites security telemetry, Isolation Forest anomaly detection, and risk-ranked response for enterprise SOC teams."/>
+
+  <!-- Fonts: Space Grotesk (Display), Inter (Body), JetBrains Mono (Telemetry) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"/>
+
+  <!-- Landing Design System -->
+  <link rel="stylesheet" href="/landing.css"/>
+
+  <!-- React 18 + Babel + GSAP + ScrollTrigger + Lenis -->
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js" crossorigin></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" crossorigin></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" crossorigin></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" crossorigin></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div id="root">
+    <!-- Accessible No-JS Baseline Content -->
+    <main id="main-content" class="landing-main" style="padding: 96px 24px; max-width: 960px; margin: 0 auto;">
+      <h1>See threats before they see you.</h1>
+      <p style="margin-top: 16px; color: #B7C3D6;">
+        SentinelAI aggregates SIEM, firewall, and EDR telemetry, flags behavioral anomalies with Isolation Forest and Random Forest models, and focuses SOC analysts on the highest-risk threats first.
+      </p>
+      <p style="margin-top: 24px;">
+        <a href="/login" class="btn-primary">Launch Dashboard</a>
+      </p>
+    </main>
+  </div>
+
+  <!-- Landing Application -->
+  <script type="text/babel" src="/landingApp.js"></script>
+</body>
+</html>

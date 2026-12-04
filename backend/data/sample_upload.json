@@ -1,0 +1,38 @@
+[
+  {
+    "timestamp": "2026-11-16T14:02:10Z",
+    "source_ip": "103.21.244.9",
+    "destination_ip": "192.168.1.50",
+    "port": 443,
+    "protocol": "HTTPS",
+    "event": "SQL Injection attempt in query string",
+    "user": "anonymous",
+    "bytes": 4522,
+    "status": "blocked",
+    "signature": "ATT&CK-T1190"
+  },
+  {
+    "timestamp": "2026-11-16T14:02:30Z",
+    "source_ip": "192.168.1.50",
+    "destination_ip": "185.56.80.14",
+    "port": 443,
+    "protocol": "TLS",
+    "event": "LockBit 3.0 C2 Heartbeat Beacon",
+    "user": "svc_backup",
+    "bytes": 892,
+    "status": "detected",
+    "signature": "ATT&CK-T1071"
+  },
+  {
+    "timestamp": "2026-11-16T14:02:45Z",
+    "source_ip": "192.168.2.30",
+    "destination_ip": "185.56.80.14",
+    "port": 4444,
+    "protocol": "TCP",
+    "event": "Reverse shell connection established (nc)",
+    "user": "root",
+    "bytes": 128,
+    "status": "alert",
+    "signature": "ATT&CK-T1059"
+  }
+]

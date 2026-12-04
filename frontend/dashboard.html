@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SentinelAI — Analyst Console</title>
+  <meta name="description" content="SentinelAI Enterprise SOC Analyst Dashboard: Telemetry, MITRE ATT&CK, ML Detections, Risk Prioritization, and Executive Reporting."/>
+
+  <!-- Fonts: Space Grotesk, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet"/>
+
+  <!-- Dashboard Styles -->
+  <link rel="stylesheet" href="/dashboard.css"/>
+
+  <!-- React 18 + Babel + Chart.js (3D Three.js lazy-loaded only on Threat Map / Correlation Graph) -->
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js" crossorigin></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js" crossorigin></script>
+</head>
+<body>
+  <a class="skip-link" href="#dash-main">Skip to workspace</a>
+  <div id="root">
+    <div style="min-height:100vh;background:#070B14;color:#F4F7FB;display:grid;place-items:center;font-family:Inter,sans-serif;font-size:15px;">
+      Loading SentinelAI Analyst Console...
+    </div>
+  </div>
+  <script type="text/babel" src="/dashboardApp.js"></script>
+</body>
+</html>

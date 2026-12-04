@@ -1,0 +1,1201 @@
+event_id,timestamp,source_ip,destination_ip,source_port,destination_port,protocol,username,event_type,action,login_status,bytes_sent,bytes_received,asset_criticality,severity,attack_label
+EVT-10001,2026-11-16 08:00:25,192.168.1.73,10.0.0.17,62839,443,HTTPS,mchen,Network Flow,allow,Success,2220,24911,Tier 3,low,Normal Activity
+EVT-10002,2026-11-16 08:01:07,10.0.0.9,192.168.1.38,41833,8080,DNS,jdoe,Network Flow,allow,Success,6391,2043,Tier 1,low,Normal Activity
+EVT-10003,2026-11-16 08:01:22,194.26.135.11,192.168.1.50,59543,22,TCP,test,Failed Login Storm,blocked,Failure,315,252,Tier 1,high,Brute Force Indicator
+EVT-10004,2026-11-16 08:01:56,10.0.0.5,192.168.1.11,40275,445,HTTPS,svc_backup,Authentication,allow,Success,1113,10117,Tier 2,low,Normal Activity
+EVT-10005,2026-11-16 08:02:01,192.168.1.50,185.56.80.14,57782,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,38593765,4120,Tier 1,critical,Data Exfiltration Indicator
+EVT-10006,2026-11-16 08:02:17,192.168.1.23,192.168.1.48,45803,443,HTTPS,mchen,Network Flow,allow,Success,4618,17878,Tier 1,low,Normal Activity
+EVT-10007,2026-11-16 08:02:53,192.168.1.56,192.168.1.49,48460,80,UDP,jdoe,Network Flow,allow,Success,901,24483,Tier 2,low,Normal Activity
+EVT-10008,2026-11-16 08:03:32,45.142.212.33,192.168.1.50,55574,445,TCP,administrator,Failed Login Storm,blocked,Failure,255,235,Tier 1,high,Brute Force Indicator
+EVT-10009,2026-11-16 08:04:15,192.168.1.37,10.0.0.28,45950,445,HTTPS,svc_web,Authentication,allow,Success,5702,21795,Tier 2,low,Normal Activity
+EVT-10010,2026-11-16 08:04:53,192.168.1.41,138.164.77.207,34146,8080,UDP,asmith,Network Flow,allow,Success,258,2826,Tier 3,low,Normal Activity
+EVT-10011,2026-11-16 08:05:12,192.168.1.14,192.168.1.19,48365,53,DNS,asmith,Network Flow,allow,Success,4617,4835,Tier 3,low,Normal Activity
+EVT-10012,2026-11-16 08:05:53,192.168.1.41,192.168.1.62,45246,80,TCP,svc_web,Network Flow,allow,Success,3102,14379,Tier 2,low,Normal Activity
+EVT-10013,2026-11-16 08:06:01,89.248.163.78,10.0.0.1,31986,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1212,473,Tier 1,medium,Suspicious Login
+EVT-10014,2026-11-16 08:06:12,192.168.1.34,192.168.1.27,60416,443,HTTPS,rbrown,Network Flow,allow,Success,2246,2970,Tier 2,low,Normal Activity
+EVT-10015,2026-11-16 08:06:52,10.0.0.18,192.168.1.11,38880,443,UDP,svc_web,Network Flow,allow,Success,4178,16273,Tier 1,low,Normal Activity
+EVT-10016,2026-11-16 08:07:00,192.168.1.10,192.168.1.43,62587,53,DNS,rbrown,Network Flow,allow,Success,1468,6722,Tier 2,low,Normal Activity
+EVT-10017,2026-11-16 08:07:08,192.168.1.79,73.107.34.92,36514,80,DNS,mchen,Network Flow,allow,Success,665,17140,Tier 1,low,Normal Activity
+EVT-10018,2026-11-16 08:07:17,10.0.0.21,192.168.1.61,40624,8080,UDP,admin_local,Network Flow,allow,Success,5273,3186,Tier 2,low,Normal Activity
+EVT-10019,2026-11-16 08:07:58,192.168.1.43,73.107.34.92,48410,53,DNS,mchen,Network Flow,allow,Success,5702,21651,Tier 2,low,Normal Activity
+EVT-10020,2026-11-16 08:08:07,10.0.0.14,192.168.1.22,37569,8080,UDP,djohnson,Network Flow,allow,Success,1285,11936,Tier 1,low,Normal Activity
+EVT-10021,2026-11-16 08:08:35,192.168.1.66,10.0.0.25,52593,8080,TCP,djohnson,Network Flow,allow,Success,7832,22237,Tier 1,low,Normal Activity
+EVT-10022,2026-11-16 08:08:48,192.168.1.23,192.168.1.29,50616,53,UDP,svc_backup,Network Flow,allow,Success,1867,23027,Tier 3,low,Normal Activity
+EVT-10023,2026-11-16 08:09:25,192.168.1.16,124.30.228.60,50900,80,TCP,svc_backup,Network Flow,allow,Success,6517,4786,Tier 3,low,Normal Activity
+EVT-10024,2026-11-16 08:09:40,194.26.135.11,192.168.1.50,58379,22,TCP,root,Failed Login Storm,blocked,Failure,158,276,Tier 1,high,Brute Force Indicator
+EVT-10025,2026-11-16 08:09:54,192.168.1.57,192.168.1.28,60934,443,TCP,djohnson,Network Flow,allow,Success,3187,1807,Tier 2,low,Normal Activity
+EVT-10026,2026-11-16 08:10:14,61.196.127.138,10.0.0.1,55562,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1373,508,Tier 1,medium,Suspicious Login
+EVT-10027,2026-11-16 08:10:58,45.142.212.33,192.168.1.50,45324,22,TCP,test,Failed Login Storm,blocked,Failure,132,145,Tier 1,high,Brute Force Indicator
+EVT-10028,2026-11-16 08:11:24,194.26.135.11,192.168.1.50,48131,3389,TCP,administrator,Failed Login Storm,blocked,Failure,175,197,Tier 1,high,Brute Force Indicator
+EVT-10029,2026-11-16 08:11:31,45.142.212.33,192.168.1.1,14103,443,TCP,unknown,SYN Probe,drop,N/A,51,0,Tier 2,medium,Port Scanning Indicator
+EVT-10030,2026-11-16 08:11:55,45.142.212.33,192.168.1.1,15633,21,TCP,unknown,SYN Probe,drop,N/A,61,0,Tier 2,medium,Port Scanning Indicator
+EVT-10031,2026-11-16 08:12:12,192.168.1.45,192.168.1.45,55780,445,DNS,svc_backup,Authentication,allow,Success,7894,1404,Tier 1,low,Normal Activity
+EVT-10032,2026-11-16 08:12:33,192.168.1.43,124.30.228.60,55422,445,HTTPS,svc_web,Authentication,allow,Success,5166,17258,Tier 1,low,Normal Activity
+EVT-10033,2026-11-16 08:13:14,192.168.1.15,192.168.1.10,45680,53,DNS,jdoe,Network Flow,allow,Success,7973,22265,Tier 2,low,Normal Activity
+EVT-10034,2026-11-16 08:13:26,105.205.96.27,10.0.0.1,46617,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1116,509,Tier 1,medium,Suspicious Login
+EVT-10035,2026-11-16 08:13:51,192.168.1.47,192.168.1.34,60322,445,DNS,mchen,Authentication,allow,Success,5242,19148,Tier 2,low,Normal Activity
+EVT-10036,2026-11-16 08:13:56,192.168.1.36,10.0.0.9,53886,389,DNS,rbrown,Authentication,allow,Success,5734,7502,Tier 3,low,Normal Activity
+EVT-10037,2026-11-16 08:14:11,158.97.81.40,10.0.0.1,46890,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1479,471,Tier 1,medium,Suspicious Login
+EVT-10038,2026-11-16 08:14:21,45.142.212.33,192.168.1.1,45116,80,TCP,unknown,SYN Probe,drop,N/A,47,0,Tier 2,medium,Port Scanning Indicator
+EVT-10039,2026-11-16 08:14:38,192.168.1.15,103.181.78.180,37540,389,DNS,asmith,Authentication,allow,Success,6084,23318,Tier 2,low,Normal Activity
+EVT-10040,2026-11-16 08:14:58,10.0.0.23,89.248.163.78,60630,443,UDP,rbrown,Network Flow,allow,Success,611,18765,Tier 1,low,Normal Activity
+EVT-10041,2026-11-16 08:15:10,192.168.1.69,10.0.0.6,53562,389,DNS,rbrown,Authentication,allow,Success,7549,5715,Tier 3,low,Normal Activity
+EVT-10042,2026-11-16 08:15:43,192.168.1.41,192.168.1.45,64526,445,UDP,djohnson,Authentication,allow,Success,3803,3038,Tier 3,low,Normal Activity
+EVT-10043,2026-11-16 08:16:05,192.168.1.79,112.67.45.189,47923,389,UDP,asmith,Authentication,allow,Success,726,14094,Tier 2,low,Normal Activity
+EVT-10044,2026-11-16 08:16:39,192.168.1.36,192.168.1.59,34048,8080,DNS,rbrown,Network Flow,allow,Success,248,12026,Tier 2,low,Normal Activity
+EVT-10045,2026-11-16 08:17:10,10.0.0.29,10.0.0.12,47221,389,UDP,djohnson,Authentication,allow,Success,3770,16413,Tier 1,low,Normal Activity
+EVT-10046,2026-11-16 08:17:40,143.51.104.91,10.0.0.1,34182,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1437,573,Tier 1,medium,Suspicious Login
+EVT-10047,2026-11-16 08:17:46,104.243.155.225,192.168.1.100,38011,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2857,120,Tier 2,high,Denial of Service Indicator
+EVT-10048,2026-11-16 08:17:52,192.168.1.64,143.51.104.91,44677,80,HTTPS,svc_web,Network Flow,allow,Success,2881,7435,Tier 2,low,Normal Activity
+EVT-10049,2026-11-16 08:18:21,192.168.1.63,91.240.118.172,63590,80,TCP,svc_backup,Network Flow,allow,Success,2036,21803,Tier 1,low,Normal Activity
+EVT-10050,2026-11-16 08:18:28,45.142.212.33,192.168.1.50,46532,22,TCP,support,Failed Login Storm,blocked,Failure,198,161,Tier 1,high,Brute Force Indicator
+EVT-10051,2026-11-16 08:18:41,192.168.1.24,192.168.1.37,63244,445,HTTPS,svc_backup,Authentication,allow,Success,1574,20353,Tier 3,low,Normal Activity
+EVT-10052,2026-11-16 08:18:53,45.142.212.33,192.168.1.50,50192,22,TCP,support,Failed Login Storm,blocked,Failure,133,179,Tier 1,high,Brute Force Indicator
+EVT-10053,2026-11-16 08:19:34,191.85.222.161,10.0.0.1,42997,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1003,338,Tier 1,medium,Suspicious Login
+EVT-10054,2026-11-16 08:20:16,189.117.66.115,10.0.0.1,33339,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1108,361,Tier 1,medium,Suspicious Login
+EVT-10055,2026-11-16 08:20:57,185.220.101.5,192.168.1.50,57456,3389,TCP,oracle,Failed Login Storm,blocked,Failure,309,117,Tier 1,high,Brute Force Indicator
+EVT-10056,2026-11-16 08:21:34,192.168.1.11,192.168.1.72,39684,389,HTTPS,rbrown,Authentication,allow,Success,5994,5513,Tier 2,low,Normal Activity
+EVT-10057,2026-11-16 08:22:12,192.168.1.50,185.56.80.14,58002,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,41116172,4172,Tier 1,critical,Data Exfiltration Indicator
+EVT-10058,2026-11-16 08:22:47,10.0.0.28,192.168.1.51,48856,80,HTTPS,rbrown,Network Flow,allow,Success,2197,15727,Tier 3,low,Normal Activity
+EVT-10059,2026-11-16 08:23:16,192.168.1.73,192.168.1.33,64720,443,HTTPS,djohnson,Network Flow,allow,Success,2988,9663,Tier 3,low,Normal Activity
+EVT-10060,2026-11-16 08:23:38,192.168.1.76,192.168.1.20,48585,445,DNS,rbrown,Authentication,allow,Success,4748,8374,Tier 3,low,Normal Activity
+EVT-10061,2026-11-16 08:24:14,192.168.1.12,193.60.193.167,59270,445,UDP,djohnson,Authentication,allow,Success,5639,19556,Tier 2,low,Normal Activity
+EVT-10062,2026-11-16 08:24:52,10.0.0.5,10.0.0.24,62504,53,HTTPS,djohnson,Network Flow,allow,Success,2088,4453,Tier 3,low,Normal Activity
+EVT-10063,2026-11-16 08:25:04,45.142.212.33,192.168.1.50,46276,22,TCP,oracle,Failed Login Storm,blocked,Failure,367,170,Tier 1,high,Brute Force Indicator
+EVT-10064,2026-11-16 08:25:46,168.107.79.237,192.168.1.15,49555,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,594,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10065,2026-11-16 08:25:57,185.220.101.5,192.168.1.1,15932,110,TCP,unknown,SYN Probe,drop,N/A,45,0,Tier 2,medium,Port Scanning Indicator
+EVT-10066,2026-11-16 08:26:21,192.168.1.78,185.220.101.5,36341,8080,HTTPS,mchen,Network Flow,allow,Success,5425,16585,Tier 1,low,Normal Activity
+EVT-10067,2026-11-16 08:27:02,192.168.1.71,192.168.1.33,36135,53,DNS,jdoe,Network Flow,allow,Success,6934,2641,Tier 2,low,Normal Activity
+EVT-10068,2026-11-16 08:27:43,192.168.1.16,130.112.78.17,52680,80,UDP,jdoe,Network Flow,allow,Success,4771,14137,Tier 3,low,Normal Activity
+EVT-10069,2026-11-16 08:28:27,192.168.1.76,192.168.1.66,52255,8080,DNS,djohnson,Network Flow,allow,Success,4858,20849,Tier 1,low,Normal Activity
+EVT-10070,2026-11-16 08:28:38,192.168.1.50,185.56.80.14,55960,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,19161661,2083,Tier 1,critical,Data Exfiltration Indicator
+EVT-10071,2026-11-16 08:28:48,192.168.1.32,192.168.1.30,32943,389,DNS,rbrown,Authentication,allow,Success,2585,1569,Tier 1,low,Normal Activity
+EVT-10072,2026-11-16 08:29:11,143.51.104.91,10.0.0.1,32332,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1039,435,Tier 1,medium,Suspicious Login
+EVT-10073,2026-11-16 08:29:56,192.168.1.35,192.168.1.79,47501,445,UDP,djohnson,Authentication,allow,Success,6971,5160,Tier 1,info,Normal Activity
+EVT-10074,2026-11-16 08:30:20,10.0.0.7,192.168.1.66,40917,389,HTTPS,svc_web,Authentication,allow,Success,7922,9420,Tier 3,low,Normal Activity
+EVT-10075,2026-11-16 08:30:53,192.168.1.15,10.0.0.29,53891,8080,HTTPS,admin_local,Network Flow,allow,Success,948,8001,Tier 3,low,Normal Activity
+EVT-10076,2026-11-16 08:31:34,192.168.1.12,10.0.0.21,50430,8080,TCP,mchen,Network Flow,allow,Success,4054,17505,Tier 3,low,Normal Activity
+EVT-10077,2026-11-16 08:31:56,10.0.0.9,192.168.1.72,38747,389,HTTPS,svc_web,Authentication,allow,Success,2930,11020,Tier 3,low,Normal Activity
+EVT-10078,2026-11-16 08:32:11,10.0.0.23,10.0.0.19,59012,8080,TCP,rbrown,Network Flow,allow,Success,921,10806,Tier 2,low,Normal Activity
+EVT-10079,2026-11-16 08:32:41,192.168.1.50,185.56.80.14,49189,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,929,405,Tier 1,critical,Malware Indicator
+EVT-10080,2026-11-16 08:33:15,192.168.1.34,10.0.0.14,65437,445,DNS,admin_local,Authentication,allow,Success,1867,9250,Tier 3,low,Normal Activity
+EVT-10081,2026-11-16 08:33:38,10.0.0.24,192.168.1.13,48450,445,UDP,djohnson,Authentication,allow,Success,4712,948,Tier 3,low,Normal Activity
+EVT-10082,2026-11-16 08:33:57,198.51.100.24,192.168.1.15,45120,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,510,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10083,2026-11-16 08:34:11,10.0.0.26,51.204.216.41,59997,389,DNS,asmith,Authentication,allow,Success,3941,18563,Tier 1,low,Normal Activity
+EVT-10084,2026-11-16 08:34:54,192.168.1.27,192.168.1.45,59961,53,HTTPS,admin_local,Network Flow,allow,Success,2517,24291,Tier 2,low,Normal Activity
+EVT-10085,2026-11-16 08:35:36,68.165.172.44,192.168.1.15,58352,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,526,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10086,2026-11-16 08:36:09,192.168.1.54,192.168.1.79,57488,389,HTTPS,asmith,Authentication,allow,Success,5913,8325,Tier 3,low,Normal Activity
+EVT-10087,2026-11-16 08:36:40,192.168.1.70,192.168.1.58,58070,445,UDP,rbrown,Authentication,allow,Success,503,4636,Tier 3,low,Normal Activity
+EVT-10088,2026-11-16 08:37:06,192.168.1.50,185.56.80.14,63579,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,358,397,Tier 1,critical,Malware Indicator
+EVT-10089,2026-11-16 08:37:40,192.168.1.28,10.0.0.18,42884,80,DNS,djohnson,Network Flow,allow,Success,2973,20922,Tier 3,low,Normal Activity
+EVT-10090,2026-11-16 08:37:50,91.240.118.172,192.168.1.1,57341,445,TCP,unknown,SYN Probe,drop,N/A,52,0,Tier 2,medium,Port Scanning Indicator
+EVT-10091,2026-11-16 08:38:15,192.168.1.72,192.168.1.14,37252,443,HTTPS,asmith,Network Flow,allow,Success,6317,3461,Tier 2,low,Normal Activity
+EVT-10092,2026-11-16 08:39:00,89.248.163.78,10.0.0.1,44538,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,970,453,Tier 1,medium,Suspicious Login
+EVT-10093,2026-11-16 08:39:06,192.168.1.17,81.246.106.21,60993,443,UDP,svc_web,Network Flow,allow,Success,4836,22841,Tier 1,low,Normal Activity
+EVT-10094,2026-11-16 08:39:16,192.168.1.58,192.168.1.40,65383,8080,UDP,asmith,Network Flow,allow,Success,3977,21402,Tier 2,low,Normal Activity
+EVT-10095,2026-11-16 08:39:21,192.168.1.50,185.56.80.14,64397,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,550,474,Tier 1,critical,Malware Indicator
+EVT-10096,2026-11-16 08:40:00,192.168.1.66,10.0.0.10,52373,445,DNS,djohnson,Authentication,allow,Success,3942,10399,Tier 1,low,Normal Activity
+EVT-10097,2026-11-16 08:40:35,192.168.1.58,10.0.0.8,52158,445,HTTPS,admin_local,Authentication,allow,Success,6999,22068,Tier 2,low,Normal Activity
+EVT-10098,2026-11-16 08:41:16,192.168.1.50,185.56.80.14,50759,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,876,509,Tier 1,critical,Malware Indicator
+EVT-10099,2026-11-16 08:41:52,185.220.101.5,192.168.1.1,51862,8080,TCP,unknown,SYN Probe,drop,N/A,47,0,Tier 2,medium,Port Scanning Indicator
+EVT-10100,2026-11-16 08:42:35,45.142.212.33,192.168.1.1,42745,25,TCP,unknown,SYN Probe,drop,N/A,59,0,Tier 2,medium,Port Scanning Indicator
+EVT-10101,2026-11-16 08:42:56,78.16.199.71,10.0.0.1,50586,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,899,320,Tier 1,medium,Suspicious Login
+EVT-10102,2026-11-16 08:43:20,103.21.244.9,192.168.1.50,58991,3389,TCP,oracle,Failed Login Storm,blocked,Failure,187,123,Tier 1,high,Brute Force Indicator
+EVT-10103,2026-11-16 08:43:43,192.168.1.63,78.16.199.71,56744,8080,HTTPS,mchen,Network Flow,allow,Success,2305,16289,Tier 2,low,Normal Activity
+EVT-10104,2026-11-16 08:44:09,194.26.135.11,192.168.1.1,64128,22,TCP,unknown,SYN Probe,drop,N/A,44,0,Tier 2,medium,Port Scanning Indicator
+EVT-10105,2026-11-16 08:44:28,192.168.1.50,185.56.80.14,62174,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,826,315,Tier 1,critical,Malware Indicator
+EVT-10106,2026-11-16 08:44:38,103.21.244.9,192.168.1.50,48665,445,TCP,root,Failed Login Storm,blocked,Failure,352,194,Tier 1,high,Brute Force Indicator
+EVT-10107,2026-11-16 08:44:59,10.0.0.16,192.168.1.23,48091,389,TCP,svc_backup,Authentication,allow,Success,7697,20491,Tier 1,low,Normal Activity
+EVT-10108,2026-11-16 08:45:44,91.240.118.172,192.168.1.1,20828,3306,TCP,unknown,SYN Probe,drop,N/A,53,0,Tier 2,medium,Port Scanning Indicator
+EVT-10109,2026-11-16 08:45:56,192.168.1.14,192.168.1.73,40378,80,UDP,mchen,Network Flow,allow,Success,3383,15364,Tier 2,low,Normal Activity
+EVT-10110,2026-11-16 08:46:35,10.0.0.28,67.21.179.59,39257,389,DNS,djohnson,Authentication,allow,Success,468,23119,Tier 2,low,Normal Activity
+EVT-10111,2026-11-16 08:47:08,192.168.1.50,185.56.80.14,61036,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,11667575,3808,Tier 1,critical,Data Exfiltration Indicator
+EVT-10112,2026-11-16 08:47:36,10.0.0.17,192.168.1.60,50848,443,TCP,rbrown,Network Flow,allow,Success,950,22217,Tier 1,low,Normal Activity
+EVT-10113,2026-11-16 08:48:19,194.26.135.11,192.168.1.15,55781,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,620,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10114,2026-11-16 08:48:39,130.112.78.17,192.168.1.15,36724,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,485,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10115,2026-11-16 08:49:19,192.168.1.37,192.168.1.39,54300,443,TCP,djohnson,Network Flow,allow,Success,7232,5241,Tier 1,low,Normal Activity
+EVT-10116,2026-11-16 08:49:35,192.168.1.13,61.196.127.138,48361,8080,HTTPS,admin_local,Network Flow,allow,Success,1627,9195,Tier 1,low,Normal Activity
+EVT-10117,2026-11-16 08:50:06,192.168.1.18,192.168.1.56,39914,389,UDP,admin_local,Authentication,allow,Success,6157,22090,Tier 3,low,Normal Activity
+EVT-10118,2026-11-16 08:50:12,192.168.1.71,192.168.1.64,39843,389,DNS,jdoe,Authentication,allow,Success,7566,3147,Tier 2,low,Normal Activity
+EVT-10119,2026-11-16 08:50:21,10.0.0.14,10.0.0.5,54079,389,HTTPS,rbrown,Authentication,allow,Success,4341,20338,Tier 2,info,Normal Activity
+EVT-10120,2026-11-16 08:50:33,91.240.118.172,192.168.1.1,58545,8080,TCP,unknown,SYN Probe,drop,N/A,57,0,Tier 2,medium,Port Scanning Indicator
+EVT-10121,2026-11-16 08:50:51,192.168.1.39,192.168.1.68,58899,389,TCP,svc_backup,Authentication,allow,Success,3696,10740,Tier 3,low,Normal Activity
+EVT-10122,2026-11-16 08:51:05,103.181.78.180,10.0.0.1,32199,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,893,343,Tier 1,medium,Suspicious Login
+EVT-10123,2026-11-16 08:51:15,10.0.0.29,192.168.1.26,36698,8080,HTTPS,jdoe,Network Flow,allow,Success,3565,12086,Tier 3,low,Normal Activity
+EVT-10124,2026-11-16 08:51:47,192.168.1.50,185.56.80.14,50837,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,550,435,Tier 1,critical,Malware Indicator
+EVT-10125,2026-11-16 08:52:11,10.0.0.8,192.168.1.29,64368,443,TCP,svc_backup,Network Flow,allow,Success,7125,18727,Tier 2,low,Normal Activity
+EVT-10126,2026-11-16 08:52:33,192.168.1.64,10.0.0.14,34488,8080,HTTPS,admin_local,Network Flow,allow,Success,1677,9454,Tier 3,low,Normal Activity
+EVT-10127,2026-11-16 08:52:59,192.168.1.33,10.0.0.7,59033,80,UDP,admin_local,Network Flow,allow,Success,951,24948,Tier 3,low,Normal Activity
+EVT-10128,2026-11-16 08:53:30,192.168.1.30,10.0.0.27,54026,8080,TCP,admin_local,Network Flow,allow,Success,1474,5658,Tier 3,info,Normal Activity
+EVT-10129,2026-11-16 08:53:40,10.0.0.19,10.0.0.12,61737,389,HTTPS,asmith,Authentication,allow,Success,6384,17288,Tier 1,low,Normal Activity
+EVT-10130,2026-11-16 08:53:52,10.0.0.21,192.168.1.77,52980,80,UDP,svc_web,Network Flow,allow,Success,5109,2295,Tier 1,low,Normal Activity
+EVT-10131,2026-11-16 08:54:10,185.220.101.5,192.168.1.50,49484,3389,TCP,root,Failed Login Storm,blocked,Failure,123,227,Tier 1,high,Brute Force Indicator
+EVT-10132,2026-11-16 08:54:42,192.168.1.58,192.168.1.39,55978,80,DNS,admin_local,Network Flow,allow,Success,3773,1114,Tier 2,low,Normal Activity
+EVT-10133,2026-11-16 08:55:07,10.0.0.8,10.0.0.16,60141,53,TCP,svc_web,Network Flow,allow,Success,370,11142,Tier 1,low,Normal Activity
+EVT-10134,2026-11-16 08:55:51,10.0.0.23,192.168.1.21,61388,80,UDP,svc_web,Network Flow,allow,Success,5024,13621,Tier 3,info,Normal Activity
+EVT-10135,2026-11-16 08:56:15,45.142.212.33,192.168.1.50,50913,22,TCP,root,Failed Login Storm,blocked,Failure,381,262,Tier 1,high,Brute Force Indicator
+EVT-10136,2026-11-16 08:56:27,192.168.1.34,192.168.1.54,55777,445,UDP,asmith,Authentication,allow,Success,1042,5298,Tier 2,low,Normal Activity
+EVT-10137,2026-11-16 08:57:10,10.0.0.18,68.165.172.44,63173,8080,DNS,svc_backup,Network Flow,allow,Success,7279,21052,Tier 2,low,Normal Activity
+EVT-10138,2026-11-16 08:57:19,10.0.0.15,192.168.1.45,36449,53,TCP,djohnson,Network Flow,allow,Success,3982,15308,Tier 1,info,Normal Activity
+EVT-10139,2026-11-16 08:57:42,192.168.1.21,192.168.1.74,57965,389,TCP,rbrown,Authentication,allow,Success,7646,19232,Tier 3,low,Normal Activity
+EVT-10140,2026-11-16 08:58:25,192.168.1.29,192.168.1.67,39551,53,TCP,mchen,Network Flow,allow,Success,520,8618,Tier 3,low,Normal Activity
+EVT-10141,2026-11-16 08:58:58,10.0.0.13,81.246.106.21,51307,389,DNS,svc_backup,Authentication,allow,Success,5761,20091,Tier 1,low,Normal Activity
+EVT-10142,2026-11-16 08:59:24,192.168.1.22,192.168.1.59,51389,53,UDP,svc_backup,Network Flow,allow,Success,867,19595,Tier 3,low,Normal Activity
+EVT-10143,2026-11-16 08:59:51,10.0.0.18,192.168.1.60,41218,8080,TCP,djohnson,Network Flow,allow,Success,4778,12843,Tier 3,low,Normal Activity
+EVT-10144,2026-11-16 09:00:04,168.107.79.237,10.0.0.1,33062,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1461,516,Tier 1,medium,Suspicious Login
+EVT-10145,2026-11-16 09:00:41,192.168.1.56,192.168.1.37,55163,389,UDP,asmith,Authentication,allow,Success,1326,5577,Tier 1,low,Normal Activity
+EVT-10146,2026-11-16 09:00:52,192.168.1.79,192.168.1.77,35241,445,HTTPS,mchen,Authentication,allow,Success,5092,12844,Tier 1,low,Normal Activity
+EVT-10147,2026-11-16 09:01:36,45.142.212.33,192.168.1.1,48287,443,TCP,unknown,SYN Probe,drop,N/A,41,0,Tier 2,medium,Port Scanning Indicator
+EVT-10148,2026-11-16 09:02:07,10.0.0.27,75.107.81.117,51441,445,DNS,asmith,Authentication,allow,Success,4574,8337,Tier 2,low,Normal Activity
+EVT-10149,2026-11-16 09:02:42,58.17.33.56,192.168.1.100,25130,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2889,120,Tier 2,high,Denial of Service Indicator
+EVT-10150,2026-11-16 09:03:23,143.51.104.91,192.168.1.15,55212,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,594,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10151,2026-11-16 09:03:52,192.168.1.63,192.168.1.35,41838,53,TCP,rbrown,Network Flow,allow,Success,7360,12663,Tier 3,low,Normal Activity
+EVT-10152,2026-11-16 09:04:30,185.220.101.5,192.168.1.1,6520,8080,TCP,unknown,SYN Probe,drop,N/A,45,0,Tier 2,medium,Port Scanning Indicator
+EVT-10153,2026-11-16 09:04:52,192.168.1.75,124.30.228.60,38778,443,DNS,svc_backup,Network Flow,allow,Success,7822,1373,Tier 2,info,Normal Activity
+EVT-10154,2026-11-16 09:05:29,192.168.1.59,192.168.1.57,47483,80,HTTPS,jdoe,Network Flow,allow,Success,7074,23919,Tier 3,low,Normal Activity
+EVT-10155,2026-11-16 09:05:43,192.168.1.46,192.168.1.70,41863,445,DNS,rbrown,Authentication,allow,Success,5240,672,Tier 1,info,Normal Activity
+EVT-10156,2026-11-16 09:06:01,185.56.80.14,192.168.1.1,62642,3389,TCP,unknown,SYN Probe,drop,N/A,59,0,Tier 2,medium,Port Scanning Indicator
+EVT-10157,2026-11-16 09:06:39,192.168.1.46,198.51.100.24,35897,443,DNS,rbrown,Network Flow,allow,Success,714,4132,Tier 2,low,Normal Activity
+EVT-10158,2026-11-16 09:06:45,10.0.0.8,112.67.45.189,51856,389,TCP,svc_backup,Authentication,allow,Success,2170,19199,Tier 2,low,Normal Activity
+EVT-10159,2026-11-16 09:06:55,192.168.1.56,168.107.79.237,34100,389,DNS,admin_local,Authentication,allow,Success,5407,13177,Tier 2,low,Normal Activity
+EVT-10160,2026-11-16 09:07:01,192.168.1.18,10.0.0.28,39561,8080,HTTPS,mchen,Network Flow,allow,Success,563,12044,Tier 3,low,Normal Activity
+EVT-10161,2026-11-16 09:07:17,91.240.118.172,192.168.1.1,31473,3389,TCP,unknown,SYN Probe,drop,N/A,55,0,Tier 2,medium,Port Scanning Indicator
+EVT-10162,2026-11-16 09:08:02,192.168.1.27,143.51.104.91,35191,53,UDP,admin_local,Network Flow,allow,Success,6680,7036,Tier 1,low,Normal Activity
+EVT-10163,2026-11-16 09:08:26,192.168.1.79,192.168.1.14,45292,53,HTTPS,admin_local,Network Flow,allow,Success,7292,21987,Tier 2,low,Normal Activity
+EVT-10164,2026-11-16 09:08:54,192.168.1.61,192.168.1.59,54987,443,DNS,rbrown,Network Flow,allow,Success,3209,17515,Tier 2,low,Normal Activity
+EVT-10165,2026-11-16 09:09:26,10.0.0.12,192.168.1.33,52020,53,TCP,jdoe,Network Flow,allow,Success,2886,22157,Tier 2,low,Normal Activity
+EVT-10166,2026-11-16 09:10:09,76.183.199.229,10.0.0.1,52602,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1254,479,Tier 1,medium,Suspicious Login
+EVT-10167,2026-11-16 09:10:42,192.168.1.55,192.168.1.65,50761,445,TCP,jdoe,Authentication,allow,Success,5698,21390,Tier 2,low,Normal Activity
+EVT-10168,2026-11-16 09:10:57,192.168.1.50,185.56.80.14,53830,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,34405280,1142,Tier 1,critical,Data Exfiltration Indicator
+EVT-10169,2026-11-16 09:11:10,10.0.0.17,192.168.1.59,34890,8080,UDP,rbrown,Network Flow,allow,Success,7972,12655,Tier 2,low,Normal Activity
+EVT-10170,2026-11-16 09:11:19,192.168.1.77,192.168.1.50,51032,443,TCP,admin_local,Network Flow,allow,Success,6226,6596,Tier 2,low,Normal Activity
+EVT-10171,2026-11-16 09:11:59,192.168.1.43,192.168.1.37,51483,445,DNS,asmith,Authentication,allow,Success,1204,4947,Tier 1,low,Normal Activity
+EVT-10172,2026-11-16 09:12:32,73.107.34.92,192.168.1.15,51883,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,627,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10173,2026-11-16 09:12:41,192.168.1.47,192.168.1.30,44177,53,UDP,jdoe,Network Flow,allow,Success,1846,5050,Tier 1,low,Normal Activity
+EVT-10174,2026-11-16 09:12:47,10.0.0.8,10.0.0.5,41272,8080,TCP,jdoe,Network Flow,allow,Success,2733,13546,Tier 3,low,Normal Activity
+EVT-10175,2026-11-16 09:13:25,192.168.1.62,192.168.1.19,40981,53,TCP,rbrown,Network Flow,allow,Success,4016,22785,Tier 3,low,Normal Activity
+EVT-10176,2026-11-16 09:14:05,192.168.1.33,192.168.1.26,61120,8080,TCP,jdoe,Network Flow,allow,Success,4444,5514,Tier 2,low,Normal Activity
+EVT-10177,2026-11-16 09:14:30,192.168.1.50,185.56.80.14,56540,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,28221215,4880,Tier 1,critical,Data Exfiltration Indicator
+EVT-10178,2026-11-16 09:15:08,192.168.1.50,185.56.80.14,51736,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,512,228,Tier 1,critical,Malware Indicator
+EVT-10179,2026-11-16 09:15:53,192.168.1.50,185.56.80.14,58145,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,13400036,3560,Tier 1,critical,Data Exfiltration Indicator
+EVT-10180,2026-11-16 09:16:17,192.168.1.21,192.168.1.31,42873,443,HTTPS,admin_local,Network Flow,allow,Success,6960,1429,Tier 1,info,Normal Activity
+EVT-10181,2026-11-16 09:16:58,192.168.1.36,192.168.1.63,34752,389,HTTPS,djohnson,Authentication,allow,Success,4156,8524,Tier 3,low,Normal Activity
+EVT-10182,2026-11-16 09:17:32,192.168.1.17,67.21.179.59,64503,389,UDP,svc_backup,Authentication,allow,Success,5169,5207,Tier 2,low,Normal Activity
+EVT-10183,2026-11-16 09:17:57,185.220.101.5,192.168.1.50,53065,22,TCP,guest,Failed Login Storm,blocked,Failure,383,243,Tier 1,high,Brute Force Indicator
+EVT-10184,2026-11-16 09:18:08,192.168.1.69,75.107.81.117,49015,443,TCP,admin_local,Network Flow,allow,Success,2577,13087,Tier 3,low,Normal Activity
+EVT-10185,2026-11-16 09:18:23,185.56.80.14,192.168.1.1,48283,110,TCP,unknown,SYN Probe,drop,N/A,46,0,Tier 2,medium,Port Scanning Indicator
+EVT-10186,2026-11-16 09:18:38,192.168.1.75,192.168.1.49,65363,80,TCP,svc_web,Network Flow,allow,Success,4340,15482,Tier 1,low,Normal Activity
+EVT-10187,2026-11-16 09:19:05,192.168.1.46,10.0.0.18,63608,53,TCP,jdoe,Network Flow,allow,Success,3730,4888,Tier 2,low,Normal Activity
+EVT-10188,2026-11-16 09:19:35,192.168.1.61,64.68.220.9,45524,53,HTTPS,jdoe,Network Flow,allow,Success,3364,17023,Tier 2,low,Normal Activity
+EVT-10189,2026-11-16 09:19:57,185.56.80.14,192.168.1.1,45614,1433,TCP,unknown,SYN Probe,drop,N/A,43,0,Tier 2,medium,Port Scanning Indicator
+EVT-10190,2026-11-16 09:20:10,142.157.59.181,192.168.1.15,42228,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,856,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10191,2026-11-16 09:20:36,192.168.1.56,192.168.1.35,59073,8080,TCP,admin_local,Network Flow,allow,Success,518,4990,Tier 3,low,Normal Activity
+EVT-10192,2026-11-16 09:21:11,192.168.1.29,192.168.1.75,41928,53,HTTPS,mchen,Network Flow,allow,Success,3419,20701,Tier 3,low,Normal Activity
+EVT-10193,2026-11-16 09:21:53,192.168.1.75,10.0.0.25,52415,389,TCP,svc_backup,Authentication,allow,Success,2913,22579,Tier 1,low,Normal Activity
+EVT-10194,2026-11-16 09:22:35,10.0.0.27,10.0.0.15,34514,8080,DNS,djohnson,Network Flow,allow,Success,5570,19455,Tier 3,low,Normal Activity
+EVT-10195,2026-11-16 09:22:43,192.168.1.31,10.0.0.27,57684,443,UDP,admin_local,Network Flow,allow,Success,4890,23454,Tier 1,low,Normal Activity
+EVT-10196,2026-11-16 09:23:16,192.168.1.29,192.168.1.36,59662,8080,DNS,admin_local,Network Flow,allow,Success,5981,5024,Tier 3,low,Normal Activity
+EVT-10197,2026-11-16 09:23:41,103.181.78.180,192.168.1.15,47218,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,642,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10198,2026-11-16 09:24:06,192.168.1.50,185.56.80.14,64214,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,40777551,2402,Tier 1,critical,Data Exfiltration Indicator
+EVT-10199,2026-11-16 09:24:45,10.0.0.27,10.0.0.23,50093,8080,DNS,asmith,Network Flow,allow,Success,2219,9642,Tier 3,low,Normal Activity
+EVT-10200,2026-11-16 09:25:09,45.142.212.33,192.168.1.50,56023,3389,TCP,test,Failed Login Storm,blocked,Failure,298,243,Tier 1,high,Brute Force Indicator
+EVT-10201,2026-11-16 09:25:31,10.0.0.8,192.168.1.58,58624,53,UDP,djohnson,Network Flow,allow,Success,544,9925,Tier 3,info,Normal Activity
+EVT-10202,2026-11-16 09:26:04,103.181.78.180,10.0.0.1,37011,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1006,575,Tier 1,medium,Suspicious Login
+EVT-10203,2026-11-16 09:26:26,192.168.1.50,185.56.80.14,58052,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,14212232,1447,Tier 1,critical,Data Exfiltration Indicator
+EVT-10204,2026-11-16 09:27:10,45.142.212.33,192.168.1.50,47944,22,TCP,oracle,Failed Login Storm,blocked,Failure,391,157,Tier 1,high,Brute Force Indicator
+EVT-10205,2026-11-16 09:27:55,192.168.1.22,10.0.0.26,63727,80,UDP,admin_local,Network Flow,allow,Success,4708,5675,Tier 2,low,Normal Activity
+EVT-10206,2026-11-16 09:28:30,192.168.1.35,192.168.1.46,53816,53,TCP,jdoe,Network Flow,allow,Success,5543,19313,Tier 1,low,Normal Activity
+EVT-10207,2026-11-16 09:28:37,189.32.161.109,192.168.1.100,28410,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,1860,120,Tier 2,high,Denial of Service Indicator
+EVT-10208,2026-11-16 09:28:44,142.157.59.181,192.168.1.15,55819,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,703,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10209,2026-11-16 09:29:00,192.168.1.50,185.56.80.14,58637,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,7514312,1037,Tier 1,critical,Data Exfiltration Indicator
+EVT-10210,2026-11-16 09:29:24,192.168.1.23,192.168.1.52,51417,389,DNS,mchen,Authentication,allow,Success,7171,17022,Tier 2,low,Normal Activity
+EVT-10211,2026-11-16 09:29:36,10.0.0.28,192.168.1.42,44970,80,HTTPS,djohnson,Network Flow,allow,Success,4851,22598,Tier 1,low,Normal Activity
+EVT-10212,2026-11-16 09:30:21,192.168.1.50,185.56.80.14,63166,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,783,295,Tier 1,critical,Malware Indicator
+EVT-10213,2026-11-16 09:30:31,192.168.1.22,78.16.199.71,64058,53,UDP,admin_local,Network Flow,allow,Success,2336,13068,Tier 1,low,Normal Activity
+EVT-10214,2026-11-16 09:30:53,192.168.1.50,185.56.80.14,59046,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,44088279,3960,Tier 1,critical,Data Exfiltration Indicator
+EVT-10215,2026-11-16 09:31:34,10.0.0.18,192.168.1.40,36839,445,TCP,rbrown,Authentication,allow,Success,2713,5733,Tier 2,low,Normal Activity
+EVT-10216,2026-11-16 09:31:58,158.97.81.40,10.0.0.1,42043,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1429,413,Tier 1,medium,Suspicious Login
+EVT-10217,2026-11-16 09:32:17,192.168.1.50,185.56.80.14,64821,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,15280109,2863,Tier 1,critical,Data Exfiltration Indicator
+EVT-10218,2026-11-16 09:33:00,10.0.0.24,192.168.1.70,47081,443,TCP,rbrown,Network Flow,allow,Success,4526,23561,Tier 2,info,Normal Activity
+EVT-10219,2026-11-16 09:33:41,10.0.0.5,192.168.1.35,42588,443,HTTPS,rbrown,Network Flow,allow,Success,1152,22791,Tier 1,low,Normal Activity
+EVT-10220,2026-11-16 09:34:17,192.168.1.75,192.168.1.17,62484,443,DNS,rbrown,Network Flow,allow,Success,4819,2391,Tier 3,low,Normal Activity
+EVT-10221,2026-11-16 09:34:41,142.157.59.181,10.0.0.1,38338,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,803,411,Tier 1,medium,Suspicious Login
+EVT-10222,2026-11-16 09:35:23,192.168.1.64,192.168.1.18,36716,80,DNS,admin_local,Network Flow,allow,Success,2551,13897,Tier 1,low,Normal Activity
+EVT-10223,2026-11-16 09:35:54,192.168.1.58,192.168.1.58,57386,80,UDP,svc_backup,Network Flow,allow,Success,1171,6348,Tier 3,low,Normal Activity
+EVT-10224,2026-11-16 09:36:07,193.60.193.167,10.0.0.1,57355,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,803,311,Tier 1,medium,Suspicious Login
+EVT-10225,2026-11-16 09:36:31,10.0.0.27,192.168.1.78,57624,443,UDP,rbrown,Network Flow,allow,Success,3035,5583,Tier 2,low,Normal Activity
+EVT-10226,2026-11-16 09:36:43,10.0.0.19,192.168.1.12,48540,443,TCP,jdoe,Network Flow,allow,Success,5065,1600,Tier 2,low,Normal Activity
+EVT-10227,2026-11-16 09:36:51,192.168.1.15,192.168.1.39,47006,80,UDP,djohnson,Network Flow,allow,Success,2118,24470,Tier 3,low,Normal Activity
+EVT-10228,2026-11-16 09:37:34,185.220.101.5,192.168.1.50,47762,3389,TCP,administrator,Failed Login Storm,blocked,Failure,386,156,Tier 1,high,Brute Force Indicator
+EVT-10229,2026-11-16 09:38:05,192.168.1.17,10.0.0.10,44245,445,DNS,rbrown,Authentication,allow,Success,584,11785,Tier 3,low,Normal Activity
+EVT-10230,2026-11-16 09:38:43,192.168.1.63,192.168.1.48,57439,443,DNS,asmith,Network Flow,allow,Success,7157,7884,Tier 2,low,Normal Activity
+EVT-10231,2026-11-16 09:38:57,103.21.244.9,192.168.1.1,37880,139,TCP,unknown,SYN Probe,drop,N/A,53,0,Tier 2,medium,Port Scanning Indicator
+EVT-10232,2026-11-16 09:39:37,192.168.1.59,109.139.164.7,54412,445,TCP,rbrown,Authentication,allow,Success,7139,12659,Tier 1,low,Normal Activity
+EVT-10233,2026-11-16 09:39:54,192.168.1.58,10.0.0.12,35359,80,UDP,asmith,Network Flow,allow,Success,4127,7344,Tier 2,low,Normal Activity
+EVT-10234,2026-11-16 09:39:59,192.168.1.34,192.168.1.25,64154,443,UDP,svc_web,Network Flow,allow,Success,7696,8342,Tier 3,low,Normal Activity
+EVT-10235,2026-11-16 09:40:22,192.168.1.78,192.168.1.49,49909,53,DNS,rbrown,Network Flow,allow,Success,1007,24172,Tier 2,low,Normal Activity
+EVT-10236,2026-11-16 09:40:47,81.246.106.21,192.168.1.100,21531,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2347,120,Tier 2,high,Denial of Service Indicator
+EVT-10237,2026-11-16 09:40:54,192.168.1.38,192.168.1.12,49858,8080,DNS,djohnson,Network Flow,allow,Success,1448,6928,Tier 2,low,Normal Activity
+EVT-10238,2026-11-16 09:41:35,194.26.135.11,192.168.1.1,37110,3306,TCP,unknown,SYN Probe,drop,N/A,61,0,Tier 2,medium,Port Scanning Indicator
+EVT-10239,2026-11-16 09:42:01,192.168.1.72,10.0.0.17,64919,389,UDP,svc_backup,Authentication,allow,Success,1586,5086,Tier 3,low,Normal Activity
+EVT-10240,2026-11-16 09:42:17,192.66.185.84,192.168.1.100,43085,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,1620,120,Tier 2,high,Denial of Service Indicator
+EVT-10241,2026-11-16 09:42:55,192.168.1.19,10.0.0.20,35947,80,DNS,mchen,Network Flow,allow,Success,7102,21166,Tier 1,info,Normal Activity
+EVT-10242,2026-11-16 09:43:09,192.168.1.74,192.168.1.17,64435,445,DNS,admin_local,Authentication,allow,Success,254,17939,Tier 3,low,Normal Activity
+EVT-10243,2026-11-16 09:43:15,192.168.1.45,192.168.1.46,33891,8080,DNS,mchen,Network Flow,allow,Success,1076,3656,Tier 3,low,Normal Activity
+EVT-10244,2026-11-16 09:43:32,192.168.1.42,192.168.1.44,58779,80,HTTPS,svc_web,Network Flow,allow,Success,3960,19013,Tier 1,low,Normal Activity
+EVT-10245,2026-11-16 09:43:51,192.168.1.20,10.0.0.18,34844,80,DNS,svc_web,Network Flow,allow,Success,3289,18610,Tier 2,info,Normal Activity
+EVT-10246,2026-11-16 09:43:56,91.240.118.172,10.0.0.1,46379,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1244,469,Tier 1,medium,Suspicious Login
+EVT-10247,2026-11-16 09:44:37,89.248.163.78,192.168.1.15,59320,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,720,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10248,2026-11-16 09:44:44,10.0.0.23,192.168.1.70,50534,80,TCP,djohnson,Network Flow,allow,Success,7567,18294,Tier 3,low,Normal Activity
+EVT-10249,2026-11-16 09:45:00,73.107.34.92,192.168.1.100,2050,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,1924,120,Tier 2,high,Denial of Service Indicator
+EVT-10250,2026-11-16 09:45:42,10.0.0.26,192.168.1.19,52381,443,UDP,svc_web,Network Flow,allow,Success,5746,18213,Tier 2,low,Normal Activity
+EVT-10251,2026-11-16 09:45:55,103.21.244.9,192.168.1.50,56409,445,TCP,guest,Failed Login Storm,blocked,Failure,147,125,Tier 1,high,Brute Force Indicator
+EVT-10252,2026-11-16 09:46:27,192.168.1.19,10.0.0.13,58766,53,TCP,djohnson,Network Flow,allow,Success,6618,15263,Tier 2,low,Normal Activity
+EVT-10253,2026-11-16 09:47:07,192.168.1.50,185.56.80.14,63302,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,17464655,3784,Tier 1,critical,Data Exfiltration Indicator
+EVT-10254,2026-11-16 09:47:49,91.240.118.172,10.0.0.1,55302,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1433,451,Tier 1,medium,Suspicious Login
+EVT-10255,2026-11-16 09:48:09,91.240.118.172,10.0.0.1,38780,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,957,494,Tier 1,medium,Suspicious Login
+EVT-10256,2026-11-16 09:48:54,192.168.1.59,192.168.1.23,38765,80,HTTPS,rbrown,Network Flow,allow,Success,3148,9339,Tier 1,low,Normal Activity
+EVT-10257,2026-11-16 09:49:10,10.0.0.6,192.168.1.62,39537,80,TCP,svc_backup,Network Flow,allow,Success,4740,3549,Tier 3,low,Normal Activity
+EVT-10258,2026-11-16 09:49:35,192.168.1.50,185.56.80.14,49556,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,554,339,Tier 1,critical,Malware Indicator
+EVT-10259,2026-11-16 09:50:04,45.142.212.33,192.168.1.50,58741,445,TCP,administrator,Failed Login Storm,blocked,Failure,314,143,Tier 1,high,Brute Force Indicator
+EVT-10260,2026-11-16 09:50:17,192.168.1.44,192.168.1.18,43726,389,HTTPS,svc_web,Authentication,allow,Success,2655,16367,Tier 1,low,Normal Activity
+EVT-10261,2026-11-16 09:50:37,68.165.172.44,10.0.0.1,49457,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1431,400,Tier 1,medium,Suspicious Login
+EVT-10262,2026-11-16 09:51:11,192.168.1.48,142.157.59.181,54540,8080,DNS,svc_backup,Network Flow,allow,Success,3806,11468,Tier 2,low,Normal Activity
+EVT-10263,2026-11-16 09:51:54,192.168.1.51,10.0.0.23,45931,389,HTTPS,mchen,Authentication,allow,Success,3462,10957,Tier 2,low,Normal Activity
+EVT-10264,2026-11-16 09:52:39,10.0.0.8,192.168.1.51,57413,53,DNS,svc_backup,Network Flow,allow,Success,1132,18976,Tier 1,low,Normal Activity
+EVT-10265,2026-11-16 09:53:18,10.0.0.5,143.51.104.91,46507,389,HTTPS,jdoe,Authentication,allow,Success,6908,13906,Tier 3,low,Normal Activity
+EVT-10266,2026-11-16 09:54:03,192.168.1.42,10.0.0.26,60498,389,TCP,rbrown,Authentication,allow,Success,5098,16203,Tier 3,low,Normal Activity
+EVT-10267,2026-11-16 09:54:40,67.21.179.59,192.168.1.100,36652,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,1575,120,Tier 2,high,Denial of Service Indicator
+EVT-10268,2026-11-16 09:55:08,192.66.185.84,10.0.0.1,49458,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1453,343,Tier 1,medium,Suspicious Login
+EVT-10269,2026-11-16 09:55:19,185.220.101.5,192.168.1.50,45450,445,TCP,support,Failed Login Storm,blocked,Failure,142,244,Tier 1,high,Brute Force Indicator
+EVT-10270,2026-11-16 09:55:49,192.168.1.50,185.56.80.14,60017,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,33887382,1433,Tier 1,critical,Data Exfiltration Indicator
+EVT-10271,2026-11-16 09:55:54,192.168.1.38,192.168.1.76,47253,389,HTTPS,svc_web,Authentication,allow,Success,3993,22767,Tier 3,low,Normal Activity
+EVT-10272,2026-11-16 09:56:08,192.168.1.13,192.168.1.47,60029,80,TCP,mchen,Network Flow,allow,Success,3053,10720,Tier 2,low,Normal Activity
+EVT-10273,2026-11-16 09:56:26,192.168.1.54,192.168.1.66,62419,53,TCP,djohnson,Network Flow,allow,Success,566,23790,Tier 1,info,Normal Activity
+EVT-10274,2026-11-16 09:56:52,10.0.0.21,10.0.0.29,48753,8080,UDP,mchen,Network Flow,allow,Success,2911,18845,Tier 2,low,Normal Activity
+EVT-10275,2026-11-16 09:57:11,45.142.212.33,192.168.1.50,46107,445,TCP,oracle,Failed Login Storm,blocked,Failure,341,201,Tier 1,high,Brute Force Indicator
+EVT-10276,2026-11-16 09:57:17,45.142.212.33,192.168.1.50,54731,445,TCP,test,Failed Login Storm,blocked,Failure,319,101,Tier 1,high,Brute Force Indicator
+EVT-10277,2026-11-16 09:57:35,10.0.0.25,192.168.1.18,39436,8080,UDP,svc_backup,Network Flow,allow,Success,2870,6957,Tier 2,low,Normal Activity
+EVT-10278,2026-11-16 09:58:11,10.0.0.16,192.168.1.59,58493,8080,TCP,svc_backup,Network Flow,allow,Success,3083,15503,Tier 3,low,Normal Activity
+EVT-10279,2026-11-16 09:58:35,104.243.155.225,192.168.1.100,6578,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2876,120,Tier 2,high,Denial of Service Indicator
+EVT-10280,2026-11-16 09:58:48,192.168.1.40,192.168.1.33,57232,445,UDP,svc_web,Authentication,allow,Success,3626,20043,Tier 1,low,Normal Activity
+EVT-10281,2026-11-16 09:59:20,10.0.0.16,10.0.0.17,44121,8080,UDP,rbrown,Network Flow,allow,Success,2566,5097,Tier 1,low,Normal Activity
+EVT-10282,2026-11-16 09:59:53,192.168.1.55,192.168.1.72,41715,443,DNS,rbrown,Network Flow,allow,Success,3551,22936,Tier 2,low,Normal Activity
+EVT-10283,2026-11-16 10:00:26,192.168.1.20,192.168.1.38,51910,80,HTTPS,asmith,Network Flow,allow,Success,4604,9959,Tier 1,low,Normal Activity
+EVT-10284,2026-11-16 10:01:07,194.26.135.11,192.168.1.50,58013,445,TCP,root,Failed Login Storm,blocked,Failure,413,129,Tier 1,high,Brute Force Indicator
+EVT-10285,2026-11-16 10:01:29,185.220.101.5,192.168.1.50,57761,22,TCP,oracle,Failed Login Storm,blocked,Failure,345,239,Tier 1,high,Brute Force Indicator
+EVT-10286,2026-11-16 10:01:47,89.248.163.78,192.168.1.15,54116,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,874,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10287,2026-11-16 10:02:07,192.168.1.14,192.168.1.54,38468,389,TCP,asmith,Authentication,allow,Success,1919,24670,Tier 3,low,Normal Activity
+EVT-10288,2026-11-16 10:02:51,192.168.1.31,192.168.1.36,46330,80,HTTPS,djohnson,Network Flow,allow,Success,5089,18154,Tier 1,low,Normal Activity
+EVT-10289,2026-11-16 10:03:14,192.168.1.44,192.168.1.75,39008,443,DNS,admin_local,Network Flow,allow,Success,2471,21992,Tier 1,low,Normal Activity
+EVT-10290,2026-11-16 10:03:27,10.0.0.26,192.168.1.41,58504,389,UDP,djohnson,Authentication,allow,Success,5343,14073,Tier 2,low,Normal Activity
+EVT-10291,2026-11-16 10:04:12,103.21.244.9,192.168.1.50,53200,445,TCP,oracle,Failed Login Storm,blocked,Failure,262,277,Tier 1,high,Brute Force Indicator
+EVT-10292,2026-11-16 10:04:40,192.168.1.72,192.168.1.10,38872,445,DNS,svc_backup,Authentication,allow,Success,7164,2575,Tier 3,low,Normal Activity
+EVT-10293,2026-11-16 10:05:12,194.26.135.11,192.168.1.1,18622,110,TCP,unknown,SYN Probe,drop,N/A,49,0,Tier 2,medium,Port Scanning Indicator
+EVT-10294,2026-11-16 10:05:38,192.168.1.26,192.168.1.72,55295,445,TCP,admin_local,Authentication,allow,Success,1015,21018,Tier 2,info,Normal Activity
+EVT-10295,2026-11-16 10:05:53,192.168.1.10,192.168.1.64,46027,445,UDP,djohnson,Authentication,allow,Success,1502,9479,Tier 1,low,Normal Activity
+EVT-10296,2026-11-16 10:06:14,10.0.0.20,192.168.1.31,36161,389,HTTPS,asmith,Authentication,allow,Success,3716,21978,Tier 1,low,Normal Activity
+EVT-10297,2026-11-16 10:06:19,192.168.1.19,193.60.193.167,61935,80,TCP,svc_backup,Network Flow,allow,Success,6893,4451,Tier 2,low,Normal Activity
+EVT-10298,2026-11-16 10:06:54,192.168.1.59,89.248.163.78,39531,53,HTTPS,djohnson,Network Flow,allow,Success,1323,13041,Tier 1,low,Normal Activity
+EVT-10299,2026-11-16 10:07:08,10.0.0.7,76.183.199.229,61610,53,UDP,mchen,Network Flow,allow,Success,7735,13990,Tier 3,low,Normal Activity
+EVT-10300,2026-11-16 10:07:26,192.168.1.22,198.51.100.24,57935,53,DNS,svc_backup,Network Flow,allow,Success,6680,5081,Tier 1,low,Normal Activity
+EVT-10301,2026-11-16 10:07:36,10.0.0.11,10.0.0.12,51440,445,TCP,djohnson,Authentication,allow,Success,1883,17465,Tier 3,low,Normal Activity
+EVT-10302,2026-11-16 10:08:06,192.168.1.16,192.168.1.40,65200,389,TCP,asmith,Authentication,allow,Success,4292,21408,Tier 3,info,Normal Activity
+EVT-10303,2026-11-16 10:08:11,73.107.34.92,192.168.1.15,34324,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,648,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10304,2026-11-16 10:08:52,192.168.1.79,192.168.1.70,37551,80,TCP,admin_local,Network Flow,allow,Success,2347,7569,Tier 1,low,Normal Activity
+EVT-10305,2026-11-16 10:09:22,10.0.0.15,192.168.1.63,60527,445,DNS,jdoe,Authentication,allow,Success,5447,18082,Tier 3,low,Normal Activity
+EVT-10306,2026-11-16 10:09:44,192.168.1.20,192.168.1.36,42950,8080,HTTPS,svc_web,Network Flow,allow,Success,5004,21284,Tier 3,low,Normal Activity
+EVT-10307,2026-11-16 10:09:53,192.168.1.65,192.168.1.40,36562,443,TCP,svc_web,Network Flow,allow,Success,1150,15356,Tier 3,low,Normal Activity
+EVT-10308,2026-11-16 10:10:17,189.32.161.109,10.0.0.1,33913,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,812,370,Tier 1,medium,Suspicious Login
+EVT-10309,2026-11-16 10:10:22,192.168.1.54,10.0.0.27,49758,443,HTTPS,mchen,Network Flow,allow,Success,6342,9306,Tier 3,low,Normal Activity
+EVT-10310,2026-11-16 10:10:28,192.168.1.64,185.56.80.14,50000,445,TCP,rbrown,Authentication,allow,Success,3928,17237,Tier 2,info,Normal Activity
+EVT-10311,2026-11-16 10:11:09,192.168.1.30,89.248.163.78,40326,443,TCP,admin_local,Network Flow,allow,Success,7234,902,Tier 1,info,Normal Activity
+EVT-10312,2026-11-16 10:11:37,192.168.1.29,185.220.101.5,60251,443,HTTPS,asmith,Network Flow,allow,Success,3609,24102,Tier 2,low,Normal Activity
+EVT-10313,2026-11-16 10:11:46,192.168.1.25,192.168.1.16,44521,443,TCP,svc_web,Network Flow,allow,Success,764,15740,Tier 2,low,Normal Activity
+EVT-10314,2026-11-16 10:12:10,10.0.0.5,192.168.1.57,45919,53,HTTPS,asmith,Network Flow,allow,Success,4000,12567,Tier 3,low,Normal Activity
+EVT-10315,2026-11-16 10:12:27,45.142.212.33,192.168.1.50,44933,22,TCP,test,Failed Login Storm,blocked,Failure,132,159,Tier 1,high,Brute Force Indicator
+EVT-10316,2026-11-16 10:13:06,10.0.0.23,192.168.1.52,32863,445,DNS,djohnson,Authentication,allow,Success,1051,7223,Tier 3,low,Normal Activity
+EVT-10317,2026-11-16 10:13:37,192.168.1.17,192.168.1.28,51106,80,TCP,asmith,Network Flow,allow,Success,7550,17531,Tier 2,low,Normal Activity
+EVT-10318,2026-11-16 10:14:05,192.168.1.20,192.168.1.74,41517,445,DNS,jdoe,Authentication,allow,Success,5048,19106,Tier 1,low,Normal Activity
+EVT-10319,2026-11-16 10:14:18,192.168.1.43,192.168.1.60,54149,53,DNS,djohnson,Network Flow,allow,Success,2113,2947,Tier 1,low,Normal Activity
+EVT-10320,2026-11-16 10:15:00,192.168.1.23,143.51.104.91,53348,389,TCP,svc_backup,Authentication,allow,Success,6510,7303,Tier 2,low,Normal Activity
+EVT-10321,2026-11-16 10:15:21,103.21.244.9,192.168.1.1,11353,8080,TCP,unknown,SYN Probe,drop,N/A,61,0,Tier 2,medium,Port Scanning Indicator
+EVT-10322,2026-11-16 10:15:45,91.240.118.172,192.168.1.1,40562,21,TCP,unknown,SYN Probe,drop,N/A,46,0,Tier 2,medium,Port Scanning Indicator
+EVT-10323,2026-11-16 10:16:10,10.0.0.26,61.196.127.138,58736,8080,TCP,djohnson,Network Flow,allow,Success,2331,6197,Tier 1,low,Normal Activity
+EVT-10324,2026-11-16 10:16:43,10.0.0.5,143.51.104.91,39446,443,TCP,admin_local,Network Flow,allow,Success,705,7783,Tier 1,low,Normal Activity
+EVT-10325,2026-11-16 10:17:13,10.0.0.15,192.168.1.20,49730,80,TCP,jdoe,Network Flow,allow,Success,1819,21667,Tier 2,low,Normal Activity
+EVT-10326,2026-11-16 10:17:23,138.164.77.207,192.168.1.100,9053,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,1587,120,Tier 2,high,Denial of Service Indicator
+EVT-10327,2026-11-16 10:17:57,10.0.0.8,10.0.0.27,58654,389,TCP,svc_web,Authentication,allow,Success,5796,14480,Tier 1,low,Normal Activity
+EVT-10328,2026-11-16 10:18:13,192.168.1.67,192.168.1.14,48875,445,HTTPS,rbrown,Authentication,allow,Success,3575,18544,Tier 2,info,Normal Activity
+EVT-10329,2026-11-16 10:18:35,192.168.1.63,168.107.79.237,49096,445,TCP,svc_web,Authentication,allow,Success,6605,23875,Tier 2,low,Normal Activity
+EVT-10330,2026-11-16 10:19:11,10.0.0.7,192.168.1.59,50491,443,TCP,svc_backup,Network Flow,allow,Success,5091,7676,Tier 1,low,Normal Activity
+EVT-10331,2026-11-16 10:19:33,192.168.1.70,10.0.0.9,48022,443,TCP,asmith,Network Flow,allow,Success,5581,8402,Tier 2,low,Normal Activity
+EVT-10332,2026-11-16 10:19:41,45.142.212.33,192.168.1.50,58864,3389,TCP,guest,Failed Login Storm,blocked,Failure,208,145,Tier 1,high,Brute Force Indicator
+EVT-10333,2026-11-16 10:20:01,10.0.0.29,10.0.0.10,34616,445,HTTPS,mchen,Authentication,allow,Success,4812,6668,Tier 2,low,Normal Activity
+EVT-10334,2026-11-16 10:20:17,192.168.1.21,193.60.193.167,34074,8080,DNS,admin_local,Network Flow,allow,Success,2917,20623,Tier 1,low,Normal Activity
+EVT-10335,2026-11-16 10:20:43,73.107.34.92,10.0.0.1,31951,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,822,375,Tier 1,medium,Suspicious Login
+EVT-10336,2026-11-16 10:21:25,112.67.45.189,10.0.0.1,55374,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,913,569,Tier 1,medium,Suspicious Login
+EVT-10337,2026-11-16 10:21:53,192.168.1.50,185.56.80.14,61393,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,31547968,3400,Tier 1,critical,Data Exfiltration Indicator
+EVT-10338,2026-11-16 10:22:04,192.168.1.51,76.183.199.229,61398,445,DNS,svc_backup,Authentication,allow,Success,1627,23672,Tier 3,low,Normal Activity
+EVT-10339,2026-11-16 10:22:48,45.142.212.33,192.168.1.50,59298,22,TCP,test,Failed Login Storm,blocked,Failure,277,287,Tier 1,high,Brute Force Indicator
+EVT-10340,2026-11-16 10:23:11,10.0.0.28,130.112.78.17,58431,8080,TCP,mchen,Network Flow,allow,Success,5134,10927,Tier 3,low,Normal Activity
+EVT-10341,2026-11-16 10:23:52,192.168.1.73,185.56.80.14,48365,53,HTTPS,mchen,Network Flow,allow,Success,5411,3407,Tier 3,low,Normal Activity
+EVT-10342,2026-11-16 10:24:18,192.168.1.43,185.56.80.14,55737,53,TCP,admin_local,Network Flow,allow,Success,594,13146,Tier 2,low,Normal Activity
+EVT-10343,2026-11-16 10:24:33,192.168.1.50,185.56.80.14,65309,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,643,307,Tier 1,critical,Malware Indicator
+EVT-10344,2026-11-16 10:25:12,192.168.1.71,10.0.0.8,47551,443,DNS,jdoe,Network Flow,allow,Success,6747,1594,Tier 2,info,Normal Activity
+EVT-10345,2026-11-16 10:25:33,192.168.1.50,185.56.80.14,51583,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,27938360,1696,Tier 1,critical,Data Exfiltration Indicator
+EVT-10346,2026-11-16 10:26:02,192.168.1.19,192.168.1.21,54915,8080,DNS,admin_local,Network Flow,allow,Success,3733,21918,Tier 1,low,Normal Activity
+EVT-10347,2026-11-16 10:26:34,192.168.1.22,192.168.1.34,59590,445,HTTPS,djohnson,Authentication,allow,Success,2636,8283,Tier 1,info,Normal Activity
+EVT-10348,2026-11-16 10:27:15,192.168.1.72,81.246.106.21,33018,389,TCP,djohnson,Authentication,allow,Success,6949,22193,Tier 3,low,Normal Activity
+EVT-10349,2026-11-16 10:27:32,192.168.1.36,158.97.81.40,38137,389,TCP,djohnson,Authentication,allow,Success,6629,13524,Tier 2,low,Normal Activity
+EVT-10350,2026-11-16 10:27:53,192.168.1.79,192.168.1.57,57766,53,UDP,rbrown,Network Flow,allow,Success,565,9127,Tier 2,low,Normal Activity
+EVT-10351,2026-11-16 10:28:12,185.56.80.14,192.168.1.1,5063,23,TCP,unknown,SYN Probe,drop,N/A,64,0,Tier 2,medium,Port Scanning Indicator
+EVT-10352,2026-11-16 10:28:23,192.168.1.54,192.168.1.62,47678,8080,TCP,svc_web,Network Flow,allow,Success,6904,17623,Tier 2,low,Normal Activity
+EVT-10353,2026-11-16 10:28:58,192.168.1.40,192.168.1.20,58641,445,TCP,mchen,Authentication,allow,Success,1185,15214,Tier 1,low,Normal Activity
+EVT-10354,2026-11-16 10:29:13,58.17.33.56,192.168.1.15,34134,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,471,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10355,2026-11-16 10:29:45,10.0.0.22,10.0.0.15,42459,8080,HTTPS,svc_backup,Network Flow,allow,Success,7661,24325,Tier 1,info,Normal Activity
+EVT-10356,2026-11-16 10:30:25,192.168.1.51,192.168.1.76,62793,80,DNS,jdoe,Network Flow,allow,Success,3595,5403,Tier 1,low,Normal Activity
+EVT-10357,2026-11-16 10:31:07,103.21.244.9,192.168.1.50,43461,445,TCP,root,Failed Login Storm,blocked,Failure,266,237,Tier 1,high,Brute Force Indicator
+EVT-10358,2026-11-16 10:31:34,192.168.1.50,185.56.80.14,57807,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,648,463,Tier 1,critical,Malware Indicator
+EVT-10359,2026-11-16 10:32:10,192.168.1.70,51.204.216.41,59177,443,DNS,admin_local,Network Flow,allow,Success,3442,11362,Tier 3,low,Normal Activity
+EVT-10360,2026-11-16 10:32:45,81.246.106.21,192.168.1.100,2349,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2191,120,Tier 2,high,Denial of Service Indicator
+EVT-10361,2026-11-16 10:33:09,192.168.1.72,10.0.0.22,39204,443,UDP,djohnson,Network Flow,allow,Success,6292,15019,Tier 2,low,Normal Activity
+EVT-10362,2026-11-16 10:33:40,192.168.1.21,109.139.164.7,59452,445,DNS,svc_backup,Authentication,allow,Success,6925,2341,Tier 3,low,Normal Activity
+EVT-10363,2026-11-16 10:33:49,192.168.1.74,192.168.1.77,34665,443,UDP,asmith,Network Flow,allow,Success,7056,2388,Tier 1,info,Normal Activity
+EVT-10364,2026-11-16 10:33:57,58.17.33.56,192.168.1.100,18979,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2254,120,Tier 2,high,Denial of Service Indicator
+EVT-10365,2026-11-16 10:34:31,10.0.0.16,10.0.0.22,34770,443,HTTPS,rbrown,Network Flow,allow,Success,5066,15117,Tier 1,low,Normal Activity
+EVT-10366,2026-11-16 10:35:06,192.168.1.54,192.168.1.43,38691,53,TCP,svc_web,Network Flow,allow,Success,606,5838,Tier 3,low,Normal Activity
+EVT-10367,2026-11-16 10:35:24,91.240.118.172,192.168.1.1,15776,3306,TCP,unknown,SYN Probe,drop,N/A,46,0,Tier 2,medium,Port Scanning Indicator
+EVT-10368,2026-11-16 10:35:46,186.196.72.42,10.0.0.1,30657,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1498,304,Tier 1,medium,Suspicious Login
+EVT-10369,2026-11-16 10:36:21,189.32.161.109,192.168.1.100,40420,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,1517,120,Tier 2,high,Denial of Service Indicator
+EVT-10370,2026-11-16 10:36:40,192.168.1.49,10.0.0.25,50815,389,DNS,svc_backup,Authentication,allow,Success,3960,8757,Tier 1,low,Normal Activity
+EVT-10371,2026-11-16 10:37:18,194.26.135.11,192.168.1.1,39328,22,TCP,unknown,SYN Probe,drop,N/A,40,0,Tier 2,medium,Port Scanning Indicator
+EVT-10372,2026-11-16 10:37:55,81.246.106.21,192.168.1.15,48397,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,781,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10373,2026-11-16 10:38:38,192.168.1.48,192.168.1.71,36951,53,HTTPS,svc_backup,Network Flow,allow,Success,7257,9572,Tier 2,low,Normal Activity
+EVT-10374,2026-11-16 10:39:02,192.168.1.76,192.168.1.17,59250,445,HTTPS,mchen,Authentication,allow,Success,6108,1334,Tier 3,low,Normal Activity
+EVT-10375,2026-11-16 10:39:25,192.168.1.63,10.0.0.29,35082,8080,UDP,svc_backup,Network Flow,allow,Success,6151,23875,Tier 1,low,Normal Activity
+EVT-10376,2026-11-16 10:40:10,185.220.101.5,192.168.1.50,56623,3389,TCP,administrator,Failed Login Storm,blocked,Failure,405,146,Tier 1,high,Brute Force Indicator
+EVT-10377,2026-11-16 10:40:33,192.168.1.26,10.0.0.27,44765,445,HTTPS,jdoe,Authentication,allow,Success,2020,12141,Tier 1,low,Normal Activity
+EVT-10378,2026-11-16 10:40:57,192.168.1.52,10.0.0.9,52038,389,TCP,rbrown,Authentication,allow,Success,639,21287,Tier 3,low,Normal Activity
+EVT-10379,2026-11-16 10:41:41,192.168.1.34,10.0.0.22,57781,8080,HTTPS,svc_web,Network Flow,allow,Success,642,5440,Tier 1,low,Normal Activity
+EVT-10380,2026-11-16 10:42:07,10.0.0.7,192.168.1.68,42154,53,UDP,jdoe,Network Flow,allow,Success,4194,11399,Tier 3,low,Normal Activity
+EVT-10381,2026-11-16 10:42:32,192.168.1.10,192.168.1.36,43817,8080,UDP,rbrown,Network Flow,allow,Success,6632,3384,Tier 1,low,Normal Activity
+EVT-10382,2026-11-16 10:43:17,192.168.1.64,192.168.1.59,33073,80,UDP,svc_backup,Network Flow,allow,Success,7982,961,Tier 2,low,Normal Activity
+EVT-10383,2026-11-16 10:43:55,10.0.0.21,189.117.66.115,47596,445,HTTPS,djohnson,Authentication,allow,Success,1256,3865,Tier 2,low,Normal Activity
+EVT-10384,2026-11-16 10:44:19,192.168.1.15,158.97.81.40,62647,445,HTTPS,svc_web,Authentication,allow,Success,7474,23004,Tier 1,low,Normal Activity
+EVT-10385,2026-11-16 10:44:55,192.168.1.34,142.157.59.181,34021,443,UDP,mchen,Network Flow,allow,Success,1930,24554,Tier 1,low,Normal Activity
+EVT-10386,2026-11-16 10:45:10,10.0.0.26,192.168.1.14,57356,445,HTTPS,admin_local,Authentication,allow,Success,5065,2071,Tier 3,low,Normal Activity
+EVT-10387,2026-11-16 10:45:16,192.168.1.24,192.168.1.58,40867,8080,HTTPS,rbrown,Network Flow,allow,Success,5949,5517,Tier 1,low,Normal Activity
+EVT-10388,2026-11-16 10:46:01,192.168.1.63,10.0.0.19,50461,8080,UDP,svc_web,Network Flow,allow,Success,7004,3937,Tier 3,low,Normal Activity
+EVT-10389,2026-11-16 10:46:13,192.168.1.23,10.0.0.12,45858,53,UDP,svc_backup,Network Flow,allow,Success,5962,13926,Tier 2,low,Normal Activity
+EVT-10390,2026-11-16 10:46:53,192.168.1.36,192.168.1.71,54434,443,TCP,admin_local,Network Flow,allow,Success,5702,3416,Tier 1,low,Normal Activity
+EVT-10391,2026-11-16 10:47:29,192.168.1.21,192.168.1.19,39406,53,UDP,rbrown,Network Flow,allow,Success,2625,9154,Tier 2,info,Normal Activity
+EVT-10392,2026-11-16 10:47:45,192.168.1.50,185.56.80.14,58673,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,624,474,Tier 1,critical,Malware Indicator
+EVT-10393,2026-11-16 10:48:10,192.168.1.24,185.220.101.5,33401,443,UDP,svc_backup,Network Flow,allow,Success,3128,14843,Tier 3,low,Normal Activity
+EVT-10394,2026-11-16 10:48:20,192.168.1.53,142.157.59.181,58998,389,HTTPS,svc_web,Authentication,allow,Success,5851,16171,Tier 2,low,Normal Activity
+EVT-10395,2026-11-16 10:48:35,10.0.0.24,192.168.1.30,39564,389,DNS,rbrown,Authentication,allow,Success,1684,20531,Tier 2,low,Normal Activity
+EVT-10396,2026-11-16 10:49:19,10.0.0.22,10.0.0.28,41330,389,DNS,jdoe,Authentication,allow,Success,7471,13976,Tier 2,info,Normal Activity
+EVT-10397,2026-11-16 10:49:40,103.21.244.9,10.0.0.1,53087,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1494,568,Tier 1,medium,Suspicious Login
+EVT-10398,2026-11-16 10:50:21,193.60.193.167,10.0.0.1,51949,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1146,565,Tier 1,medium,Suspicious Login
+EVT-10399,2026-11-16 10:50:59,89.248.163.78,10.0.0.1,44183,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1477,427,Tier 1,medium,Suspicious Login
+EVT-10400,2026-11-16 10:51:34,10.0.0.21,192.168.1.29,36344,80,UDP,rbrown,Network Flow,allow,Success,7178,16747,Tier 1,info,Normal Activity
+EVT-10401,2026-11-16 10:52:10,192.168.1.52,192.168.1.16,47363,8080,DNS,svc_web,Network Flow,allow,Success,6893,8200,Tier 1,low,Normal Activity
+EVT-10402,2026-11-16 10:52:51,192.168.1.73,192.168.1.25,65363,445,TCP,jdoe,Authentication,allow,Success,3504,14011,Tier 1,low,Normal Activity
+EVT-10403,2026-11-16 10:52:56,185.56.80.14,192.168.1.1,64146,1433,TCP,unknown,SYN Probe,drop,N/A,60,0,Tier 2,medium,Port Scanning Indicator
+EVT-10404,2026-11-16 10:53:20,192.168.1.50,185.56.80.14,55930,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,926,471,Tier 1,critical,Malware Indicator
+EVT-10405,2026-11-16 10:53:54,192.168.1.50,185.56.80.14,61058,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,8642347,4344,Tier 1,critical,Data Exfiltration Indicator
+EVT-10406,2026-11-16 10:54:13,185.220.101.5,192.168.1.1,37734,8080,TCP,unknown,SYN Probe,drop,N/A,59,0,Tier 2,medium,Port Scanning Indicator
+EVT-10407,2026-11-16 10:54:56,10.0.0.19,192.168.1.67,40240,80,UDP,admin_local,Network Flow,allow,Success,2996,12137,Tier 3,low,Normal Activity
+EVT-10408,2026-11-16 10:55:19,192.168.1.57,192.168.1.15,43526,389,UDP,svc_web,Authentication,allow,Success,1076,8832,Tier 3,low,Normal Activity
+EVT-10409,2026-11-16 10:55:31,192.168.1.50,185.56.80.14,62026,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,19467966,2872,Tier 1,critical,Data Exfiltration Indicator
+EVT-10410,2026-11-16 10:55:48,89.248.163.78,10.0.0.1,54810,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1224,323,Tier 1,medium,Suspicious Login
+EVT-10411,2026-11-16 10:56:33,185.56.80.14,192.168.1.1,9099,8080,TCP,unknown,SYN Probe,drop,N/A,54,0,Tier 2,medium,Port Scanning Indicator
+EVT-10412,2026-11-16 10:57:07,186.196.72.42,10.0.0.1,34411,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1310,302,Tier 1,medium,Suspicious Login
+EVT-10413,2026-11-16 10:57:45,194.26.135.11,192.168.1.50,59173,3389,TCP,support,Failed Login Storm,blocked,Failure,210,277,Tier 1,high,Brute Force Indicator
+EVT-10414,2026-11-16 10:58:27,192.168.1.26,73.107.34.92,57977,389,UDP,djohnson,Authentication,allow,Success,3459,11734,Tier 2,low,Normal Activity
+EVT-10415,2026-11-16 10:58:40,10.0.0.12,192.168.1.75,52357,445,HTTPS,asmith,Authentication,allow,Success,1845,7371,Tier 3,low,Normal Activity
+EVT-10416,2026-11-16 10:59:07,78.16.199.71,192.168.1.100,65336,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2954,120,Tier 2,high,Denial of Service Indicator
+EVT-10417,2026-11-16 10:59:23,10.0.0.23,10.0.0.25,40331,53,DNS,svc_web,Network Flow,allow,Success,5723,17994,Tier 2,low,Normal Activity
+EVT-10418,2026-11-16 10:59:55,185.56.80.14,192.168.1.1,8001,21,TCP,unknown,SYN Probe,drop,N/A,52,0,Tier 2,medium,Port Scanning Indicator
+EVT-10419,2026-11-16 11:00:09,192.168.1.17,76.183.199.229,51551,445,HTTPS,mchen,Authentication,allow,Success,7076,2532,Tier 3,low,Normal Activity
+EVT-10420,2026-11-16 11:00:27,103.21.244.9,192.168.1.50,51753,3389,TCP,root,Failed Login Storm,blocked,Failure,435,272,Tier 1,high,Brute Force Indicator
+EVT-10421,2026-11-16 11:01:07,192.168.1.50,185.56.80.14,61895,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,499,389,Tier 1,critical,Malware Indicator
+EVT-10422,2026-11-16 11:01:30,194.26.135.11,10.0.0.1,42503,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1196,513,Tier 1,medium,Suspicious Login
+EVT-10423,2026-11-16 11:01:55,192.168.1.50,185.56.80.14,50914,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,5870082,4046,Tier 1,critical,Data Exfiltration Indicator
+EVT-10424,2026-11-16 11:02:16,192.168.1.66,10.0.0.16,56868,8080,UDP,asmith,Network Flow,allow,Success,2609,15206,Tier 1,low,Normal Activity
+EVT-10425,2026-11-16 11:02:25,192.168.1.32,192.168.1.25,57488,80,DNS,djohnson,Network Flow,allow,Success,4759,9158,Tier 1,low,Normal Activity
+EVT-10426,2026-11-16 11:02:46,192.168.1.69,192.168.1.29,35385,443,HTTPS,admin_local,Network Flow,allow,Success,6537,20992,Tier 3,low,Normal Activity
+EVT-10427,2026-11-16 11:03:10,10.0.0.8,192.168.1.19,53599,8080,UDP,mchen,Network Flow,allow,Success,4464,2734,Tier 3,low,Normal Activity
+EVT-10428,2026-11-16 11:03:49,192.168.1.21,192.168.1.37,54518,53,HTTPS,djohnson,Network Flow,allow,Success,1989,20759,Tier 3,low,Normal Activity
+EVT-10429,2026-11-16 11:04:29,91.240.118.172,192.168.1.1,1600,22,TCP,unknown,SYN Probe,drop,N/A,61,0,Tier 2,medium,Port Scanning Indicator
+EVT-10430,2026-11-16 11:04:56,10.0.0.17,10.0.0.14,48747,80,HTTPS,svc_web,Network Flow,allow,Success,7703,4215,Tier 2,low,Normal Activity
+EVT-10431,2026-11-16 11:05:19,192.168.1.76,192.168.1.57,61968,389,TCP,djohnson,Authentication,allow,Success,7558,21849,Tier 1,low,Normal Activity
+EVT-10432,2026-11-16 11:05:29,192.168.1.50,185.56.80.14,54637,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,41102879,3184,Tier 1,critical,Data Exfiltration Indicator
+EVT-10433,2026-11-16 11:05:34,192.168.1.36,192.168.1.37,60568,80,UDP,svc_web,Network Flow,allow,Success,5496,2863,Tier 3,low,Normal Activity
+EVT-10434,2026-11-16 11:05:40,192.168.1.52,185.56.80.14,36324,443,HTTPS,jdoe,Network Flow,allow,Success,4910,7959,Tier 2,low,Normal Activity
+EVT-10435,2026-11-16 11:06:13,192.168.1.65,192.168.1.59,40521,8080,TCP,jdoe,Network Flow,allow,Success,6392,24943,Tier 3,info,Normal Activity
+EVT-10436,2026-11-16 11:06:22,192.168.1.74,105.205.96.27,38437,53,DNS,svc_web,Network Flow,allow,Success,3436,22150,Tier 1,low,Normal Activity
+EVT-10437,2026-11-16 11:07:01,192.168.1.60,192.168.1.79,52099,445,UDP,djohnson,Authentication,allow,Success,5748,24398,Tier 3,low,Normal Activity
+EVT-10438,2026-11-16 11:07:06,10.0.0.6,185.220.101.5,33097,8080,DNS,jdoe,Network Flow,allow,Success,2696,7383,Tier 3,low,Normal Activity
+EVT-10439,2026-11-16 11:07:33,10.0.0.17,192.168.1.28,43316,443,UDP,djohnson,Network Flow,allow,Success,1791,4255,Tier 1,low,Normal Activity
+EVT-10440,2026-11-16 11:08:14,185.56.80.14,192.168.1.1,31253,3306,TCP,unknown,SYN Probe,drop,N/A,57,0,Tier 2,medium,Port Scanning Indicator
+EVT-10441,2026-11-16 11:08:23,192.168.1.18,58.17.33.56,64696,53,HTTPS,mchen,Network Flow,allow,Success,5699,21978,Tier 1,low,Normal Activity
+EVT-10442,2026-11-16 11:09:07,192.168.1.34,192.168.1.67,54286,8080,HTTPS,mchen,Network Flow,allow,Success,4833,19074,Tier 2,low,Normal Activity
+EVT-10443,2026-11-16 11:09:39,192.168.1.50,193.60.193.167,61349,53,HTTPS,mchen,Network Flow,allow,Success,5767,24518,Tier 2,low,Normal Activity
+EVT-10444,2026-11-16 11:10:13,192.168.1.49,192.168.1.23,44287,445,TCP,djohnson,Authentication,allow,Success,7234,5087,Tier 3,low,Normal Activity
+EVT-10445,2026-11-16 11:10:58,192.168.1.19,192.168.1.74,34812,8080,DNS,asmith,Network Flow,allow,Success,7624,1701,Tier 3,low,Normal Activity
+EVT-10446,2026-11-16 11:11:37,192.168.1.29,192.168.1.38,51838,443,DNS,jdoe,Network Flow,allow,Success,3450,12423,Tier 3,info,Normal Activity
+EVT-10447,2026-11-16 11:11:57,185.56.80.14,192.168.1.1,45861,23,TCP,unknown,SYN Probe,drop,N/A,64,0,Tier 2,medium,Port Scanning Indicator
+EVT-10448,2026-11-16 11:12:34,192.168.1.30,130.112.78.17,42349,445,DNS,svc_backup,Authentication,allow,Success,531,7670,Tier 2,low,Normal Activity
+EVT-10449,2026-11-16 11:12:55,192.168.1.15,192.168.1.76,56442,389,DNS,rbrown,Authentication,allow,Success,7421,2021,Tier 1,low,Normal Activity
+EVT-10450,2026-11-16 11:13:20,192.168.1.76,192.168.1.45,50024,8080,UDP,svc_web,Network Flow,allow,Success,5554,12903,Tier 2,low,Normal Activity
+EVT-10451,2026-11-16 11:13:29,192.168.1.58,192.168.1.38,59365,53,HTTPS,rbrown,Network Flow,allow,Success,6693,16297,Tier 3,info,Normal Activity
+EVT-10452,2026-11-16 11:13:42,192.168.1.39,51.204.216.41,46629,443,UDP,mchen,Network Flow,allow,Success,3167,20227,Tier 3,low,Normal Activity
+EVT-10453,2026-11-16 11:14:01,192.168.1.52,192.168.1.71,64147,389,UDP,mchen,Authentication,allow,Success,5502,13964,Tier 1,low,Normal Activity
+EVT-10454,2026-11-16 11:14:14,192.168.1.30,186.196.72.42,35336,8080,UDP,admin_local,Network Flow,allow,Success,1562,8962,Tier 1,low,Normal Activity
+EVT-10455,2026-11-16 11:14:44,10.0.0.7,10.0.0.27,51344,80,UDP,rbrown,Network Flow,allow,Success,5168,15947,Tier 2,low,Normal Activity
+EVT-10456,2026-11-16 11:15:15,10.0.0.9,192.168.1.33,50103,443,HTTPS,rbrown,Network Flow,allow,Success,5086,19852,Tier 1,low,Normal Activity
+EVT-10457,2026-11-16 11:15:44,192.168.1.12,186.196.72.42,60279,443,TCP,mchen,Network Flow,allow,Success,4098,20644,Tier 3,info,Normal Activity
+EVT-10458,2026-11-16 11:16:23,192.168.1.25,78.16.199.71,32846,445,DNS,svc_web,Authentication,allow,Success,3234,1923,Tier 3,low,Normal Activity
+EVT-10459,2026-11-16 11:16:42,192.168.1.50,185.56.80.14,64950,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,30584348,2435,Tier 1,critical,Data Exfiltration Indicator
+EVT-10460,2026-11-16 11:17:24,91.240.118.172,192.168.1.1,38780,22,TCP,unknown,SYN Probe,drop,N/A,53,0,Tier 2,medium,Port Scanning Indicator
+EVT-10461,2026-11-16 11:17:37,192.168.1.39,192.168.1.20,51332,8080,DNS,djohnson,Network Flow,allow,Success,1748,679,Tier 3,low,Normal Activity
+EVT-10462,2026-11-16 11:17:42,192.168.1.25,192.168.1.58,46230,445,HTTPS,svc_web,Authentication,allow,Success,3167,3992,Tier 1,low,Normal Activity
+EVT-10463,2026-11-16 11:18:24,192.168.1.78,192.168.1.56,50827,445,DNS,asmith,Authentication,allow,Success,3585,18591,Tier 3,low,Normal Activity
+EVT-10464,2026-11-16 11:18:52,192.168.1.71,105.205.96.27,55335,445,DNS,mchen,Authentication,allow,Success,7204,22103,Tier 1,low,Normal Activity
+EVT-10465,2026-11-16 11:19:25,45.142.212.33,192.168.1.50,43285,22,TCP,support,Failed Login Storm,blocked,Failure,325,186,Tier 1,high,Brute Force Indicator
+EVT-10466,2026-11-16 11:20:05,10.0.0.22,192.168.1.30,58268,445,TCP,jdoe,Authentication,allow,Success,6944,5262,Tier 2,low,Normal Activity
+EVT-10467,2026-11-16 11:20:37,192.168.1.43,91.240.118.172,35242,445,DNS,svc_web,Authentication,allow,Success,5229,22001,Tier 3,low,Normal Activity
+EVT-10468,2026-11-16 11:21:20,192.168.1.32,192.168.1.66,33469,443,HTTPS,asmith,Network Flow,allow,Success,475,20144,Tier 3,low,Normal Activity
+EVT-10469,2026-11-16 11:21:39,10.0.0.21,189.117.66.115,32786,443,TCP,djohnson,Network Flow,allow,Success,6587,13588,Tier 2,low,Normal Activity
+EVT-10470,2026-11-16 11:22:09,192.168.1.76,185.56.80.14,38677,8080,HTTPS,svc_backup,Network Flow,allow,Success,3046,9560,Tier 1,low,Normal Activity
+EVT-10471,2026-11-16 11:22:26,192.168.1.61,192.168.1.43,44239,389,TCP,jdoe,Authentication,allow,Success,4321,10142,Tier 2,low,Normal Activity
+EVT-10472,2026-11-16 11:23:03,192.168.1.50,185.56.80.14,57348,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,34713700,4956,Tier 1,critical,Data Exfiltration Indicator
+EVT-10473,2026-11-16 11:23:32,192.168.1.41,192.168.1.68,62961,8080,TCP,rbrown,Network Flow,allow,Success,1152,8948,Tier 1,low,Normal Activity
+EVT-10474,2026-11-16 11:23:51,193.60.193.167,10.0.0.1,56219,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1123,511,Tier 1,medium,Suspicious Login
+EVT-10475,2026-11-16 11:24:18,192.168.1.11,192.168.1.43,49037,53,TCP,svc_web,Network Flow,allow,Success,5718,11706,Tier 1,low,Normal Activity
+EVT-10476,2026-11-16 11:24:34,192.168.1.55,130.112.78.17,50402,443,UDP,rbrown,Network Flow,allow,Success,6238,7042,Tier 1,low,Normal Activity
+EVT-10477,2026-11-16 11:24:55,192.168.1.35,10.0.0.14,56100,443,TCP,jdoe,Network Flow,allow,Success,7738,3071,Tier 3,low,Normal Activity
+EVT-10478,2026-11-16 11:25:31,192.168.1.79,192.168.1.71,57094,8080,HTTPS,rbrown,Network Flow,allow,Success,7557,19325,Tier 2,low,Normal Activity
+EVT-10479,2026-11-16 11:26:08,192.168.1.38,192.168.1.26,36316,8080,DNS,rbrown,Network Flow,allow,Success,7897,18219,Tier 1,low,Normal Activity
+EVT-10480,2026-11-16 11:26:38,192.168.1.50,185.56.80.14,54879,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,724,189,Tier 1,critical,Malware Indicator
+EVT-10481,2026-11-16 11:27:16,10.0.0.23,109.139.164.7,57634,8080,TCP,svc_backup,Network Flow,allow,Success,3162,20579,Tier 2,low,Normal Activity
+EVT-10482,2026-11-16 11:27:37,192.168.1.70,192.168.1.53,56749,443,DNS,svc_web,Network Flow,allow,Success,1924,14232,Tier 3,low,Normal Activity
+EVT-10483,2026-11-16 11:28:05,185.220.101.5,192.168.1.1,30562,23,TCP,unknown,SYN Probe,drop,N/A,58,0,Tier 2,medium,Port Scanning Indicator
+EVT-10484,2026-11-16 11:28:18,193.60.193.167,192.168.1.15,56679,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,501,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10485,2026-11-16 11:28:40,185.56.80.14,192.168.1.1,29349,139,TCP,unknown,SYN Probe,drop,N/A,46,0,Tier 2,medium,Port Scanning Indicator
+EVT-10486,2026-11-16 11:28:54,91.240.118.172,192.168.1.1,10824,443,TCP,unknown,SYN Probe,drop,N/A,40,0,Tier 2,medium,Port Scanning Indicator
+EVT-10487,2026-11-16 11:29:10,192.168.1.27,10.0.0.15,53459,389,HTTPS,djohnson,Authentication,allow,Success,4805,19106,Tier 1,low,Normal Activity
+EVT-10488,2026-11-16 11:29:25,192.168.1.42,10.0.0.15,39079,389,HTTPS,djohnson,Authentication,allow,Success,3157,12306,Tier 3,low,Normal Activity
+EVT-10489,2026-11-16 11:29:46,192.168.1.62,58.17.33.56,44206,53,HTTPS,svc_backup,Network Flow,allow,Success,5714,17226,Tier 2,low,Normal Activity
+EVT-10490,2026-11-16 11:30:19,192.168.1.50,185.56.80.14,61638,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,884,274,Tier 1,critical,Malware Indicator
+EVT-10491,2026-11-16 11:30:53,192.168.1.28,10.0.0.16,54879,389,DNS,jdoe,Authentication,allow,Success,848,5808,Tier 2,low,Normal Activity
+EVT-10492,2026-11-16 11:31:18,51.204.216.41,10.0.0.1,49837,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1460,502,Tier 1,medium,Suspicious Login
+EVT-10493,2026-11-16 11:31:40,192.168.1.50,185.56.80.14,61052,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,1021,428,Tier 1,critical,Malware Indicator
+EVT-10494,2026-11-16 11:32:18,192.168.1.50,185.56.80.14,62717,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,16228528,1753,Tier 1,critical,Data Exfiltration Indicator
+EVT-10495,2026-11-16 11:32:24,192.168.1.40,10.0.0.24,38015,443,UDP,svc_web,Network Flow,allow,Success,1043,3631,Tier 1,low,Normal Activity
+EVT-10496,2026-11-16 11:32:59,192.168.1.13,192.168.1.77,38223,80,HTTPS,mchen,Network Flow,allow,Success,890,21957,Tier 2,low,Normal Activity
+EVT-10497,2026-11-16 11:33:19,194.26.135.11,192.168.1.50,44142,22,TCP,support,Failed Login Storm,blocked,Failure,207,107,Tier 1,high,Brute Force Indicator
+EVT-10498,2026-11-16 11:33:26,73.107.34.92,10.0.0.1,58319,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1287,539,Tier 1,medium,Suspicious Login
+EVT-10499,2026-11-16 11:34:05,192.168.1.50,185.56.80.14,63728,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,14067407,4971,Tier 1,critical,Data Exfiltration Indicator
+EVT-10500,2026-11-16 11:34:44,10.0.0.11,10.0.0.16,61274,8080,HTTPS,svc_backup,Network Flow,allow,Success,4145,18183,Tier 1,low,Normal Activity
+EVT-10501,2026-11-16 11:35:17,192.168.1.62,105.205.96.27,33459,80,UDP,svc_backup,Network Flow,allow,Success,2549,15874,Tier 3,info,Normal Activity
+EVT-10502,2026-11-16 11:35:53,192.168.1.50,185.56.80.14,64784,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,25106521,1037,Tier 1,critical,Data Exfiltration Indicator
+EVT-10503,2026-11-16 11:36:25,45.142.212.33,192.168.1.50,40236,445,TCP,guest,Failed Login Storm,blocked,Failure,216,205,Tier 1,high,Brute Force Indicator
+EVT-10504,2026-11-16 11:37:05,192.168.1.41,191.85.222.161,57564,443,HTTPS,jdoe,Network Flow,allow,Success,3658,20990,Tier 1,low,Normal Activity
+EVT-10505,2026-11-16 11:37:49,91.240.118.172,192.168.1.1,18840,80,TCP,unknown,SYN Probe,drop,N/A,60,0,Tier 2,medium,Port Scanning Indicator
+EVT-10506,2026-11-16 11:38:28,194.26.135.11,192.168.1.1,13344,22,TCP,unknown,SYN Probe,drop,N/A,45,0,Tier 2,medium,Port Scanning Indicator
+EVT-10507,2026-11-16 11:38:41,10.0.0.16,192.168.1.67,50602,445,DNS,asmith,Authentication,allow,Success,2826,1135,Tier 1,info,Normal Activity
+EVT-10508,2026-11-16 11:39:20,192.168.1.23,78.16.199.71,61500,445,TCP,asmith,Authentication,allow,Success,938,5437,Tier 1,low,Normal Activity
+EVT-10509,2026-11-16 11:39:46,192.168.1.73,192.168.1.69,34847,53,TCP,mchen,Network Flow,allow,Success,659,9232,Tier 2,info,Normal Activity
+EVT-10510,2026-11-16 11:40:21,192.168.1.42,192.168.1.11,40760,445,UDP,svc_web,Authentication,allow,Success,6517,15014,Tier 1,low,Normal Activity
+EVT-10511,2026-11-16 11:40:28,10.0.0.29,192.168.1.76,46428,389,DNS,djohnson,Authentication,allow,Success,7869,11086,Tier 1,low,Normal Activity
+EVT-10512,2026-11-16 11:40:35,103.21.244.9,192.168.1.50,48300,3389,TCP,oracle,Failed Login Storm,blocked,Failure,272,150,Tier 1,high,Brute Force Indicator
+EVT-10513,2026-11-16 11:41:03,192.168.1.50,185.56.80.14,56288,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,371,248,Tier 1,critical,Malware Indicator
+EVT-10514,2026-11-16 11:41:48,192.168.1.11,51.204.216.41,40609,389,UDP,admin_local,Authentication,allow,Success,544,19540,Tier 3,low,Normal Activity
+EVT-10515,2026-11-16 11:42:31,192.168.1.21,68.165.172.44,38758,445,HTTPS,admin_local,Authentication,allow,Success,689,12149,Tier 3,low,Normal Activity
+EVT-10516,2026-11-16 11:43:10,45.142.212.33,192.168.1.50,55985,22,TCP,guest,Failed Login Storm,blocked,Failure,405,265,Tier 1,high,Brute Force Indicator
+EVT-10517,2026-11-16 11:43:37,194.26.135.11,192.168.1.1,49074,25,TCP,unknown,SYN Probe,drop,N/A,40,0,Tier 2,medium,Port Scanning Indicator
+EVT-10518,2026-11-16 11:44:06,192.168.1.27,185.220.101.5,64572,445,DNS,djohnson,Authentication,allow,Success,4646,23340,Tier 2,low,Normal Activity
+EVT-10519,2026-11-16 11:44:22,192.168.1.51,192.168.1.45,43276,80,UDP,rbrown,Network Flow,allow,Success,2622,9129,Tier 3,low,Normal Activity
+EVT-10520,2026-11-16 11:44:27,194.26.135.11,192.168.1.50,46079,22,TCP,support,Failed Login Storm,blocked,Failure,306,298,Tier 1,high,Brute Force Indicator
+EVT-10521,2026-11-16 11:45:11,10.0.0.27,192.66.185.84,58162,443,DNS,mchen,Network Flow,allow,Success,5222,9777,Tier 2,low,Normal Activity
+EVT-10522,2026-11-16 11:45:36,192.168.1.76,192.168.1.15,41272,443,TCP,asmith,Network Flow,allow,Success,1076,16404,Tier 1,info,Normal Activity
+EVT-10523,2026-11-16 11:46:17,192.168.1.59,192.168.1.77,49541,80,HTTPS,asmith,Network Flow,allow,Success,5163,24022,Tier 1,info,Normal Activity
+EVT-10524,2026-11-16 11:46:35,91.240.118.172,10.0.0.1,45337,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1454,331,Tier 1,medium,Suspicious Login
+EVT-10525,2026-11-16 11:47:03,192.168.1.63,10.0.0.25,36588,8080,HTTPS,admin_local,Network Flow,allow,Success,6215,2806,Tier 2,info,Normal Activity
+EVT-10526,2026-11-16 11:47:21,192.168.1.50,185.56.80.14,52334,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,11793102,3970,Tier 1,critical,Data Exfiltration Indicator
+EVT-10527,2026-11-16 11:47:40,192.168.1.34,189.117.66.115,44492,8080,DNS,jdoe,Network Flow,allow,Success,6477,21426,Tier 3,low,Normal Activity
+EVT-10528,2026-11-16 11:48:14,124.30.228.60,10.0.0.1,58928,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,906,385,Tier 1,medium,Suspicious Login
+EVT-10529,2026-11-16 11:48:30,192.168.1.74,192.168.1.30,61801,53,HTTPS,svc_backup,Network Flow,allow,Success,7121,12680,Tier 2,low,Normal Activity
+EVT-10530,2026-11-16 11:49:02,185.220.101.5,192.168.1.1,40896,25,TCP,unknown,SYN Probe,drop,N/A,58,0,Tier 2,medium,Port Scanning Indicator
+EVT-10531,2026-11-16 11:49:41,10.0.0.5,192.168.1.42,56361,389,DNS,svc_web,Authentication,allow,Success,201,24299,Tier 1,low,Normal Activity
+EVT-10532,2026-11-16 11:50:24,192.168.1.27,192.168.1.48,33198,53,UDP,asmith,Network Flow,allow,Success,7210,10818,Tier 1,low,Normal Activity
+EVT-10533,2026-11-16 11:50:46,186.196.72.42,192.168.1.100,37483,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2668,120,Tier 2,high,Denial of Service Indicator
+EVT-10534,2026-11-16 11:51:27,192.168.1.14,192.168.1.29,41838,53,HTTPS,asmith,Network Flow,allow,Success,2108,8896,Tier 2,info,Normal Activity
+EVT-10535,2026-11-16 11:51:57,192.168.1.37,10.0.0.27,54047,389,UDP,rbrown,Authentication,allow,Success,6964,23096,Tier 3,low,Normal Activity
+EVT-10536,2026-11-16 11:52:08,192.168.1.48,130.112.78.17,57773,80,TCP,svc_backup,Network Flow,allow,Success,3050,14731,Tier 2,low,Normal Activity
+EVT-10537,2026-11-16 11:52:20,192.168.1.50,185.56.80.14,56581,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,1021,462,Tier 1,critical,Malware Indicator
+EVT-10538,2026-11-16 11:53:03,191.85.222.161,192.168.1.100,4571,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2124,120,Tier 2,high,Denial of Service Indicator
+EVT-10539,2026-11-16 11:53:41,192.168.1.79,192.168.1.51,47238,443,TCP,svc_web,Network Flow,allow,Success,3850,20001,Tier 3,low,Normal Activity
+EVT-10540,2026-11-16 11:54:00,192.168.1.60,138.164.77.207,38177,389,TCP,svc_web,Authentication,allow,Success,2350,3287,Tier 2,low,Normal Activity
+EVT-10541,2026-11-16 11:54:13,194.26.135.11,192.168.1.50,58327,22,TCP,test,Failed Login Storm,blocked,Failure,322,266,Tier 1,high,Brute Force Indicator
+EVT-10542,2026-11-16 11:54:54,10.0.0.13,192.168.1.77,48905,443,TCP,djohnson,Network Flow,allow,Success,6563,14592,Tier 2,low,Normal Activity
+EVT-10543,2026-11-16 11:55:35,10.0.0.20,192.168.1.56,55594,443,HTTPS,svc_backup,Network Flow,allow,Success,5065,21976,Tier 1,low,Normal Activity
+EVT-10544,2026-11-16 11:55:50,75.107.81.117,192.168.1.15,50420,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,524,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10545,2026-11-16 11:56:23,192.168.1.39,81.246.106.21,42991,445,TCP,jdoe,Authentication,allow,Success,6258,2287,Tier 1,low,Normal Activity
+EVT-10546,2026-11-16 11:56:37,192.168.1.50,185.56.80.14,58578,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,270,303,Tier 1,critical,Malware Indicator
+EVT-10547,2026-11-16 11:56:49,192.168.1.70,109.139.164.7,46653,443,HTTPS,rbrown,Network Flow,allow,Success,5303,24418,Tier 1,low,Normal Activity
+EVT-10548,2026-11-16 11:56:55,10.0.0.19,192.168.1.42,43930,80,HTTPS,asmith,Network Flow,allow,Success,6665,23323,Tier 3,low,Normal Activity
+EVT-10549,2026-11-16 11:57:29,103.21.244.9,10.0.0.1,32182,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1197,438,Tier 1,medium,Suspicious Login
+EVT-10550,2026-11-16 11:57:57,192.168.1.50,185.56.80.14,49777,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,555,460,Tier 1,critical,Malware Indicator
+EVT-10551,2026-11-16 11:58:26,192.168.1.58,10.0.0.25,39295,53,DNS,jdoe,Network Flow,allow,Success,1727,7016,Tier 3,low,Normal Activity
+EVT-10552,2026-11-16 11:59:06,45.142.212.33,192.168.1.100,3629,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2006,120,Tier 2,high,Denial of Service Indicator
+EVT-10553,2026-11-16 11:59:44,192.168.1.72,192.168.1.30,33972,53,HTTPS,svc_backup,Network Flow,allow,Success,5321,10406,Tier 1,low,Normal Activity
+EVT-10554,2026-11-16 12:00:21,192.168.1.17,192.168.1.59,34699,8080,HTTPS,asmith,Network Flow,allow,Success,1442,11699,Tier 2,low,Normal Activity
+EVT-10555,2026-11-16 12:00:31,168.107.79.237,10.0.0.1,52216,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1427,416,Tier 1,medium,Suspicious Login
+EVT-10556,2026-11-16 12:01:02,192.168.1.29,192.168.1.49,54348,389,UDP,asmith,Authentication,allow,Success,5545,5040,Tier 3,low,Normal Activity
+EVT-10557,2026-11-16 12:01:19,192.168.1.50,185.56.80.14,59277,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,961,489,Tier 1,critical,Malware Indicator
+EVT-10558,2026-11-16 12:01:57,124.30.228.60,192.168.1.100,60596,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,1797,120,Tier 2,high,Denial of Service Indicator
+EVT-10559,2026-11-16 12:02:38,73.107.34.92,192.168.1.100,5468,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2641,120,Tier 2,high,Denial of Service Indicator
+EVT-10560,2026-11-16 12:03:17,192.168.1.50,185.56.80.14,53031,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,17357105,2300,Tier 1,critical,Data Exfiltration Indicator
+EVT-10561,2026-11-16 12:03:31,73.107.34.92,10.0.0.1,58840,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1223,510,Tier 1,medium,Suspicious Login
+EVT-10562,2026-11-16 12:03:55,10.0.0.16,192.168.1.45,42726,443,TCP,mchen,Network Flow,allow,Success,1713,1358,Tier 3,low,Normal Activity
+EVT-10563,2026-11-16 12:04:38,192.168.1.39,192.168.1.39,34477,53,TCP,rbrown,Network Flow,allow,Success,1298,16960,Tier 3,low,Normal Activity
+EVT-10564,2026-11-16 12:05:06,192.168.1.59,192.168.1.27,43501,443,UDP,admin_local,Network Flow,allow,Success,3547,991,Tier 2,low,Normal Activity
+EVT-10565,2026-11-16 12:05:25,45.142.212.33,192.168.1.50,46703,22,TCP,administrator,Failed Login Storm,blocked,Failure,344,257,Tier 1,high,Brute Force Indicator
+EVT-10566,2026-11-16 12:06:01,143.51.104.91,10.0.0.1,59084,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1052,518,Tier 1,medium,Suspicious Login
+EVT-10567,2026-11-16 12:06:31,194.26.135.11,192.168.1.50,50253,3389,TCP,support,Failed Login Storm,blocked,Failure,412,252,Tier 1,high,Brute Force Indicator
+EVT-10568,2026-11-16 12:07:10,10.0.0.25,192.168.1.76,39932,389,DNS,admin_local,Authentication,allow,Success,7390,8551,Tier 3,low,Normal Activity
+EVT-10569,2026-11-16 12:07:17,192.168.1.76,192.168.1.16,45210,53,DNS,svc_web,Network Flow,allow,Success,7444,10479,Tier 2,low,Normal Activity
+EVT-10570,2026-11-16 12:07:49,192.168.1.16,192.168.1.28,63149,445,DNS,jdoe,Authentication,allow,Success,6119,16905,Tier 1,low,Normal Activity
+EVT-10571,2026-11-16 12:08:31,192.168.1.50,185.56.80.14,53585,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,31378260,2693,Tier 1,critical,Data Exfiltration Indicator
+EVT-10572,2026-11-16 12:08:56,192.168.1.32,10.0.0.26,46001,389,TCP,djohnson,Authentication,allow,Success,2854,23166,Tier 3,low,Normal Activity
+EVT-10573,2026-11-16 12:09:11,198.51.100.24,10.0.0.1,32988,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,916,530,Tier 1,medium,Suspicious Login
+EVT-10574,2026-11-16 12:09:56,192.168.1.77,10.0.0.28,43247,389,DNS,admin_local,Authentication,allow,Success,6493,6099,Tier 2,low,Normal Activity
+EVT-10575,2026-11-16 12:10:10,192.168.1.28,194.26.135.11,60265,53,HTTPS,rbrown,Network Flow,allow,Success,2565,21027,Tier 1,low,Normal Activity
+EVT-10576,2026-11-16 12:10:23,192.168.1.50,185.56.80.14,49267,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,21985990,1050,Tier 1,critical,Data Exfiltration Indicator
+EVT-10577,2026-11-16 12:10:57,192.168.1.73,192.168.1.10,65107,443,UDP,rbrown,Network Flow,allow,Success,3917,13939,Tier 2,info,Normal Activity
+EVT-10578,2026-11-16 12:11:40,10.0.0.5,64.68.220.9,46375,80,UDP,mchen,Network Flow,allow,Success,651,21906,Tier 2,info,Normal Activity
+EVT-10579,2026-11-16 12:11:47,105.205.96.27,10.0.0.1,40849,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,889,325,Tier 1,medium,Suspicious Login
+EVT-10580,2026-11-16 12:11:58,192.168.1.32,158.97.81.40,44395,389,HTTPS,admin_local,Authentication,allow,Success,962,10307,Tier 2,low,Normal Activity
+EVT-10581,2026-11-16 12:12:27,194.26.135.11,192.168.1.1,56291,445,TCP,unknown,SYN Probe,drop,N/A,42,0,Tier 2,medium,Port Scanning Indicator
+EVT-10582,2026-11-16 12:12:50,192.168.1.25,192.168.1.45,54343,8080,DNS,asmith,Network Flow,allow,Success,5900,7350,Tier 3,info,Normal Activity
+EVT-10583,2026-11-16 12:13:31,168.107.79.237,10.0.0.1,32872,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1295,447,Tier 1,medium,Suspicious Login
+EVT-10584,2026-11-16 12:14:03,192.168.1.50,130.112.78.17,55958,443,DNS,rbrown,Network Flow,allow,Success,4234,6395,Tier 3,low,Normal Activity
+EVT-10585,2026-11-16 12:14:26,103.21.244.9,192.168.1.15,33873,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,462,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10586,2026-11-16 12:15:00,192.168.1.25,192.168.1.36,59941,389,TCP,svc_backup,Authentication,allow,Success,3064,18863,Tier 3,low,Normal Activity
+EVT-10587,2026-11-16 12:15:45,192.168.1.46,185.56.80.14,52938,53,HTTPS,admin_local,Network Flow,allow,Success,1132,22973,Tier 2,low,Normal Activity
+EVT-10588,2026-11-16 12:16:26,192.168.1.13,192.168.1.34,54428,53,DNS,rbrown,Network Flow,allow,Success,6731,1665,Tier 3,low,Normal Activity
+EVT-10589,2026-11-16 12:16:40,192.168.1.78,192.168.1.69,59896,445,TCP,djohnson,Authentication,allow,Success,4828,24255,Tier 3,low,Normal Activity
+EVT-10590,2026-11-16 12:17:19,10.0.0.8,192.168.1.55,37107,443,HTTPS,admin_local,Network Flow,allow,Success,2978,12795,Tier 3,low,Normal Activity
+EVT-10591,2026-11-16 12:17:34,192.168.1.59,198.51.100.24,52971,445,HTTPS,admin_local,Authentication,allow,Success,2424,14061,Tier 1,low,Normal Activity
+EVT-10592,2026-11-16 12:17:54,192.168.1.48,105.205.96.27,44237,80,HTTPS,admin_local,Network Flow,allow,Success,6571,7122,Tier 1,low,Normal Activity
+EVT-10593,2026-11-16 12:18:00,45.142.212.33,192.168.1.50,46232,3389,TCP,test,Failed Login Storm,blocked,Failure,388,179,Tier 1,high,Brute Force Indicator
+EVT-10594,2026-11-16 12:18:25,192.168.1.22,192.168.1.76,41465,443,TCP,rbrown,Network Flow,allow,Success,3375,23885,Tier 3,low,Normal Activity
+EVT-10595,2026-11-16 12:18:49,192.168.1.50,185.56.80.14,52005,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,27366696,2912,Tier 1,critical,Data Exfiltration Indicator
+EVT-10596,2026-11-16 12:18:56,10.0.0.19,192.168.1.12,53224,445,UDP,svc_backup,Authentication,allow,Success,1842,6809,Tier 2,low,Normal Activity
+EVT-10597,2026-11-16 12:19:21,103.21.244.9,192.168.1.50,48934,22,TCP,administrator,Failed Login Storm,blocked,Failure,260,129,Tier 1,high,Brute Force Indicator
+EVT-10598,2026-11-16 12:19:26,192.168.1.50,185.56.80.14,52506,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,18863173,3222,Tier 1,critical,Data Exfiltration Indicator
+EVT-10599,2026-11-16 12:19:53,192.168.1.44,158.97.81.40,48812,443,TCP,djohnson,Network Flow,allow,Success,5223,11599,Tier 3,low,Normal Activity
+EVT-10600,2026-11-16 12:20:06,10.0.0.21,191.85.222.161,36293,80,DNS,svc_web,Network Flow,allow,Success,1666,23590,Tier 3,low,Normal Activity
+EVT-10601,2026-11-16 12:20:51,91.240.118.172,192.168.1.1,30242,1433,TCP,unknown,SYN Probe,drop,N/A,51,0,Tier 2,medium,Port Scanning Indicator
+EVT-10602,2026-11-16 12:21:15,192.168.1.35,10.0.0.20,37915,389,UDP,jdoe,Authentication,allow,Success,6858,23391,Tier 2,info,Normal Activity
+EVT-10603,2026-11-16 12:21:39,143.51.104.91,10.0.0.1,45418,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1037,414,Tier 1,medium,Suspicious Login
+EVT-10604,2026-11-16 12:21:53,192.168.1.50,185.56.80.14,57607,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,628,328,Tier 1,critical,Malware Indicator
+EVT-10605,2026-11-16 12:22:09,138.164.77.207,10.0.0.1,55846,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1132,532,Tier 1,medium,Suspicious Login
+EVT-10606,2026-11-16 12:22:45,192.168.1.70,103.181.78.180,62995,443,HTTPS,svc_backup,Network Flow,allow,Success,5151,19331,Tier 1,low,Normal Activity
+EVT-10607,2026-11-16 12:23:15,103.21.244.9,192.168.1.1,22380,445,TCP,unknown,SYN Probe,drop,N/A,60,0,Tier 2,medium,Port Scanning Indicator
+EVT-10608,2026-11-16 12:23:24,194.26.135.11,192.168.1.50,53133,445,TCP,test,Failed Login Storm,blocked,Failure,242,258,Tier 1,high,Brute Force Indicator
+EVT-10609,2026-11-16 12:23:44,192.168.1.71,192.168.1.53,46415,445,DNS,svc_web,Authentication,allow,Success,4846,11713,Tier 3,low,Normal Activity
+EVT-10610,2026-11-16 12:24:00,185.56.80.14,10.0.0.1,54227,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1387,549,Tier 1,medium,Suspicious Login
+EVT-10611,2026-11-16 12:24:12,192.168.1.69,192.168.1.22,61945,443,HTTPS,svc_web,Network Flow,allow,Success,770,20103,Tier 1,low,Normal Activity
+EVT-10612,2026-11-16 12:24:55,194.26.135.11,192.168.1.50,50728,3389,TCP,oracle,Failed Login Storm,blocked,Failure,151,123,Tier 1,high,Brute Force Indicator
+EVT-10613,2026-11-16 12:25:13,185.56.80.14,192.168.1.1,60219,8080,TCP,unknown,SYN Probe,drop,N/A,60,0,Tier 2,medium,Port Scanning Indicator
+EVT-10614,2026-11-16 12:25:18,45.142.212.33,192.168.1.50,54843,445,TCP,guest,Failed Login Storm,blocked,Failure,319,257,Tier 1,high,Brute Force Indicator
+EVT-10615,2026-11-16 12:25:59,192.168.1.36,192.168.1.50,52411,8080,HTTPS,svc_web,Network Flow,allow,Success,6080,11780,Tier 1,low,Normal Activity
+EVT-10616,2026-11-16 12:26:43,142.157.59.181,192.168.1.15,57775,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,515,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10617,2026-11-16 12:27:06,10.0.0.5,192.168.1.10,56311,80,HTTPS,admin_local,Network Flow,allow,Success,2127,14646,Tier 3,low,Normal Activity
+EVT-10618,2026-11-16 12:27:51,192.168.1.58,192.168.1.65,46610,445,UDP,rbrown,Authentication,allow,Success,1339,6667,Tier 3,low,Normal Activity
+EVT-10619,2026-11-16 12:28:19,45.142.212.33,192.168.1.1,19929,3306,TCP,unknown,SYN Probe,drop,N/A,44,0,Tier 2,medium,Port Scanning Indicator
+EVT-10620,2026-11-16 12:28:32,10.0.0.17,68.165.172.44,61389,443,TCP,mchen,Network Flow,allow,Success,5461,14126,Tier 2,low,Normal Activity
+EVT-10621,2026-11-16 12:29:15,192.168.1.50,185.56.80.14,55043,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,35493889,3086,Tier 1,critical,Data Exfiltration Indicator
+EVT-10622,2026-11-16 12:29:47,192.168.1.67,192.168.1.38,44944,389,TCP,rbrown,Authentication,allow,Success,7137,24450,Tier 1,low,Normal Activity
+EVT-10623,2026-11-16 12:30:09,192.168.1.79,192.168.1.14,35249,8080,DNS,svc_backup,Network Flow,allow,Success,1127,19514,Tier 2,low,Normal Activity
+EVT-10624,2026-11-16 12:30:19,10.0.0.28,192.168.1.45,63238,8080,TCP,jdoe,Network Flow,allow,Success,2208,15981,Tier 3,low,Normal Activity
+EVT-10625,2026-11-16 12:30:28,192.66.185.84,10.0.0.1,56152,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1393,459,Tier 1,medium,Suspicious Login
+EVT-10626,2026-11-16 12:31:12,192.168.1.53,192.168.1.11,63495,389,DNS,svc_backup,Authentication,allow,Success,3648,12064,Tier 2,low,Normal Activity
+EVT-10627,2026-11-16 12:31:19,105.205.96.27,10.0.0.1,53821,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1377,433,Tier 1,medium,Suspicious Login
+EVT-10628,2026-11-16 12:31:27,10.0.0.9,194.26.135.11,51888,445,TCP,djohnson,Authentication,allow,Success,4171,3203,Tier 1,low,Normal Activity
+EVT-10629,2026-11-16 12:31:49,10.0.0.13,200.81.217.223,33698,445,TCP,mchen,Authentication,allow,Success,7655,19891,Tier 3,low,Normal Activity
+EVT-10630,2026-11-16 12:32:22,192.168.1.32,189.117.66.115,64547,443,TCP,svc_backup,Network Flow,allow,Success,891,5253,Tier 3,low,Normal Activity
+EVT-10631,2026-11-16 12:32:36,194.26.135.11,192.168.1.1,51510,139,TCP,unknown,SYN Probe,drop,N/A,47,0,Tier 2,medium,Port Scanning Indicator
+EVT-10632,2026-11-16 12:33:09,76.183.199.229,10.0.0.1,36909,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1391,476,Tier 1,medium,Suspicious Login
+EVT-10633,2026-11-16 12:33:17,192.168.1.24,143.51.104.91,58900,389,HTTPS,rbrown,Authentication,allow,Success,6312,17949,Tier 1,low,Normal Activity
+EVT-10634,2026-11-16 12:33:46,192.168.1.28,192.168.1.65,33545,53,DNS,svc_web,Network Flow,allow,Success,5758,10844,Tier 3,low,Normal Activity
+EVT-10635,2026-11-16 12:33:53,192.168.1.78,192.168.1.65,50632,53,HTTPS,djohnson,Network Flow,allow,Success,6772,3720,Tier 2,low,Normal Activity
+EVT-10636,2026-11-16 12:34:23,10.0.0.21,10.0.0.28,45542,8080,HTTPS,mchen,Network Flow,allow,Success,2766,18444,Tier 1,low,Normal Activity
+EVT-10637,2026-11-16 12:34:32,192.168.1.22,10.0.0.22,61993,53,UDP,djohnson,Network Flow,allow,Success,2263,6826,Tier 1,info,Normal Activity
+EVT-10638,2026-11-16 12:34:42,10.0.0.11,192.168.1.37,40749,445,TCP,jdoe,Authentication,allow,Success,7215,20314,Tier 1,low,Normal Activity
+EVT-10639,2026-11-16 12:35:23,45.142.212.33,192.168.1.1,59744,22,TCP,unknown,SYN Probe,drop,N/A,62,0,Tier 2,medium,Port Scanning Indicator
+EVT-10640,2026-11-16 12:35:39,192.168.1.69,192.168.1.19,62484,53,DNS,svc_backup,Network Flow,allow,Success,2308,5807,Tier 1,low,Normal Activity
+EVT-10641,2026-11-16 12:35:47,192.168.1.52,192.168.1.43,50113,443,DNS,jdoe,Network Flow,allow,Success,4228,7075,Tier 3,low,Normal Activity
+EVT-10642,2026-11-16 12:36:23,192.168.1.79,192.168.1.37,39731,389,HTTPS,jdoe,Authentication,allow,Success,485,2889,Tier 1,low,Normal Activity
+EVT-10643,2026-11-16 12:36:44,103.21.244.9,192.168.1.50,56308,22,TCP,oracle,Failed Login Storm,blocked,Failure,447,100,Tier 1,high,Brute Force Indicator
+EVT-10644,2026-11-16 12:36:51,51.204.216.41,10.0.0.1,34967,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1137,500,Tier 1,medium,Suspicious Login
+EVT-10645,2026-11-16 12:37:32,10.0.0.25,192.168.1.72,64103,389,DNS,jdoe,Authentication,allow,Success,4624,7900,Tier 1,low,Normal Activity
+EVT-10646,2026-11-16 12:38:07,192.168.1.78,192.168.1.55,54620,445,HTTPS,svc_web,Authentication,allow,Success,652,21218,Tier 3,info,Normal Activity
+EVT-10647,2026-11-16 12:38:46,185.220.101.5,192.168.1.1,6296,443,TCP,unknown,SYN Probe,drop,N/A,64,0,Tier 2,medium,Port Scanning Indicator
+EVT-10648,2026-11-16 12:39:09,192.168.1.32,192.168.1.59,45285,53,DNS,jdoe,Network Flow,allow,Success,5366,23071,Tier 2,low,Normal Activity
+EVT-10649,2026-11-16 12:39:54,192.168.1.34,58.17.33.56,34430,445,UDP,rbrown,Authentication,allow,Success,3384,2564,Tier 3,low,Normal Activity
+EVT-10650,2026-11-16 12:40:30,192.168.1.67,192.168.1.12,35195,53,TCP,svc_backup,Network Flow,allow,Success,6653,24126,Tier 1,low,Normal Activity
+EVT-10651,2026-11-16 12:40:48,91.240.118.172,192.168.1.1,35307,443,TCP,unknown,SYN Probe,drop,N/A,61,0,Tier 2,medium,Port Scanning Indicator
+EVT-10652,2026-11-16 12:41:27,10.0.0.9,185.56.80.14,35184,445,UDP,rbrown,Authentication,allow,Success,5556,1124,Tier 2,low,Normal Activity
+EVT-10653,2026-11-16 12:42:11,10.0.0.24,192.168.1.11,44056,445,TCP,djohnson,Authentication,allow,Success,6923,3688,Tier 2,low,Normal Activity
+EVT-10654,2026-11-16 12:42:53,192.168.1.23,193.60.193.167,36903,443,DNS,svc_backup,Network Flow,allow,Success,6847,24680,Tier 3,low,Normal Activity
+EVT-10655,2026-11-16 12:43:05,130.112.78.17,192.168.1.15,47887,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,520,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10656,2026-11-16 12:43:30,45.142.212.33,192.168.1.1,51108,21,TCP,unknown,SYN Probe,drop,N/A,58,0,Tier 2,medium,Port Scanning Indicator
+EVT-10657,2026-11-16 12:43:46,192.168.1.25,67.21.179.59,43781,445,HTTPS,mchen,Authentication,allow,Success,3793,8483,Tier 3,info,Normal Activity
+EVT-10658,2026-11-16 12:43:57,194.26.135.11,192.168.1.50,45169,22,TCP,test,Failed Login Storm,blocked,Failure,161,101,Tier 1,high,Brute Force Indicator
+EVT-10659,2026-11-16 12:44:02,192.168.1.21,10.0.0.10,51362,389,DNS,mchen,Authentication,allow,Success,1888,5188,Tier 3,low,Normal Activity
+EVT-10660,2026-11-16 12:44:35,192.168.1.32,192.168.1.14,44564,445,DNS,jdoe,Authentication,allow,Success,5337,10369,Tier 2,low,Normal Activity
+EVT-10661,2026-11-16 12:45:15,192.168.1.25,192.168.1.22,56485,8080,UDP,rbrown,Network Flow,allow,Success,6510,21027,Tier 3,low,Normal Activity
+EVT-10662,2026-11-16 12:45:23,192.168.1.29,192.168.1.70,65373,443,UDP,admin_local,Network Flow,allow,Success,642,21630,Tier 2,low,Normal Activity
+EVT-10663,2026-11-16 12:45:55,10.0.0.13,192.168.1.68,35606,80,TCP,mchen,Network Flow,allow,Success,1494,1452,Tier 2,low,Normal Activity
+EVT-10664,2026-11-16 12:46:04,192.168.1.50,185.56.80.14,63727,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,862,424,Tier 1,critical,Malware Indicator
+EVT-10665,2026-11-16 12:46:29,10.0.0.21,192.168.1.39,39985,53,UDP,jdoe,Network Flow,allow,Success,2142,24674,Tier 2,low,Normal Activity
+EVT-10666,2026-11-16 12:46:58,192.168.1.50,185.56.80.14,51561,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,738,427,Tier 1,critical,Malware Indicator
+EVT-10667,2026-11-16 12:47:34,192.168.1.65,143.51.104.91,44437,389,HTTPS,mchen,Authentication,allow,Success,3949,24087,Tier 1,low,Normal Activity
+EVT-10668,2026-11-16 12:47:56,192.168.1.26,130.112.78.17,36677,53,UDP,jdoe,Network Flow,allow,Success,7176,15754,Tier 2,low,Normal Activity
+EVT-10669,2026-11-16 12:48:22,192.168.1.47,10.0.0.16,43904,8080,UDP,jdoe,Network Flow,allow,Success,3572,17597,Tier 2,low,Normal Activity
+EVT-10670,2026-11-16 12:48:40,192.168.1.69,124.30.228.60,48932,443,HTTPS,svc_web,Network Flow,allow,Success,4946,7787,Tier 3,low,Normal Activity
+EVT-10671,2026-11-16 12:49:21,192.168.1.50,185.56.80.14,62841,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,301,148,Tier 1,critical,Malware Indicator
+EVT-10672,2026-11-16 12:49:56,103.21.244.9,192.168.1.50,53949,445,TCP,test,Failed Login Storm,blocked,Failure,365,278,Tier 1,high,Brute Force Indicator
+EVT-10673,2026-11-16 12:50:07,192.168.1.40,103.21.244.9,59416,443,UDP,svc_backup,Network Flow,allow,Success,2623,8333,Tier 3,low,Normal Activity
+EVT-10674,2026-11-16 12:50:13,192.168.1.49,143.51.104.91,34367,389,DNS,mchen,Authentication,allow,Success,7361,23540,Tier 2,low,Normal Activity
+EVT-10675,2026-11-16 12:50:41,10.0.0.25,10.0.0.15,37401,389,HTTPS,admin_local,Authentication,allow,Success,2629,14455,Tier 2,low,Normal Activity
+EVT-10676,2026-11-16 12:51:25,192.168.1.36,192.168.1.20,54768,445,TCP,svc_backup,Authentication,allow,Success,7474,2189,Tier 1,low,Normal Activity
+EVT-10677,2026-11-16 12:51:59,192.168.1.56,10.0.0.17,37159,8080,UDP,mchen,Network Flow,allow,Success,2943,8319,Tier 3,low,Normal Activity
+EVT-10678,2026-11-16 12:52:34,45.142.212.33,192.168.1.50,47387,3389,TCP,guest,Failed Login Storm,blocked,Failure,256,228,Tier 1,high,Brute Force Indicator
+EVT-10679,2026-11-16 12:53:06,192.168.1.18,192.168.1.67,64633,8080,TCP,rbrown,Network Flow,allow,Success,6014,17929,Tier 3,low,Normal Activity
+EVT-10680,2026-11-16 12:53:29,192.168.1.57,10.0.0.23,37068,443,DNS,jdoe,Network Flow,allow,Success,856,13301,Tier 1,low,Normal Activity
+EVT-10681,2026-11-16 12:53:38,192.168.1.45,112.67.45.189,65295,443,UDP,admin_local,Network Flow,allow,Success,2601,14149,Tier 3,low,Normal Activity
+EVT-10682,2026-11-16 12:53:51,192.168.1.63,10.0.0.17,34175,53,UDP,jdoe,Network Flow,allow,Success,380,8112,Tier 3,low,Normal Activity
+EVT-10683,2026-11-16 12:54:22,10.0.0.18,192.168.1.51,64628,8080,DNS,rbrown,Network Flow,allow,Success,2691,19087,Tier 1,low,Normal Activity
+EVT-10684,2026-11-16 12:54:46,192.168.1.43,81.246.106.21,51651,80,UDP,svc_backup,Network Flow,allow,Success,2529,15439,Tier 1,low,Normal Activity
+EVT-10685,2026-11-16 12:55:01,158.97.81.40,10.0.0.1,35972,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,979,378,Tier 1,medium,Suspicious Login
+EVT-10686,2026-11-16 12:55:16,192.168.1.15,10.0.0.8,41056,389,HTTPS,svc_backup,Authentication,allow,Success,1711,7222,Tier 3,low,Normal Activity
+EVT-10687,2026-11-16 12:55:41,112.67.45.189,192.168.1.15,42219,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,679,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10688,2026-11-16 12:56:20,192.66.185.84,192.168.1.15,39881,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,512,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10689,2026-11-16 12:56:26,192.168.1.73,192.168.1.68,53753,443,TCP,svc_backup,Network Flow,allow,Success,5502,23616,Tier 2,low,Normal Activity
+EVT-10690,2026-11-16 12:56:49,192.168.1.50,185.56.80.14,53971,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,42932044,3984,Tier 1,critical,Data Exfiltration Indicator
+EVT-10691,2026-11-16 12:57:22,192.168.1.24,192.168.1.15,41905,445,TCP,djohnson,Authentication,allow,Success,403,13660,Tier 3,low,Normal Activity
+EVT-10692,2026-11-16 12:57:55,192.168.1.51,58.17.33.56,47326,53,UDP,admin_local,Network Flow,allow,Success,884,18142,Tier 2,low,Normal Activity
+EVT-10693,2026-11-16 12:58:05,142.157.59.181,192.168.1.15,36371,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,701,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10694,2026-11-16 12:58:30,192.168.1.75,10.0.0.20,56430,389,UDP,svc_web,Authentication,allow,Success,3228,13152,Tier 2,info,Normal Activity
+EVT-10695,2026-11-16 12:58:57,192.168.1.67,192.168.1.21,46903,445,DNS,svc_web,Authentication,allow,Success,6783,14999,Tier 2,low,Normal Activity
+EVT-10696,2026-11-16 12:59:29,67.21.179.59,10.0.0.1,34573,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1401,344,Tier 1,medium,Suspicious Login
+EVT-10697,2026-11-16 12:59:43,192.168.1.70,192.168.1.77,54749,80,DNS,jdoe,Network Flow,allow,Success,254,13917,Tier 3,low,Normal Activity
+EVT-10698,2026-11-16 13:00:14,192.168.1.69,192.168.1.27,45826,443,DNS,djohnson,Network Flow,allow,Success,4737,16575,Tier 1,low,Normal Activity
+EVT-10699,2026-11-16 13:00:38,185.220.101.5,192.168.1.1,33405,445,TCP,unknown,SYN Probe,drop,N/A,63,0,Tier 2,medium,Port Scanning Indicator
+EVT-10700,2026-11-16 13:01:12,192.168.1.10,105.205.96.27,63736,80,HTTPS,svc_web,Network Flow,allow,Success,1669,16618,Tier 3,low,Normal Activity
+EVT-10701,2026-11-16 13:01:18,192.168.1.45,192.168.1.18,56476,8080,DNS,svc_web,Network Flow,allow,Success,7313,8951,Tier 3,low,Normal Activity
+EVT-10702,2026-11-16 13:01:30,10.0.0.28,192.168.1.43,43440,8080,TCP,mchen,Network Flow,allow,Success,2818,15607,Tier 3,low,Normal Activity
+EVT-10703,2026-11-16 13:01:45,192.168.1.56,192.168.1.55,35960,53,HTTPS,jdoe,Network Flow,allow,Success,4409,6850,Tier 3,low,Normal Activity
+EVT-10704,2026-11-16 13:01:56,192.168.1.31,192.168.1.50,52499,53,HTTPS,jdoe,Network Flow,allow,Success,4577,19506,Tier 2,low,Normal Activity
+EVT-10705,2026-11-16 13:02:01,192.168.1.46,192.168.1.72,59768,53,UDP,jdoe,Network Flow,allow,Success,1984,5564,Tier 3,low,Normal Activity
+EVT-10706,2026-11-16 13:02:18,103.21.244.9,192.168.1.50,53675,3389,TCP,root,Failed Login Storm,blocked,Failure,179,133,Tier 1,high,Brute Force Indicator
+EVT-10707,2026-11-16 13:02:24,192.168.1.49,192.168.1.27,61730,8080,HTTPS,mchen,Network Flow,allow,Success,6015,10483,Tier 1,low,Normal Activity
+EVT-10708,2026-11-16 13:02:36,10.0.0.23,193.60.193.167,52915,443,UDP,mchen,Network Flow,allow,Success,843,14420,Tier 3,low,Normal Activity
+EVT-10709,2026-11-16 13:02:48,192.168.1.71,192.168.1.15,45636,80,TCP,admin_local,Network Flow,allow,Success,4042,4396,Tier 2,info,Normal Activity
+EVT-10710,2026-11-16 13:03:12,89.248.163.78,10.0.0.1,55636,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,926,405,Tier 1,medium,Suspicious Login
+EVT-10711,2026-11-16 13:03:54,189.32.161.109,192.168.1.100,44972,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2219,120,Tier 2,high,Denial of Service Indicator
+EVT-10712,2026-11-16 13:04:00,192.168.1.45,192.168.1.54,55849,443,UDP,jdoe,Network Flow,allow,Success,1011,19444,Tier 1,low,Normal Activity
+EVT-10713,2026-11-16 13:04:17,192.168.1.50,185.56.80.14,54780,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,41045948,1017,Tier 1,critical,Data Exfiltration Indicator
+EVT-10714,2026-11-16 13:04:28,186.196.72.42,192.168.1.100,56814,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2949,120,Tier 2,high,Denial of Service Indicator
+EVT-10715,2026-11-16 13:05:03,10.0.0.10,89.248.163.78,44620,53,DNS,svc_web,Network Flow,allow,Success,1955,17350,Tier 1,low,Normal Activity
+EVT-10716,2026-11-16 13:05:28,192.168.1.24,192.168.1.73,56442,445,HTTPS,admin_local,Authentication,allow,Success,873,11251,Tier 2,low,Normal Activity
+EVT-10717,2026-11-16 13:05:51,10.0.0.29,192.168.1.66,47570,8080,DNS,djohnson,Network Flow,allow,Success,7207,14523,Tier 1,low,Normal Activity
+EVT-10718,2026-11-16 13:06:26,192.168.1.50,185.56.80.14,61192,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,17032437,1052,Tier 1,critical,Data Exfiltration Indicator
+EVT-10719,2026-11-16 13:07:02,142.157.59.181,10.0.0.1,44354,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1335,343,Tier 1,medium,Suspicious Login
+EVT-10720,2026-11-16 13:07:14,192.168.1.61,192.168.1.23,43825,80,HTTPS,asmith,Network Flow,allow,Success,2974,7062,Tier 3,low,Normal Activity
+EVT-10721,2026-11-16 13:07:44,192.168.1.64,192.168.1.45,50657,445,DNS,svc_backup,Authentication,allow,Success,4097,22345,Tier 3,low,Normal Activity
+EVT-10722,2026-11-16 13:08:20,192.168.1.28,192.168.1.23,40775,53,DNS,rbrown,Network Flow,allow,Success,2090,21090,Tier 1,info,Normal Activity
+EVT-10723,2026-11-16 13:08:28,194.26.135.11,192.168.1.1,45464,21,TCP,unknown,SYN Probe,drop,N/A,45,0,Tier 2,medium,Port Scanning Indicator
+EVT-10724,2026-11-16 13:08:57,192.168.1.51,89.248.163.78,37782,445,DNS,rbrown,Authentication,allow,Success,1854,10119,Tier 3,low,Normal Activity
+EVT-10725,2026-11-16 13:09:34,192.168.1.53,192.168.1.79,33926,80,DNS,jdoe,Network Flow,allow,Success,3342,15249,Tier 2,low,Normal Activity
+EVT-10726,2026-11-16 13:10:07,192.168.1.14,105.205.96.27,43525,389,DNS,mchen,Authentication,allow,Success,2759,23952,Tier 2,low,Normal Activity
+EVT-10727,2026-11-16 13:10:19,192.168.1.72,10.0.0.22,63558,389,UDP,admin_local,Authentication,allow,Success,3406,9130,Tier 2,low,Normal Activity
+EVT-10728,2026-11-16 13:10:48,192.168.1.55,192.168.1.46,53771,80,TCP,admin_local,Network Flow,allow,Success,1250,12506,Tier 2,low,Normal Activity
+EVT-10729,2026-11-16 13:11:30,10.0.0.15,192.168.1.22,60827,53,HTTPS,svc_web,Network Flow,allow,Success,3077,2349,Tier 3,low,Normal Activity
+EVT-10730,2026-11-16 13:11:50,10.0.0.10,185.56.80.14,52750,80,HTTPS,mchen,Network Flow,allow,Success,361,18142,Tier 2,info,Normal Activity
+EVT-10731,2026-11-16 13:12:22,192.168.1.63,103.181.78.180,34225,53,DNS,svc_web,Network Flow,allow,Success,2841,19260,Tier 1,low,Normal Activity
+EVT-10732,2026-11-16 13:12:33,109.139.164.7,10.0.0.1,41008,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1308,557,Tier 1,medium,Suspicious Login
+EVT-10733,2026-11-16 13:12:59,192.168.1.48,192.168.1.65,45990,389,TCP,asmith,Authentication,allow,Success,2554,9188,Tier 1,low,Normal Activity
+EVT-10734,2026-11-16 13:13:40,192.168.1.38,192.168.1.21,38976,8080,HTTPS,djohnson,Network Flow,allow,Success,751,19060,Tier 3,low,Normal Activity
+EVT-10735,2026-11-16 13:13:58,192.168.1.19,192.168.1.48,52422,389,HTTPS,asmith,Authentication,allow,Success,3594,13682,Tier 2,low,Normal Activity
+EVT-10736,2026-11-16 13:14:32,64.68.220.9,10.0.0.1,35917,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,819,564,Tier 1,medium,Suspicious Login
+EVT-10737,2026-11-16 13:14:48,192.168.1.37,192.168.1.69,50327,445,DNS,admin_local,Authentication,allow,Success,4478,7074,Tier 2,low,Normal Activity
+EVT-10738,2026-11-16 13:15:08,10.0.0.22,192.168.1.65,59654,53,TCP,asmith,Network Flow,allow,Success,7130,14014,Tier 2,low,Normal Activity
+EVT-10739,2026-11-16 13:15:23,10.0.0.11,189.117.66.115,40210,443,UDP,admin_local,Network Flow,allow,Success,2211,10675,Tier 2,low,Normal Activity
+EVT-10740,2026-11-16 13:15:55,192.168.1.14,51.204.216.41,41709,80,HTTPS,djohnson,Network Flow,allow,Success,5595,18545,Tier 1,low,Normal Activity
+EVT-10741,2026-11-16 13:16:02,192.168.1.50,185.56.80.14,65072,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,6336053,1226,Tier 1,critical,Data Exfiltration Indicator
+EVT-10742,2026-11-16 13:16:12,192.168.1.48,192.168.1.62,56586,445,TCP,svc_web,Authentication,allow,Success,7926,24231,Tier 1,low,Normal Activity
+EVT-10743,2026-11-16 13:16:53,103.21.244.9,192.168.1.50,57103,445,TCP,support,Failed Login Storm,blocked,Failure,388,164,Tier 1,high,Brute Force Indicator
+EVT-10744,2026-11-16 13:17:29,192.168.1.50,185.56.80.14,56953,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,870,190,Tier 1,critical,Malware Indicator
+EVT-10745,2026-11-16 13:17:54,10.0.0.9,192.168.1.40,60481,443,UDP,jdoe,Network Flow,allow,Success,1634,7515,Tier 2,low,Normal Activity
+EVT-10746,2026-11-16 13:18:15,192.168.1.50,185.56.80.14,50984,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,758,401,Tier 1,critical,Malware Indicator
+EVT-10747,2026-11-16 13:18:43,198.51.100.24,10.0.0.1,40370,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1358,516,Tier 1,medium,Suspicious Login
+EVT-10748,2026-11-16 13:19:18,51.204.216.41,10.0.0.1,58817,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,948,485,Tier 1,medium,Suspicious Login
+EVT-10749,2026-11-16 13:19:53,105.205.96.27,10.0.0.1,30690,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1460,317,Tier 1,medium,Suspicious Login
+EVT-10750,2026-11-16 13:20:01,189.117.66.115,10.0.0.1,38289,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1365,496,Tier 1,medium,Suspicious Login
+EVT-10751,2026-11-16 13:20:25,10.0.0.24,10.0.0.22,40766,8080,UDP,rbrown,Network Flow,allow,Success,3382,757,Tier 2,low,Normal Activity
+EVT-10752,2026-11-16 13:20:46,192.168.1.40,76.183.199.229,61528,445,HTTPS,svc_web,Authentication,allow,Success,6666,1610,Tier 2,low,Normal Activity
+EVT-10753,2026-11-16 13:21:22,192.168.1.62,192.168.1.52,60448,80,UDP,djohnson,Network Flow,allow,Success,4347,2674,Tier 2,low,Normal Activity
+EVT-10754,2026-11-16 13:22:02,194.26.135.11,192.168.1.50,40896,22,TCP,oracle,Failed Login Storm,blocked,Failure,448,147,Tier 1,high,Brute Force Indicator
+EVT-10755,2026-11-16 13:22:47,10.0.0.17,142.157.59.181,45880,445,HTTPS,svc_backup,Authentication,allow,Success,4917,3194,Tier 1,low,Normal Activity
+EVT-10756,2026-11-16 13:23:25,78.16.199.71,10.0.0.1,57753,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1408,510,Tier 1,medium,Suspicious Login
+EVT-10757,2026-11-16 13:23:50,10.0.0.29,189.32.161.109,54236,53,UDP,jdoe,Network Flow,allow,Success,3595,12545,Tier 1,low,Normal Activity
+EVT-10758,2026-11-16 13:24:19,192.168.1.50,185.56.80.14,56507,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,6391477,4883,Tier 1,critical,Data Exfiltration Indicator
+EVT-10759,2026-11-16 13:24:25,193.60.193.167,192.168.1.100,60454,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,1682,120,Tier 2,high,Denial of Service Indicator
+EVT-10760,2026-11-16 13:24:59,10.0.0.24,192.168.1.16,59050,8080,DNS,djohnson,Network Flow,allow,Success,1422,3418,Tier 2,low,Normal Activity
+EVT-10761,2026-11-16 13:25:40,10.0.0.26,192.168.1.68,65152,80,UDP,asmith,Network Flow,allow,Success,1760,9222,Tier 2,low,Normal Activity
+EVT-10762,2026-11-16 13:26:09,192.168.1.36,192.168.1.46,45178,389,UDP,svc_web,Authentication,allow,Success,6691,5282,Tier 1,low,Normal Activity
+EVT-10763,2026-11-16 13:26:30,192.168.1.67,192.168.1.57,62794,80,TCP,rbrown,Network Flow,allow,Success,1291,11092,Tier 3,low,Normal Activity
+EVT-10764,2026-11-16 13:26:48,124.30.228.60,10.0.0.1,54120,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1411,431,Tier 1,medium,Suspicious Login
+EVT-10765,2026-11-16 13:26:57,192.168.1.17,189.117.66.115,63631,53,TCP,admin_local,Network Flow,allow,Success,2277,17032,Tier 3,low,Normal Activity
+EVT-10766,2026-11-16 13:27:27,78.16.199.71,10.0.0.1,59236,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1372,321,Tier 1,medium,Suspicious Login
+EVT-10767,2026-11-16 13:28:09,192.168.1.31,192.168.1.53,63444,443,TCP,svc_backup,Network Flow,allow,Success,6018,17880,Tier 2,low,Normal Activity
+EVT-10768,2026-11-16 13:28:21,192.168.1.26,192.168.1.45,56399,389,HTTPS,djohnson,Authentication,allow,Success,5221,9142,Tier 3,low,Normal Activity
+EVT-10769,2026-11-16 13:28:36,192.168.1.72,192.168.1.29,61603,80,UDP,mchen,Network Flow,allow,Success,647,8032,Tier 1,info,Normal Activity
+EVT-10770,2026-11-16 13:28:57,192.168.1.69,192.168.1.73,35441,389,HTTPS,rbrown,Authentication,allow,Success,3949,16654,Tier 1,low,Normal Activity
+EVT-10771,2026-11-16 13:29:11,192.168.1.21,158.97.81.40,44607,443,HTTPS,asmith,Network Flow,allow,Success,4980,635,Tier 3,low,Normal Activity
+EVT-10772,2026-11-16 13:29:27,192.168.1.19,68.165.172.44,38948,53,TCP,djohnson,Network Flow,allow,Success,5781,22803,Tier 1,low,Normal Activity
+EVT-10773,2026-11-16 13:30:09,89.248.163.78,192.168.1.100,55876,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2162,120,Tier 2,high,Denial of Service Indicator
+EVT-10774,2026-11-16 13:30:23,192.168.1.68,10.0.0.19,64215,389,HTTPS,admin_local,Authentication,allow,Success,2898,1936,Tier 3,low,Normal Activity
+EVT-10775,2026-11-16 13:30:56,10.0.0.28,10.0.0.7,41243,443,TCP,djohnson,Network Flow,allow,Success,2847,2319,Tier 3,info,Normal Activity
+EVT-10776,2026-11-16 13:31:39,192.168.1.61,189.117.66.115,58911,80,TCP,asmith,Network Flow,allow,Success,1534,13230,Tier 2,low,Normal Activity
+EVT-10777,2026-11-16 13:31:53,192.168.1.72,10.0.0.29,53090,445,UDP,svc_backup,Authentication,allow,Success,5651,3649,Tier 2,low,Normal Activity
+EVT-10778,2026-11-16 13:32:29,192.168.1.59,10.0.0.7,60494,80,DNS,svc_backup,Network Flow,allow,Success,5228,6606,Tier 2,low,Normal Activity
+EVT-10779,2026-11-16 13:32:39,192.168.1.53,10.0.0.21,47463,445,UDP,rbrown,Authentication,allow,Success,4519,21129,Tier 3,low,Normal Activity
+EVT-10780,2026-11-16 13:33:02,192.168.1.20,192.168.1.71,52454,443,UDP,djohnson,Network Flow,allow,Success,7093,8647,Tier 3,low,Normal Activity
+EVT-10781,2026-11-16 13:33:43,192.168.1.19,192.168.1.75,39821,8080,DNS,svc_web,Network Flow,allow,Success,974,15725,Tier 3,low,Normal Activity
+EVT-10782,2026-11-16 13:34:04,10.0.0.9,186.196.72.42,33834,80,DNS,mchen,Network Flow,allow,Success,6640,6470,Tier 2,info,Normal Activity
+EVT-10783,2026-11-16 13:34:35,192.168.1.50,185.56.80.14,58905,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,577,428,Tier 1,critical,Malware Indicator
+EVT-10784,2026-11-16 13:35:09,194.26.135.11,192.168.1.50,48685,3389,TCP,administrator,Failed Login Storm,blocked,Failure,228,147,Tier 1,high,Brute Force Indicator
+EVT-10785,2026-11-16 13:35:19,185.220.101.5,192.168.1.50,43484,3389,TCP,support,Failed Login Storm,blocked,Failure,129,101,Tier 1,high,Brute Force Indicator
+EVT-10786,2026-11-16 13:35:49,192.168.1.31,192.168.1.68,59316,445,DNS,djohnson,Authentication,allow,Success,5266,20709,Tier 2,low,Normal Activity
+EVT-10787,2026-11-16 13:36:19,103.21.244.9,192.168.1.1,9221,23,TCP,unknown,SYN Probe,drop,N/A,40,0,Tier 2,medium,Port Scanning Indicator
+EVT-10788,2026-11-16 13:36:36,192.168.1.12,192.168.1.34,34525,443,DNS,mchen,Network Flow,allow,Success,5522,8422,Tier 2,low,Normal Activity
+EVT-10789,2026-11-16 13:37:15,192.168.1.48,192.168.1.28,63831,389,TCP,jdoe,Authentication,allow,Success,1560,5494,Tier 3,low,Normal Activity
+EVT-10790,2026-11-16 13:37:51,192.168.1.67,192.168.1.35,52090,8080,DNS,admin_local,Network Flow,allow,Success,2934,758,Tier 1,low,Normal Activity
+EVT-10791,2026-11-16 13:38:23,68.165.172.44,192.168.1.15,54152,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,746,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10792,2026-11-16 13:39:06,185.220.101.5,192.168.1.50,41212,3389,TCP,test,Failed Login Storm,blocked,Failure,368,231,Tier 1,high,Brute Force Indicator
+EVT-10793,2026-11-16 13:39:48,68.165.172.44,10.0.0.1,37599,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,862,570,Tier 1,medium,Suspicious Login
+EVT-10794,2026-11-16 13:39:54,192.168.1.50,192.168.1.44,60105,389,TCP,rbrown,Authentication,allow,Success,5301,21674,Tier 2,low,Normal Activity
+EVT-10795,2026-11-16 13:40:26,192.168.1.46,192.168.1.70,55302,389,UDP,asmith,Authentication,allow,Success,5014,22945,Tier 2,low,Normal Activity
+EVT-10796,2026-11-16 13:41:00,192.168.1.47,192.168.1.59,60087,445,HTTPS,rbrown,Authentication,allow,Success,6751,5809,Tier 3,low,Normal Activity
+EVT-10797,2026-11-16 13:41:10,78.16.199.71,10.0.0.1,35678,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1004,380,Tier 1,medium,Suspicious Login
+EVT-10798,2026-11-16 13:41:53,192.168.1.63,192.168.1.73,52668,443,UDP,admin_local,Network Flow,allow,Success,348,12256,Tier 2,low,Normal Activity
+EVT-10799,2026-11-16 13:42:08,192.168.1.74,185.56.80.14,54901,389,TCP,asmith,Authentication,allow,Success,1188,18915,Tier 1,low,Normal Activity
+EVT-10800,2026-11-16 13:42:34,103.21.244.9,192.168.1.50,58252,3389,TCP,administrator,Failed Login Storm,blocked,Failure,383,254,Tier 1,high,Brute Force Indicator
+EVT-10801,2026-11-16 13:42:45,75.107.81.117,10.0.0.1,56181,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1268,356,Tier 1,medium,Suspicious Login
+EVT-10802,2026-11-16 13:42:56,103.21.244.9,192.168.1.50,58431,22,TCP,support,Failed Login Storm,blocked,Failure,173,142,Tier 1,high,Brute Force Indicator
+EVT-10803,2026-11-16 13:43:41,192.168.1.36,192.168.1.30,51912,445,DNS,rbrown,Authentication,allow,Success,6201,3753,Tier 1,low,Normal Activity
+EVT-10804,2026-11-16 13:44:07,103.21.244.9,192.168.1.1,56637,25,TCP,unknown,SYN Probe,drop,N/A,54,0,Tier 2,medium,Port Scanning Indicator
+EVT-10805,2026-11-16 13:44:38,103.21.244.9,192.168.1.50,48038,3389,TCP,guest,Failed Login Storm,blocked,Failure,266,229,Tier 1,high,Brute Force Indicator
+EVT-10806,2026-11-16 13:44:53,192.168.1.57,192.168.1.63,56403,445,UDP,mchen,Authentication,allow,Success,6370,17855,Tier 2,low,Normal Activity
+EVT-10807,2026-11-16 13:45:06,194.26.135.11,192.168.1.1,61187,139,TCP,unknown,SYN Probe,drop,N/A,54,0,Tier 2,medium,Port Scanning Indicator
+EVT-10808,2026-11-16 13:45:44,185.220.101.5,192.168.1.50,40975,3389,TCP,administrator,Failed Login Storm,blocked,Failure,125,283,Tier 1,high,Brute Force Indicator
+EVT-10809,2026-11-16 13:46:22,192.168.1.50,185.56.80.14,51930,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,27703172,2289,Tier 1,critical,Data Exfiltration Indicator
+EVT-10810,2026-11-16 13:46:52,76.183.199.229,192.168.1.15,44223,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,481,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10811,2026-11-16 13:47:22,45.142.212.33,192.168.1.50,58827,22,TCP,oracle,Failed Login Storm,blocked,Failure,386,175,Tier 1,high,Brute Force Indicator
+EVT-10812,2026-11-16 13:47:53,10.0.0.22,192.168.1.48,53326,53,TCP,djohnson,Network Flow,allow,Success,7574,17794,Tier 3,low,Normal Activity
+EVT-10813,2026-11-16 13:48:23,192.168.1.36,10.0.0.14,61744,445,HTTPS,svc_web,Authentication,allow,Success,6552,6964,Tier 2,info,Normal Activity
+EVT-10814,2026-11-16 13:49:02,10.0.0.27,192.168.1.26,51375,443,TCP,djohnson,Network Flow,allow,Success,4470,11664,Tier 3,low,Normal Activity
+EVT-10815,2026-11-16 13:49:08,192.168.1.50,185.56.80.14,57628,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,503,283,Tier 1,critical,Malware Indicator
+EVT-10816,2026-11-16 13:49:40,198.51.100.24,192.168.1.15,53985,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,480,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10817,2026-11-16 13:50:08,192.168.1.74,192.168.1.16,40943,389,HTTPS,admin_local,Authentication,allow,Success,3912,11607,Tier 1,low,Normal Activity
+EVT-10818,2026-11-16 13:50:50,10.0.0.15,10.0.0.11,48092,53,HTTPS,djohnson,Network Flow,allow,Success,5663,23924,Tier 3,low,Normal Activity
+EVT-10819,2026-11-16 13:51:19,192.168.1.41,168.107.79.237,45387,53,DNS,jdoe,Network Flow,allow,Success,1400,23819,Tier 2,low,Normal Activity
+EVT-10820,2026-11-16 13:51:29,192.168.1.64,192.168.1.70,46844,389,TCP,svc_backup,Authentication,allow,Success,5744,17744,Tier 2,low,Normal Activity
+EVT-10821,2026-11-16 13:52:07,185.220.101.5,192.168.1.50,59146,3389,TCP,oracle,Failed Login Storm,blocked,Failure,336,212,Tier 1,high,Brute Force Indicator
+EVT-10822,2026-11-16 13:52:43,194.26.135.11,192.168.1.50,45336,22,TCP,support,Failed Login Storm,blocked,Failure,185,224,Tier 1,high,Brute Force Indicator
+EVT-10823,2026-11-16 13:53:17,10.0.0.25,192.168.1.77,40505,445,UDP,rbrown,Authentication,allow,Success,4077,1568,Tier 3,low,Normal Activity
+EVT-10824,2026-11-16 13:53:57,192.168.1.25,192.168.1.62,39998,80,HTTPS,djohnson,Network Flow,allow,Success,529,17630,Tier 1,low,Normal Activity
+EVT-10825,2026-11-16 13:54:21,105.205.96.27,192.168.1.15,39633,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,698,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10826,2026-11-16 13:54:27,45.142.212.33,192.168.1.50,59320,3389,TCP,root,Failed Login Storm,blocked,Failure,276,172,Tier 1,high,Brute Force Indicator
+EVT-10827,2026-11-16 13:54:45,10.0.0.29,192.168.1.25,55617,80,TCP,svc_web,Network Flow,allow,Success,4141,19278,Tier 2,low,Normal Activity
+EVT-10828,2026-11-16 13:55:11,194.26.135.11,192.168.1.50,59847,22,TCP,administrator,Failed Login Storm,blocked,Failure,378,262,Tier 1,high,Brute Force Indicator
+EVT-10829,2026-11-16 13:55:45,194.26.135.11,192.168.1.50,44881,445,TCP,guest,Failed Login Storm,blocked,Failure,165,259,Tier 1,high,Brute Force Indicator
+EVT-10830,2026-11-16 13:56:29,192.168.1.39,192.168.1.53,35770,445,DNS,djohnson,Authentication,allow,Success,5491,3400,Tier 1,low,Normal Activity
+EVT-10831,2026-11-16 13:57:10,10.0.0.25,10.0.0.17,40880,445,TCP,asmith,Authentication,allow,Success,5268,18254,Tier 3,low,Normal Activity
+EVT-10832,2026-11-16 13:57:51,192.168.1.70,192.168.1.12,40650,445,UDP,admin_local,Authentication,allow,Success,2452,7243,Tier 1,low,Normal Activity
+EVT-10833,2026-11-16 13:58:33,192.168.1.78,192.168.1.61,35716,389,TCP,svc_backup,Authentication,allow,Success,3780,6414,Tier 2,info,Normal Activity
+EVT-10834,2026-11-16 13:59:11,192.168.1.42,89.248.163.78,43788,53,UDP,mchen,Network Flow,allow,Success,2293,3436,Tier 1,low,Normal Activity
+EVT-10835,2026-11-16 13:59:42,194.26.135.11,10.0.0.1,50135,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1133,392,Tier 1,medium,Suspicious Login
+EVT-10836,2026-11-16 13:59:48,105.205.96.27,10.0.0.1,42777,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,901,463,Tier 1,medium,Suspicious Login
+EVT-10837,2026-11-16 14:00:02,192.168.1.51,198.51.100.24,36167,443,UDP,asmith,Network Flow,allow,Success,4238,17166,Tier 3,low,Normal Activity
+EVT-10838,2026-11-16 14:00:14,192.168.1.50,192.168.1.62,37057,389,TCP,svc_web,Authentication,allow,Success,5389,8159,Tier 1,low,Normal Activity
+EVT-10839,2026-11-16 14:00:56,189.117.66.115,10.0.0.1,55001,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1368,364,Tier 1,medium,Suspicious Login
+EVT-10840,2026-11-16 14:01:20,192.168.1.67,186.196.72.42,46101,443,HTTPS,mchen,Network Flow,allow,Success,6606,8533,Tier 3,low,Normal Activity
+EVT-10841,2026-11-16 14:02:00,192.168.1.10,10.0.0.14,51724,445,UDP,admin_local,Authentication,allow,Success,692,16300,Tier 2,low,Normal Activity
+EVT-10842,2026-11-16 14:02:29,109.139.164.7,192.168.1.15,49174,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,880,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10843,2026-11-16 14:03:06,192.168.1.30,10.0.0.7,37351,53,TCP,svc_web,Network Flow,allow,Success,5921,4529,Tier 1,low,Normal Activity
+EVT-10844,2026-11-16 14:03:28,192.168.1.50,185.56.80.14,56061,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,881,386,Tier 1,critical,Malware Indicator
+EVT-10845,2026-11-16 14:03:53,192.168.1.50,185.56.80.14,60379,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,906,261,Tier 1,critical,Malware Indicator
+EVT-10846,2026-11-16 14:04:26,10.0.0.19,192.168.1.53,46571,389,HTTPS,admin_local,Authentication,allow,Success,7687,23170,Tier 1,low,Normal Activity
+EVT-10847,2026-11-16 14:04:31,192.168.1.10,10.0.0.21,44140,389,DNS,svc_web,Authentication,allow,Success,4608,3159,Tier 3,low,Normal Activity
+EVT-10848,2026-11-16 14:05:10,10.0.0.20,192.168.1.25,55901,389,HTTPS,svc_web,Authentication,allow,Success,1651,23340,Tier 1,low,Normal Activity
+EVT-10849,2026-11-16 14:05:38,192.168.1.50,185.56.80.14,63719,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,5628360,1907,Tier 1,critical,Data Exfiltration Indicator
+EVT-10850,2026-11-16 14:05:44,185.220.101.5,192.168.1.50,46275,22,TCP,support,Failed Login Storm,blocked,Failure,440,177,Tier 1,high,Brute Force Indicator
+EVT-10851,2026-11-16 14:06:03,192.168.1.73,192.168.1.14,51167,389,UDP,admin_local,Authentication,allow,Success,1806,21420,Tier 2,low,Normal Activity
+EVT-10852,2026-11-16 14:06:25,192.168.1.73,58.17.33.56,44271,80,UDP,jdoe,Network Flow,allow,Success,1243,9007,Tier 3,low,Normal Activity
+EVT-10853,2026-11-16 14:07:03,51.204.216.41,10.0.0.1,36286,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1494,311,Tier 1,medium,Suspicious Login
+EVT-10854,2026-11-16 14:07:42,10.0.0.22,192.168.1.68,32896,389,TCP,svc_backup,Authentication,allow,Success,3743,13832,Tier 2,low,Normal Activity
+EVT-10855,2026-11-16 14:08:20,192.168.1.56,192.168.1.15,47483,80,HTTPS,svc_web,Network Flow,allow,Success,4561,15208,Tier 2,info,Normal Activity
+EVT-10856,2026-11-16 14:08:37,10.0.0.8,10.0.0.29,47554,445,DNS,jdoe,Authentication,allow,Success,7712,8691,Tier 1,low,Normal Activity
+EVT-10857,2026-11-16 14:09:01,10.0.0.15,103.181.78.180,61076,80,HTTPS,djohnson,Network Flow,allow,Success,2224,4033,Tier 2,low,Normal Activity
+EVT-10858,2026-11-16 14:09:27,185.220.101.5,192.168.1.1,35081,8080,TCP,unknown,SYN Probe,drop,N/A,47,0,Tier 2,medium,Port Scanning Indicator
+EVT-10859,2026-11-16 14:09:36,194.26.135.11,192.168.1.50,43134,445,TCP,test,Failed Login Storm,blocked,Failure,416,131,Tier 1,high,Brute Force Indicator
+EVT-10860,2026-11-16 14:09:46,185.220.101.5,192.168.1.15,42366,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,610,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10861,2026-11-16 14:09:55,103.21.244.9,192.168.1.50,54480,22,TCP,guest,Failed Login Storm,blocked,Failure,432,260,Tier 1,high,Brute Force Indicator
+EVT-10862,2026-11-16 14:10:27,10.0.0.21,194.26.135.11,52095,389,DNS,jdoe,Authentication,allow,Success,5256,13971,Tier 1,low,Normal Activity
+EVT-10863,2026-11-16 14:11:11,192.168.1.59,192.168.1.64,39405,53,TCP,rbrown,Network Flow,allow,Success,4437,11254,Tier 3,low,Normal Activity
+EVT-10864,2026-11-16 14:11:22,10.0.0.26,58.17.33.56,41024,445,HTTPS,svc_backup,Authentication,allow,Success,3648,16274,Tier 3,low,Normal Activity
+EVT-10865,2026-11-16 14:11:38,192.168.1.15,105.205.96.27,61331,8080,HTTPS,djohnson,Network Flow,allow,Success,4981,18232,Tier 1,low,Normal Activity
+EVT-10866,2026-11-16 14:12:02,192.168.1.47,192.168.1.11,42244,80,UDP,admin_local,Network Flow,allow,Success,3657,11766,Tier 1,low,Normal Activity
+EVT-10867,2026-11-16 14:12:47,185.56.80.14,192.168.1.100,23407,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,1887,120,Tier 2,high,Denial of Service Indicator
+EVT-10868,2026-11-16 14:13:22,143.51.104.91,10.0.0.1,49653,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1139,596,Tier 1,medium,Suspicious Login
+EVT-10869,2026-11-16 14:14:03,192.168.1.50,185.56.80.14,58970,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,33098165,2346,Tier 1,critical,Data Exfiltration Indicator
+EVT-10870,2026-11-16 14:14:18,192.168.1.15,192.168.1.10,47384,445,UDP,rbrown,Authentication,allow,Success,5311,7484,Tier 1,low,Normal Activity
+EVT-10871,2026-11-16 14:14:44,194.26.135.11,192.168.1.1,14479,139,TCP,unknown,SYN Probe,drop,N/A,45,0,Tier 2,medium,Port Scanning Indicator
+EVT-10872,2026-11-16 14:14:49,192.168.1.19,10.0.0.6,40317,443,HTTPS,rbrown,Network Flow,allow,Success,1792,21187,Tier 3,low,Normal Activity
+EVT-10873,2026-11-16 14:15:17,192.168.1.13,158.97.81.40,44180,443,HTTPS,mchen,Network Flow,allow,Success,2983,18670,Tier 1,low,Normal Activity
+EVT-10874,2026-11-16 14:15:23,192.168.1.43,192.168.1.12,41762,389,TCP,svc_backup,Authentication,allow,Success,7868,7389,Tier 2,low,Normal Activity
+EVT-10875,2026-11-16 14:15:51,91.240.118.172,192.168.1.1,12254,445,TCP,unknown,SYN Probe,drop,N/A,59,0,Tier 2,medium,Port Scanning Indicator
+EVT-10876,2026-11-16 14:16:23,192.168.1.50,185.56.80.14,51294,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,377,201,Tier 1,critical,Malware Indicator
+EVT-10877,2026-11-16 14:16:36,45.142.212.33,192.168.1.50,57450,3389,TCP,oracle,Failed Login Storm,blocked,Failure,311,181,Tier 1,high,Brute Force Indicator
+EVT-10878,2026-11-16 14:17:19,10.0.0.16,185.220.101.5,45160,8080,HTTPS,mchen,Network Flow,allow,Success,2884,8599,Tier 1,low,Normal Activity
+EVT-10879,2026-11-16 14:17:41,192.168.1.50,185.56.80.14,65175,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,470,500,Tier 1,critical,Malware Indicator
+EVT-10880,2026-11-16 14:17:51,103.21.244.9,192.168.1.50,45486,445,TCP,test,Failed Login Storm,blocked,Failure,450,292,Tier 1,high,Brute Force Indicator
+EVT-10881,2026-11-16 14:18:28,192.168.1.76,192.168.1.51,57270,8080,DNS,rbrown,Network Flow,allow,Success,4081,9292,Tier 3,low,Normal Activity
+EVT-10882,2026-11-16 14:19:10,192.168.1.36,58.17.33.56,62395,443,DNS,asmith,Network Flow,allow,Success,2706,14427,Tier 2,low,Normal Activity
+EVT-10883,2026-11-16 14:19:38,192.168.1.20,91.240.118.172,52104,389,HTTPS,asmith,Authentication,allow,Success,4983,1848,Tier 2,low,Normal Activity
+EVT-10884,2026-11-16 14:20:04,192.168.1.69,192.168.1.57,65374,53,HTTPS,svc_web,Network Flow,allow,Success,402,6384,Tier 2,low,Normal Activity
+EVT-10885,2026-11-16 14:20:13,192.168.1.20,186.196.72.42,37890,53,UDP,jdoe,Network Flow,allow,Success,1171,2837,Tier 2,info,Normal Activity
+EVT-10886,2026-11-16 14:20:30,10.0.0.21,192.168.1.48,50755,443,UDP,djohnson,Network Flow,allow,Success,269,10313,Tier 2,low,Normal Activity
+EVT-10887,2026-11-16 14:21:00,192.168.1.50,185.56.80.14,49541,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,36675651,3679,Tier 1,critical,Data Exfiltration Indicator
+EVT-10888,2026-11-16 14:21:37,112.67.45.189,192.168.1.15,58359,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,653,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10889,2026-11-16 14:21:56,192.168.1.36,192.168.1.76,63487,445,DNS,svc_backup,Authentication,allow,Success,6687,3313,Tier 2,low,Normal Activity
+EVT-10890,2026-11-16 14:22:28,194.26.135.11,192.168.1.50,46867,3389,TCP,test,Failed Login Storm,blocked,Failure,405,107,Tier 1,high,Brute Force Indicator
+EVT-10891,2026-11-16 14:22:56,192.168.1.26,10.0.0.29,33402,389,HTTPS,svc_backup,Authentication,allow,Success,2047,14234,Tier 2,low,Normal Activity
+EVT-10892,2026-11-16 14:23:26,185.220.101.5,192.168.1.50,50684,445,TCP,root,Failed Login Storm,blocked,Failure,410,108,Tier 1,high,Brute Force Indicator
+EVT-10893,2026-11-16 14:23:39,192.168.1.52,10.0.0.12,58385,389,UDP,svc_web,Authentication,allow,Success,721,18014,Tier 2,low,Normal Activity
+EVT-10894,2026-11-16 14:23:50,192.168.1.67,192.168.1.48,38878,443,TCP,mchen,Network Flow,allow,Success,462,23077,Tier 3,low,Normal Activity
+EVT-10895,2026-11-16 14:24:06,192.168.1.59,193.60.193.167,51845,445,TCP,rbrown,Authentication,allow,Success,670,12579,Tier 3,info,Normal Activity
+EVT-10896,2026-11-16 14:24:31,194.26.135.11,192.168.1.1,26655,23,TCP,unknown,SYN Probe,drop,N/A,43,0,Tier 2,medium,Port Scanning Indicator
+EVT-10897,2026-11-16 14:24:44,192.168.1.71,192.168.1.59,46299,443,UDP,djohnson,Network Flow,allow,Success,3740,23754,Tier 3,low,Normal Activity
+EVT-10898,2026-11-16 14:25:27,192.168.1.49,192.168.1.74,62846,53,UDP,admin_local,Network Flow,allow,Success,1368,15105,Tier 1,low,Normal Activity
+EVT-10899,2026-11-16 14:26:10,185.56.80.14,192.168.1.1,22578,1433,TCP,unknown,SYN Probe,drop,N/A,55,0,Tier 2,medium,Port Scanning Indicator
+EVT-10900,2026-11-16 14:26:44,192.168.1.15,192.168.1.46,62672,53,HTTPS,svc_web,Network Flow,allow,Success,5221,6238,Tier 2,low,Normal Activity
+EVT-10901,2026-11-16 14:27:28,194.26.135.11,192.168.1.50,52604,445,TCP,administrator,Failed Login Storm,blocked,Failure,411,124,Tier 1,high,Brute Force Indicator
+EVT-10902,2026-11-16 14:27:58,185.220.101.5,10.0.0.1,37854,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,961,440,Tier 1,medium,Suspicious Login
+EVT-10903,2026-11-16 14:28:43,10.0.0.20,10.0.0.24,47006,389,DNS,jdoe,Authentication,allow,Success,3220,3007,Tier 1,low,Normal Activity
+EVT-10904,2026-11-16 14:29:08,192.168.1.31,186.196.72.42,35693,389,TCP,jdoe,Authentication,allow,Success,5433,23256,Tier 3,low,Normal Activity
+EVT-10905,2026-11-16 14:29:37,192.168.1.61,192.168.1.60,35243,80,HTTPS,jdoe,Network Flow,allow,Success,6008,4972,Tier 2,low,Normal Activity
+EVT-10906,2026-11-16 14:30:11,192.168.1.18,189.117.66.115,61454,443,DNS,djohnson,Network Flow,allow,Success,7094,5787,Tier 1,low,Normal Activity
+EVT-10907,2026-11-16 14:30:54,192.168.1.47,142.157.59.181,43807,80,TCP,djohnson,Network Flow,allow,Success,1457,14939,Tier 2,low,Normal Activity
+EVT-10908,2026-11-16 14:31:01,192.168.1.50,185.56.80.14,56235,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,708,484,Tier 1,critical,Malware Indicator
+EVT-10909,2026-11-16 14:31:09,185.56.80.14,192.168.1.1,43033,3306,TCP,unknown,SYN Probe,drop,N/A,62,0,Tier 2,medium,Port Scanning Indicator
+EVT-10910,2026-11-16 14:31:20,192.168.1.49,10.0.0.11,33073,80,DNS,asmith,Network Flow,allow,Success,7808,8682,Tier 2,low,Normal Activity
+EVT-10911,2026-11-16 14:31:37,192.168.1.63,103.21.244.9,54861,443,TCP,asmith,Network Flow,allow,Success,7427,3665,Tier 3,low,Normal Activity
+EVT-10912,2026-11-16 14:31:52,192.168.1.75,73.107.34.92,53915,8080,UDP,asmith,Network Flow,allow,Success,7854,18250,Tier 2,low,Normal Activity
+EVT-10913,2026-11-16 14:32:04,192.168.1.23,192.168.1.32,33750,389,HTTPS,admin_local,Authentication,allow,Success,3388,7471,Tier 2,low,Normal Activity
+EVT-10914,2026-11-16 14:32:26,192.168.1.57,109.139.164.7,59709,53,DNS,jdoe,Network Flow,allow,Success,6037,18069,Tier 3,low,Normal Activity
+EVT-10915,2026-11-16 14:32:37,10.0.0.15,10.0.0.21,41479,53,UDP,svc_backup,Network Flow,allow,Success,7175,22335,Tier 2,info,Normal Activity
+EVT-10916,2026-11-16 14:32:43,10.0.0.9,192.168.1.75,48000,8080,TCP,asmith,Network Flow,allow,Success,373,20696,Tier 1,low,Normal Activity
+EVT-10917,2026-11-16 14:33:15,103.21.244.9,192.168.1.50,41963,22,TCP,guest,Failed Login Storm,blocked,Failure,375,175,Tier 1,high,Brute Force Indicator
+EVT-10918,2026-11-16 14:33:32,192.168.1.36,192.168.1.40,61848,445,HTTPS,mchen,Authentication,allow,Success,2478,10905,Tier 3,low,Normal Activity
+EVT-10919,2026-11-16 14:33:39,192.168.1.63,192.168.1.46,34320,443,HTTPS,svc_backup,Network Flow,allow,Success,2184,7244,Tier 3,info,Normal Activity
+EVT-10920,2026-11-16 14:33:59,91.240.118.172,192.168.1.1,48177,25,TCP,unknown,SYN Probe,drop,N/A,59,0,Tier 2,medium,Port Scanning Indicator
+EVT-10921,2026-11-16 14:34:28,192.168.1.33,192.168.1.10,37002,389,TCP,asmith,Authentication,allow,Success,626,21286,Tier 1,low,Normal Activity
+EVT-10922,2026-11-16 14:34:41,10.0.0.10,192.168.1.36,48254,8080,TCP,svc_web,Network Flow,allow,Success,6139,15805,Tier 2,low,Normal Activity
+EVT-10923,2026-11-16 14:34:58,192.168.1.32,192.168.1.48,51468,8080,DNS,asmith,Network Flow,allow,Success,2427,16267,Tier 1,low,Normal Activity
+EVT-10924,2026-11-16 14:35:26,192.168.1.31,192.168.1.64,61173,443,DNS,admin_local,Network Flow,allow,Success,6441,12998,Tier 2,low,Normal Activity
+EVT-10925,2026-11-16 14:35:50,192.168.1.29,192.168.1.32,49629,389,DNS,djohnson,Authentication,allow,Success,3915,9780,Tier 2,low,Normal Activity
+EVT-10926,2026-11-16 14:36:25,192.168.1.27,192.168.1.35,42908,443,TCP,admin_local,Network Flow,allow,Success,7258,16906,Tier 3,low,Normal Activity
+EVT-10927,2026-11-16 14:37:01,192.168.1.63,192.168.1.57,57936,389,HTTPS,jdoe,Authentication,allow,Success,3548,1772,Tier 1,low,Normal Activity
+EVT-10928,2026-11-16 14:37:42,192.168.1.65,10.0.0.27,55612,8080,DNS,svc_backup,Network Flow,allow,Success,5905,2390,Tier 3,low,Normal Activity
+EVT-10929,2026-11-16 14:38:14,45.142.212.33,192.168.1.50,55654,22,TCP,guest,Failed Login Storm,blocked,Failure,443,280,Tier 1,high,Brute Force Indicator
+EVT-10930,2026-11-16 14:38:20,112.67.45.189,10.0.0.1,38563,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1419,533,Tier 1,medium,Suspicious Login
+EVT-10931,2026-11-16 14:38:34,10.0.0.12,10.0.0.19,43347,80,TCP,jdoe,Network Flow,allow,Success,5478,23818,Tier 2,low,Normal Activity
+EVT-10932,2026-11-16 14:39:16,91.240.118.172,192.168.1.15,46991,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,546,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10933,2026-11-16 14:39:48,192.168.1.64,105.205.96.27,57854,8080,HTTPS,svc_web,Network Flow,allow,Success,6364,24343,Tier 1,low,Normal Activity
+EVT-10934,2026-11-16 14:40:29,185.220.101.5,192.168.1.50,44676,3389,TCP,oracle,Failed Login Storm,blocked,Failure,227,291,Tier 1,high,Brute Force Indicator
+EVT-10935,2026-11-16 14:40:59,103.21.244.9,10.0.0.1,35518,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1303,300,Tier 1,medium,Suspicious Login
+EVT-10936,2026-11-16 14:41:10,10.0.0.24,192.168.1.63,51664,445,DNS,mchen,Authentication,allow,Success,1645,12776,Tier 1,low,Normal Activity
+EVT-10937,2026-11-16 14:41:27,192.168.1.74,192.168.1.67,46699,443,UDP,admin_local,Network Flow,allow,Success,6343,6487,Tier 1,low,Normal Activity
+EVT-10938,2026-11-16 14:41:58,10.0.0.14,76.183.199.229,37998,53,TCP,svc_web,Network Flow,allow,Success,1221,9568,Tier 1,low,Normal Activity
+EVT-10939,2026-11-16 14:42:40,192.168.1.72,192.168.1.22,33391,80,HTTPS,admin_local,Network Flow,allow,Success,5650,19585,Tier 1,info,Normal Activity
+EVT-10940,2026-11-16 14:43:18,194.26.135.11,192.168.1.50,59758,445,TCP,guest,Failed Login Storm,blocked,Failure,368,221,Tier 1,high,Brute Force Indicator
+EVT-10941,2026-11-16 14:43:44,192.168.1.53,192.168.1.53,53426,443,HTTPS,svc_web,Network Flow,allow,Success,3300,20514,Tier 1,low,Normal Activity
+EVT-10942,2026-11-16 14:44:10,103.21.244.9,192.168.1.1,30968,3389,TCP,unknown,SYN Probe,drop,N/A,52,0,Tier 2,medium,Port Scanning Indicator
+EVT-10943,2026-11-16 14:44:23,192.168.1.25,192.168.1.45,49056,53,DNS,rbrown,Network Flow,allow,Success,4418,14037,Tier 3,low,Normal Activity
+EVT-10944,2026-11-16 14:45:08,192.168.1.50,185.56.80.14,59709,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,6116040,3595,Tier 1,critical,Data Exfiltration Indicator
+EVT-10945,2026-11-16 14:45:36,192.168.1.50,185.56.80.14,59818,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,950,355,Tier 1,critical,Malware Indicator
+EVT-10946,2026-11-16 14:45:55,192.168.1.61,192.168.1.20,55596,389,DNS,jdoe,Authentication,allow,Success,6215,13111,Tier 2,low,Normal Activity
+EVT-10947,2026-11-16 14:46:09,192.168.1.50,185.56.80.14,50192,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,386,382,Tier 1,critical,Malware Indicator
+EVT-10948,2026-11-16 14:46:19,10.0.0.21,192.168.1.69,43781,389,TCP,rbrown,Authentication,allow,Success,5628,18216,Tier 1,low,Normal Activity
+EVT-10949,2026-11-16 14:46:34,103.21.244.9,192.168.1.50,43456,3389,TCP,oracle,Failed Login Storm,blocked,Failure,134,141,Tier 1,high,Brute Force Indicator
+EVT-10950,2026-11-16 14:46:59,51.204.216.41,192.168.1.100,15466,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2972,120,Tier 2,high,Denial of Service Indicator
+EVT-10951,2026-11-16 14:47:20,198.51.100.24,10.0.0.1,51806,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,939,573,Tier 1,medium,Suspicious Login
+EVT-10952,2026-11-16 14:48:05,91.240.118.172,10.0.0.1,56068,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1140,414,Tier 1,medium,Suspicious Login
+EVT-10953,2026-11-16 14:48:46,103.21.244.9,192.168.1.50,51246,3389,TCP,oracle,Failed Login Storm,blocked,Failure,315,267,Tier 1,high,Brute Force Indicator
+EVT-10954,2026-11-16 14:49:26,192.168.1.50,185.56.80.14,63470,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,20661024,1915,Tier 1,critical,Data Exfiltration Indicator
+EVT-10955,2026-11-16 14:49:47,192.168.1.21,138.164.77.207,45099,445,TCP,svc_backup,Authentication,allow,Success,1243,10768,Tier 2,low,Normal Activity
+EVT-10956,2026-11-16 14:49:52,10.0.0.10,192.168.1.59,60535,53,HTTPS,mchen,Network Flow,allow,Success,4457,22249,Tier 3,low,Normal Activity
+EVT-10957,2026-11-16 14:50:03,192.168.1.78,192.168.1.50,42251,53,UDP,rbrown,Network Flow,allow,Success,5770,15435,Tier 1,low,Normal Activity
+EVT-10958,2026-11-16 14:50:17,103.21.244.9,192.168.1.50,59624,3389,TCP,guest,Failed Login Storm,blocked,Failure,377,276,Tier 1,high,Brute Force Indicator
+EVT-10959,2026-11-16 14:50:29,10.0.0.25,10.0.0.15,46904,389,HTTPS,svc_web,Authentication,allow,Success,681,11416,Tier 1,low,Normal Activity
+EVT-10960,2026-11-16 14:50:47,45.142.212.33,192.168.1.1,46925,3389,TCP,unknown,SYN Probe,drop,N/A,41,0,Tier 2,medium,Port Scanning Indicator
+EVT-10961,2026-11-16 14:51:03,91.240.118.172,192.168.1.1,26701,80,TCP,unknown,SYN Probe,drop,N/A,61,0,Tier 2,medium,Port Scanning Indicator
+EVT-10962,2026-11-16 14:51:18,64.68.220.9,192.168.1.15,42854,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,622,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-10963,2026-11-16 14:51:50,61.196.127.138,10.0.0.1,54828,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1200,500,Tier 1,medium,Suspicious Login
+EVT-10964,2026-11-16 14:51:59,192.168.1.46,58.17.33.56,58574,80,UDP,svc_backup,Network Flow,allow,Success,6362,19518,Tier 1,low,Normal Activity
+EVT-10965,2026-11-16 14:52:23,192.168.1.30,192.168.1.66,64385,53,UDP,asmith,Network Flow,allow,Success,1986,6911,Tier 3,low,Normal Activity
+EVT-10966,2026-11-16 14:52:51,130.112.78.17,10.0.0.1,33340,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1494,375,Tier 1,medium,Suspicious Login
+EVT-10967,2026-11-16 14:53:20,192.168.1.50,185.56.80.14,63147,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,16289248,4792,Tier 1,critical,Data Exfiltration Indicator
+EVT-10968,2026-11-16 14:53:28,192.168.1.70,194.26.135.11,40458,8080,HTTPS,svc_web,Network Flow,allow,Success,1417,21044,Tier 3,low,Normal Activity
+EVT-10969,2026-11-16 14:53:35,192.168.1.60,10.0.0.23,44072,445,DNS,jdoe,Authentication,allow,Success,6571,15693,Tier 3,low,Normal Activity
+EVT-10970,2026-11-16 14:54:20,81.246.106.21,10.0.0.1,30380,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,922,359,Tier 1,medium,Suspicious Login
+EVT-10971,2026-11-16 14:54:30,10.0.0.17,192.168.1.75,47509,80,DNS,djohnson,Network Flow,allow,Success,5883,24923,Tier 1,low,Normal Activity
+EVT-10972,2026-11-16 14:54:46,10.0.0.17,192.168.1.48,40975,80,HTTPS,jdoe,Network Flow,allow,Success,6047,18113,Tier 1,low,Normal Activity
+EVT-10973,2026-11-16 14:54:52,192.168.1.78,192.168.1.77,64786,80,TCP,asmith,Network Flow,allow,Success,5595,4344,Tier 1,low,Normal Activity
+EVT-10974,2026-11-16 14:55:08,192.168.1.67,192.168.1.25,35333,443,UDP,mchen,Network Flow,allow,Success,919,18931,Tier 2,low,Normal Activity
+EVT-10975,2026-11-16 14:55:15,192.168.1.25,192.168.1.56,44014,389,TCP,asmith,Authentication,allow,Success,2662,2012,Tier 3,low,Normal Activity
+EVT-10976,2026-11-16 14:55:38,75.107.81.117,10.0.0.1,34582,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1390,551,Tier 1,medium,Suspicious Login
+EVT-10977,2026-11-16 14:56:03,192.168.1.55,192.168.1.75,46520,445,TCP,admin_local,Authentication,allow,Success,2142,1703,Tier 1,low,Normal Activity
+EVT-10978,2026-11-16 14:56:21,192.168.1.50,185.56.80.14,56231,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,44713894,2470,Tier 1,critical,Data Exfiltration Indicator
+EVT-10979,2026-11-16 14:56:43,10.0.0.14,10.0.0.5,49477,53,DNS,mchen,Network Flow,allow,Success,3477,15444,Tier 1,low,Normal Activity
+EVT-10980,2026-11-16 14:57:15,192.168.1.50,185.56.80.14,53845,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,40963930,1834,Tier 1,critical,Data Exfiltration Indicator
+EVT-10981,2026-11-16 14:57:24,192.168.1.44,10.0.0.24,45392,445,HTTPS,mchen,Authentication,allow,Success,3638,5529,Tier 2,low,Normal Activity
+EVT-10982,2026-11-16 14:57:56,10.0.0.12,51.204.216.41,40935,8080,TCP,svc_web,Network Flow,allow,Success,740,11292,Tier 3,info,Normal Activity
+EVT-10983,2026-11-16 14:58:22,45.142.212.33,192.168.1.50,47397,3389,TCP,root,Failed Login Storm,blocked,Failure,170,196,Tier 1,high,Brute Force Indicator
+EVT-10984,2026-11-16 14:58:41,192.168.1.23,192.168.1.25,44284,8080,HTTPS,rbrown,Network Flow,allow,Success,982,17832,Tier 2,low,Normal Activity
+EVT-10985,2026-11-16 14:59:04,10.0.0.12,194.26.135.11,43958,53,DNS,mchen,Network Flow,allow,Success,3027,24790,Tier 3,low,Normal Activity
+EVT-10986,2026-11-16 14:59:43,192.168.1.61,192.168.1.26,49745,80,UDP,mchen,Network Flow,allow,Success,1368,12912,Tier 3,low,Normal Activity
+EVT-10987,2026-11-16 14:59:51,81.246.106.21,192.168.1.100,47390,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2010,120,Tier 2,high,Denial of Service Indicator
+EVT-10988,2026-11-16 15:00:34,192.168.1.68,61.196.127.138,63482,8080,HTTPS,djohnson,Network Flow,allow,Success,3704,17558,Tier 3,low,Normal Activity
+EVT-10989,2026-11-16 15:00:53,192.168.1.21,192.168.1.62,53263,80,TCP,jdoe,Network Flow,allow,Success,6179,8365,Tier 1,low,Normal Activity
+EVT-10990,2026-11-16 15:01:01,192.168.1.46,192.168.1.73,33468,389,UDP,rbrown,Authentication,allow,Success,4278,17375,Tier 3,low,Normal Activity
+EVT-10991,2026-11-16 15:01:40,142.157.59.181,10.0.0.1,30455,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1431,397,Tier 1,medium,Suspicious Login
+EVT-10992,2026-11-16 15:01:45,192.66.185.84,10.0.0.1,54565,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1153,425,Tier 1,medium,Suspicious Login
+EVT-10993,2026-11-16 15:02:23,185.220.101.5,10.0.0.1,49902,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1259,386,Tier 1,medium,Suspicious Login
+EVT-10994,2026-11-16 15:03:01,189.32.161.109,192.168.1.100,5947,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2251,120,Tier 2,high,Denial of Service Indicator
+EVT-10995,2026-11-16 15:03:14,192.168.1.16,192.168.1.58,43940,53,TCP,svc_backup,Network Flow,allow,Success,7687,22751,Tier 1,low,Normal Activity
+EVT-10996,2026-11-16 15:03:26,192.168.1.71,109.139.164.7,32914,445,DNS,asmith,Authentication,allow,Success,7761,10488,Tier 3,low,Normal Activity
+EVT-10997,2026-11-16 15:03:33,192.168.1.50,185.56.80.14,65151,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,8858540,2457,Tier 1,critical,Data Exfiltration Indicator
+EVT-10998,2026-11-16 15:03:38,192.168.1.52,89.248.163.78,33105,53,UDP,svc_web,Network Flow,allow,Success,3104,790,Tier 1,low,Normal Activity
+EVT-10999,2026-11-16 15:03:55,192.168.1.75,192.168.1.62,40884,389,TCP,mchen,Authentication,allow,Success,6503,22016,Tier 2,low,Normal Activity
+EVT-11000,2026-11-16 15:04:25,192.168.1.56,192.168.1.33,50428,80,DNS,rbrown,Network Flow,allow,Success,1525,5083,Tier 2,low,Normal Activity
+EVT-11001,2026-11-16 15:04:30,10.0.0.25,58.17.33.56,51439,80,UDP,svc_web,Network Flow,allow,Success,3649,24876,Tier 2,low,Normal Activity
+EVT-11002,2026-11-16 15:04:45,103.181.78.180,10.0.0.1,51798,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1072,360,Tier 1,medium,Suspicious Login
+EVT-11003,2026-11-16 15:05:16,192.168.1.73,10.0.0.26,41119,53,DNS,svc_web,Network Flow,allow,Success,1276,4095,Tier 1,low,Normal Activity
+EVT-11004,2026-11-16 15:05:29,192.168.1.74,189.117.66.115,36178,445,HTTPS,svc_web,Authentication,allow,Success,5091,24664,Tier 1,low,Normal Activity
+EVT-11005,2026-11-16 15:05:52,192.168.1.20,192.168.1.41,42761,445,UDP,asmith,Authentication,allow,Success,2503,4268,Tier 2,low,Normal Activity
+EVT-11006,2026-11-16 15:06:12,124.30.228.60,10.0.0.1,36501,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1285,352,Tier 1,medium,Suspicious Login
+EVT-11007,2026-11-16 15:06:49,192.168.1.34,10.0.0.10,42514,443,TCP,mchen,Network Flow,allow,Success,3487,1757,Tier 2,low,Normal Activity
+EVT-11008,2026-11-16 15:07:03,10.0.0.13,194.26.135.11,57694,389,HTTPS,asmith,Authentication,allow,Success,2016,11515,Tier 2,low,Normal Activity
+EVT-11009,2026-11-16 15:07:40,192.168.1.16,192.168.1.44,56595,53,HTTPS,svc_web,Network Flow,allow,Success,2223,10980,Tier 1,low,Normal Activity
+EVT-11010,2026-11-16 15:07:45,192.168.1.51,103.181.78.180,51128,8080,TCP,svc_web,Network Flow,allow,Success,1714,8766,Tier 2,low,Normal Activity
+EVT-11011,2026-11-16 15:08:09,10.0.0.20,64.68.220.9,41307,53,HTTPS,svc_backup,Network Flow,allow,Success,6286,19797,Tier 3,low,Normal Activity
+EVT-11012,2026-11-16 15:08:29,109.139.164.7,10.0.0.1,49147,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1193,344,Tier 1,medium,Suspicious Login
+EVT-11013,2026-11-16 15:08:40,10.0.0.12,104.243.155.225,45248,443,DNS,jdoe,Network Flow,allow,Success,813,18410,Tier 3,low,Normal Activity
+EVT-11014,2026-11-16 15:09:15,58.17.33.56,192.168.1.15,47483,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,819,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-11015,2026-11-16 15:09:29,192.168.1.34,10.0.0.26,49317,8080,HTTPS,svc_backup,Network Flow,allow,Success,3873,21139,Tier 3,low,Normal Activity
+EVT-11016,2026-11-16 15:10:01,192.168.1.63,192.168.1.74,34201,443,HTTPS,mchen,Network Flow,allow,Success,2572,1989,Tier 3,info,Normal Activity
+EVT-11017,2026-11-16 15:10:18,194.26.135.11,192.168.1.50,56221,445,TCP,support,Failed Login Storm,blocked,Failure,382,119,Tier 1,high,Brute Force Indicator
+EVT-11018,2026-11-16 15:10:33,192.168.1.75,192.168.1.59,59038,8080,HTTPS,asmith,Network Flow,allow,Success,1707,617,Tier 1,low,Normal Activity
+EVT-11019,2026-11-16 15:11:15,186.196.72.42,10.0.0.1,44923,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1315,568,Tier 1,medium,Suspicious Login
+EVT-11020,2026-11-16 15:11:36,192.168.1.38,51.204.216.41,40573,443,UDP,admin_local,Network Flow,allow,Success,4570,8305,Tier 2,info,Normal Activity
+EVT-11021,2026-11-16 15:11:50,192.168.1.50,185.56.80.14,58253,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,13923559,2107,Tier 1,critical,Data Exfiltration Indicator
+EVT-11022,2026-11-16 15:11:58,192.168.1.41,192.168.1.36,40382,80,HTTPS,svc_backup,Network Flow,allow,Success,2858,3227,Tier 3,low,Normal Activity
+EVT-11023,2026-11-16 15:12:19,67.21.179.59,10.0.0.1,59436,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1426,450,Tier 1,medium,Suspicious Login
+EVT-11024,2026-11-16 15:12:44,103.21.244.9,192.168.1.15,56998,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,632,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-11025,2026-11-16 15:13:03,185.220.101.5,192.168.1.50,45791,3389,TCP,root,Failed Login Storm,blocked,Failure,395,268,Tier 1,high,Brute Force Indicator
+EVT-11026,2026-11-16 15:13:45,10.0.0.23,10.0.0.18,49633,445,UDP,rbrown,Authentication,allow,Success,2007,11125,Tier 2,low,Normal Activity
+EVT-11027,2026-11-16 15:14:30,194.26.135.11,192.168.1.1,11224,443,TCP,unknown,SYN Probe,drop,N/A,47,0,Tier 2,medium,Port Scanning Indicator
+EVT-11028,2026-11-16 15:15:02,192.168.1.71,189.32.161.109,62874,443,UDP,asmith,Network Flow,allow,Success,4866,16573,Tier 3,low,Normal Activity
+EVT-11029,2026-11-16 15:15:25,192.168.1.30,192.168.1.60,45078,80,UDP,jdoe,Network Flow,allow,Success,3693,8536,Tier 2,low,Normal Activity
+EVT-11030,2026-11-16 15:15:55,192.168.1.77,103.21.244.9,39303,389,DNS,admin_local,Authentication,allow,Success,1101,944,Tier 3,low,Normal Activity
+EVT-11031,2026-11-16 15:16:08,192.168.1.20,103.21.244.9,33383,80,HTTPS,jdoe,Network Flow,allow,Success,1857,5062,Tier 2,low,Normal Activity
+EVT-11032,2026-11-16 15:16:41,185.220.101.5,192.168.1.1,22765,443,TCP,unknown,SYN Probe,drop,N/A,44,0,Tier 2,medium,Port Scanning Indicator
+EVT-11033,2026-11-16 15:17:01,10.0.0.23,192.66.185.84,40833,80,TCP,jdoe,Network Flow,allow,Success,4661,10223,Tier 1,low,Normal Activity
+EVT-11034,2026-11-16 15:17:32,192.168.1.38,124.30.228.60,58024,443,HTTPS,djohnson,Network Flow,allow,Success,2050,22926,Tier 2,low,Normal Activity
+EVT-11035,2026-11-16 15:17:44,192.168.1.24,158.97.81.40,56184,80,HTTPS,jdoe,Network Flow,allow,Success,3153,3278,Tier 1,low,Normal Activity
+EVT-11036,2026-11-16 15:18:00,192.168.1.52,10.0.0.21,60636,443,HTTPS,djohnson,Network Flow,allow,Success,3053,3905,Tier 2,low,Normal Activity
+EVT-11037,2026-11-16 15:18:28,192.168.1.50,185.56.80.14,51654,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,5146214,4529,Tier 1,critical,Data Exfiltration Indicator
+EVT-11038,2026-11-16 15:18:42,45.142.212.33,192.168.1.50,50494,22,TCP,test,Failed Login Storm,blocked,Failure,348,284,Tier 1,high,Brute Force Indicator
+EVT-11039,2026-11-16 15:19:17,103.21.244.9,192.168.1.1,38893,139,TCP,unknown,SYN Probe,drop,N/A,63,0,Tier 2,medium,Port Scanning Indicator
+EVT-11040,2026-11-16 15:19:39,192.168.1.51,192.168.1.33,58000,53,HTTPS,rbrown,Network Flow,allow,Success,3672,16270,Tier 3,low,Normal Activity
+EVT-11041,2026-11-16 15:20:22,185.220.101.5,192.168.1.50,44529,445,TCP,administrator,Failed Login Storm,blocked,Failure,316,207,Tier 1,high,Brute Force Indicator
+EVT-11042,2026-11-16 15:21:02,192.168.1.78,192.168.1.78,47848,389,TCP,svc_web,Authentication,allow,Success,4516,19435,Tier 3,low,Normal Activity
+EVT-11043,2026-11-16 15:21:21,189.117.66.115,10.0.0.1,41852,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,802,404,Tier 1,medium,Suspicious Login
+EVT-11044,2026-11-16 15:21:27,192.168.1.70,192.168.1.24,36672,53,HTTPS,mchen,Network Flow,allow,Success,2614,15586,Tier 1,low,Normal Activity
+EVT-11045,2026-11-16 15:22:07,67.21.179.59,192.168.1.15,37946,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,557,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-11046,2026-11-16 15:22:26,192.168.1.27,112.67.45.189,57505,445,TCP,svc_web,Authentication,allow,Success,3244,2272,Tier 3,low,Normal Activity
+EVT-11047,2026-11-16 15:23:08,10.0.0.11,192.168.1.13,42394,53,UDP,jdoe,Network Flow,allow,Success,2207,3025,Tier 1,low,Normal Activity
+EVT-11048,2026-11-16 15:23:39,192.168.1.33,192.168.1.27,52396,389,DNS,svc_backup,Authentication,allow,Success,3837,21630,Tier 3,info,Normal Activity
+EVT-11049,2026-11-16 15:23:51,10.0.0.17,189.32.161.109,43276,80,DNS,svc_web,Network Flow,allow,Success,5769,15386,Tier 3,low,Normal Activity
+EVT-11050,2026-11-16 15:24:12,186.196.72.42,192.168.1.100,21080,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2952,120,Tier 2,high,Denial of Service Indicator
+EVT-11051,2026-11-16 15:24:31,192.168.1.30,91.240.118.172,57511,443,UDP,svc_web,Network Flow,allow,Success,5271,2334,Tier 1,low,Normal Activity
+EVT-11052,2026-11-16 15:25:11,192.168.1.19,192.168.1.69,64055,53,DNS,svc_web,Network Flow,allow,Success,1550,2291,Tier 2,low,Normal Activity
+EVT-11053,2026-11-16 15:25:28,192.168.1.23,138.164.77.207,34606,443,HTTPS,mchen,Network Flow,allow,Success,4636,3988,Tier 1,low,Normal Activity
+EVT-11054,2026-11-16 15:25:33,185.220.101.5,192.168.1.50,46151,445,TCP,administrator,Failed Login Storm,blocked,Failure,446,108,Tier 1,high,Brute Force Indicator
+EVT-11055,2026-11-16 15:25:53,10.0.0.7,10.0.0.7,64474,80,TCP,svc_backup,Network Flow,allow,Success,963,10612,Tier 1,low,Normal Activity
+EVT-11056,2026-11-16 15:26:16,192.168.1.50,185.56.80.14,55537,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,26103888,4079,Tier 1,critical,Data Exfiltration Indicator
+EVT-11057,2026-11-16 15:26:46,78.16.199.71,10.0.0.1,53024,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1490,349,Tier 1,medium,Suspicious Login
+EVT-11058,2026-11-16 15:27:12,10.0.0.29,192.168.1.74,42610,80,DNS,rbrown,Network Flow,allow,Success,5003,1725,Tier 2,low,Normal Activity
+EVT-11059,2026-11-16 15:27:46,10.0.0.15,193.60.193.167,46900,445,UDP,mchen,Authentication,allow,Success,4309,17418,Tier 3,low,Normal Activity
+EVT-11060,2026-11-16 15:28:24,192.168.1.50,185.56.80.14,60339,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,35029888,4216,Tier 1,critical,Data Exfiltration Indicator
+EVT-11061,2026-11-16 15:28:37,192.168.1.56,192.168.1.65,35390,445,DNS,asmith,Authentication,allow,Success,1910,20501,Tier 3,info,Normal Activity
+EVT-11062,2026-11-16 15:28:51,192.168.1.73,103.21.244.9,42114,53,TCP,rbrown,Network Flow,allow,Success,970,15403,Tier 2,low,Normal Activity
+EVT-11063,2026-11-16 15:29:14,192.168.1.45,192.168.1.55,38615,80,UDP,rbrown,Network Flow,allow,Success,2313,16007,Tier 2,low,Normal Activity
+EVT-11064,2026-11-16 15:29:47,78.16.199.71,10.0.0.1,34062,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1382,549,Tier 1,medium,Suspicious Login
+EVT-11065,2026-11-16 15:29:54,192.168.1.46,10.0.0.14,41221,389,HTTPS,svc_backup,Authentication,allow,Success,3261,3235,Tier 3,low,Normal Activity
+EVT-11066,2026-11-16 15:30:27,10.0.0.22,194.26.135.11,48812,445,TCP,mchen,Authentication,allow,Success,7188,3950,Tier 2,low,Normal Activity
+EVT-11067,2026-11-16 15:31:08,192.168.1.19,143.51.104.91,38895,53,DNS,rbrown,Network Flow,allow,Success,5463,18034,Tier 2,low,Normal Activity
+EVT-11068,2026-11-16 15:31:24,194.26.135.11,192.168.1.50,54192,22,TCP,test,Failed Login Storm,blocked,Failure,288,116,Tier 1,high,Brute Force Indicator
+EVT-11069,2026-11-16 15:31:49,10.0.0.12,10.0.0.24,63977,80,HTTPS,rbrown,Network Flow,allow,Success,513,18361,Tier 1,low,Normal Activity
+EVT-11070,2026-11-16 15:32:03,192.168.1.50,10.0.0.11,57690,80,HTTPS,svc_web,Network Flow,allow,Success,4078,7493,Tier 1,low,Normal Activity
+EVT-11071,2026-11-16 15:32:09,192.168.1.50,185.56.80.14,63010,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,23109200,2032,Tier 1,critical,Data Exfiltration Indicator
+EVT-11072,2026-11-16 15:32:54,192.168.1.28,142.157.59.181,38122,53,DNS,svc_web,Network Flow,allow,Success,4498,7515,Tier 3,low,Normal Activity
+EVT-11073,2026-11-16 15:33:10,103.21.244.9,192.168.1.1,59675,139,TCP,unknown,SYN Probe,drop,N/A,50,0,Tier 2,medium,Port Scanning Indicator
+EVT-11074,2026-11-16 15:33:34,192.168.1.54,192.168.1.71,63930,8080,UDP,svc_web,Network Flow,allow,Success,3105,23204,Tier 3,low,Normal Activity
+EVT-11075,2026-11-16 15:33:39,10.0.0.11,104.243.155.225,42245,53,HTTPS,admin_local,Network Flow,allow,Success,1432,15529,Tier 1,low,Normal Activity
+EVT-11076,2026-11-16 15:34:04,10.0.0.21,192.168.1.76,33008,389,UDP,rbrown,Authentication,allow,Success,5434,19452,Tier 1,info,Normal Activity
+EVT-11077,2026-11-16 15:34:21,192.168.1.79,10.0.0.11,57511,443,HTTPS,asmith,Network Flow,allow,Success,1765,22770,Tier 3,low,Normal Activity
+EVT-11078,2026-11-16 15:34:49,103.21.244.9,192.168.1.1,20812,80,TCP,unknown,SYN Probe,drop,N/A,56,0,Tier 2,medium,Port Scanning Indicator
+EVT-11079,2026-11-16 15:35:01,143.51.104.91,10.0.0.1,43567,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1220,480,Tier 1,medium,Suspicious Login
+EVT-11080,2026-11-16 15:35:28,194.26.135.11,192.168.1.1,35310,8080,TCP,unknown,SYN Probe,drop,N/A,50,0,Tier 2,medium,Port Scanning Indicator
+EVT-11081,2026-11-16 15:35:40,143.51.104.91,192.168.1.100,29098,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2264,120,Tier 2,high,Denial of Service Indicator
+EVT-11082,2026-11-16 15:35:56,192.168.1.30,192.168.1.58,51447,445,DNS,djohnson,Authentication,allow,Success,5951,20828,Tier 1,low,Normal Activity
+EVT-11083,2026-11-16 15:36:07,192.168.1.12,192.168.1.62,39562,389,TCP,rbrown,Authentication,allow,Success,4323,19545,Tier 1,low,Normal Activity
+EVT-11084,2026-11-16 15:36:38,192.168.1.68,192.168.1.24,45584,389,TCP,svc_backup,Authentication,allow,Success,6702,15702,Tier 2,low,Normal Activity
+EVT-11085,2026-11-16 15:37:08,192.168.1.57,192.168.1.74,51354,53,HTTPS,djohnson,Network Flow,allow,Success,7068,14089,Tier 3,low,Normal Activity
+EVT-11086,2026-11-16 15:37:39,192.168.1.13,81.246.106.21,53573,53,UDP,svc_web,Network Flow,allow,Success,2181,18710,Tier 2,low,Normal Activity
+EVT-11087,2026-11-16 15:38:09,185.56.80.14,192.168.1.1,29145,23,TCP,unknown,SYN Probe,drop,N/A,60,0,Tier 2,medium,Port Scanning Indicator
+EVT-11088,2026-11-16 15:38:38,189.32.161.109,192.168.1.15,43209,8080,HTTP,admin,Path Traversal /etc/passwd,denied,Failure,612,240,Tier 1,critical,Unauthorized Access Indicator
+EVT-11089,2026-11-16 15:39:16,192.168.1.39,78.16.199.71,40525,445,DNS,djohnson,Authentication,allow,Success,7059,18617,Tier 1,low,Normal Activity
+EVT-11090,2026-11-16 15:39:34,192.168.1.13,10.0.0.15,42798,80,TCP,svc_web,Network Flow,allow,Success,407,24824,Tier 3,low,Normal Activity
+EVT-11091,2026-11-16 15:40:08,192.168.1.55,193.60.193.167,52227,443,UDP,svc_web,Network Flow,allow,Success,6511,9035,Tier 3,info,Normal Activity
+EVT-11092,2026-11-16 15:40:18,192.168.1.50,185.56.80.14,49910,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,43879827,4550,Tier 1,critical,Data Exfiltration Indicator
+EVT-11093,2026-11-16 15:40:29,10.0.0.11,112.67.45.189,51279,53,UDP,jdoe,Network Flow,allow,Success,833,16695,Tier 2,low,Normal Activity
+EVT-11094,2026-11-16 15:40:47,192.168.1.72,192.168.1.62,37589,389,TCP,asmith,Authentication,allow,Success,5830,14259,Tier 2,low,Normal Activity
+EVT-11095,2026-11-16 15:41:32,76.183.199.229,192.168.1.100,12807,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2111,120,Tier 2,high,Denial of Service Indicator
+EVT-11096,2026-11-16 15:41:37,130.112.78.17,192.168.1.100,42391,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2742,120,Tier 2,high,Denial of Service Indicator
+EVT-11097,2026-11-16 15:41:44,192.168.1.53,192.168.1.71,33096,443,HTTPS,jdoe,Network Flow,allow,Success,1779,20361,Tier 1,low,Normal Activity
+EVT-11098,2026-11-16 15:42:22,192.168.1.29,81.246.106.21,40290,443,TCP,svc_backup,Network Flow,allow,Success,1335,7701,Tier 1,low,Normal Activity
+EVT-11099,2026-11-16 15:42:35,192.168.1.71,91.240.118.172,55610,445,HTTPS,rbrown,Authentication,allow,Success,6304,16746,Tier 2,low,Normal Activity
+EVT-11100,2026-11-16 15:43:05,200.81.217.223,192.168.1.100,12359,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,1905,120,Tier 2,high,Denial of Service Indicator
+EVT-11101,2026-11-16 15:43:27,192.168.1.50,185.56.80.14,52523,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,44167971,4248,Tier 1,critical,Data Exfiltration Indicator
+EVT-11102,2026-11-16 15:44:09,192.168.1.36,192.168.1.72,61175,389,DNS,djohnson,Authentication,allow,Success,6883,10944,Tier 3,low,Normal Activity
+EVT-11103,2026-11-16 15:44:38,10.0.0.7,10.0.0.15,36979,389,UDP,admin_local,Authentication,allow,Success,4389,8792,Tier 3,low,Normal Activity
+EVT-11104,2026-11-16 15:45:21,91.240.118.172,192.168.1.1,63307,445,TCP,unknown,SYN Probe,drop,N/A,51,0,Tier 2,medium,Port Scanning Indicator
+EVT-11105,2026-11-16 15:45:51,192.168.1.33,192.168.1.64,44952,53,UDP,jdoe,Network Flow,allow,Success,1962,22027,Tier 2,low,Normal Activity
+EVT-11106,2026-11-16 15:46:16,192.168.1.50,10.0.0.26,54320,443,DNS,svc_backup,Network Flow,allow,Success,7562,8123,Tier 3,info,Normal Activity
+EVT-11107,2026-11-16 15:46:39,192.168.1.77,64.68.220.9,50990,445,TCP,svc_web,Authentication,allow,Success,5788,14760,Tier 2,low,Normal Activity
+EVT-11108,2026-11-16 15:46:56,192.168.1.73,192.168.1.45,60374,80,TCP,rbrown,Network Flow,allow,Success,1601,20207,Tier 2,low,Normal Activity
+EVT-11109,2026-11-16 15:47:16,192.168.1.46,130.112.78.17,33072,389,HTTPS,mchen,Authentication,allow,Success,7094,13699,Tier 1,low,Normal Activity
+EVT-11110,2026-11-16 15:47:54,10.0.0.17,103.181.78.180,39001,389,HTTPS,djohnson,Authentication,allow,Success,2798,11831,Tier 2,info,Normal Activity
+EVT-11111,2026-11-16 15:48:19,192.168.1.16,10.0.0.24,62559,389,TCP,svc_backup,Authentication,allow,Success,7881,20749,Tier 1,info,Normal Activity
+EVT-11112,2026-11-16 15:48:27,45.142.212.33,192.168.1.1,7914,110,TCP,unknown,SYN Probe,drop,N/A,62,0,Tier 2,medium,Port Scanning Indicator
+EVT-11113,2026-11-16 15:48:59,192.168.1.21,81.246.106.21,33091,445,TCP,djohnson,Authentication,allow,Success,7436,1911,Tier 1,info,Normal Activity
+EVT-11114,2026-11-16 15:49:23,192.168.1.52,192.168.1.58,50456,445,UDP,mchen,Authentication,allow,Success,4979,15596,Tier 1,low,Normal Activity
+EVT-11115,2026-11-16 15:49:37,194.26.135.11,192.168.1.50,54640,445,TCP,root,Failed Login Storm,blocked,Failure,387,235,Tier 1,high,Brute Force Indicator
+EVT-11116,2026-11-16 15:49:57,10.0.0.19,192.168.1.45,53864,445,DNS,asmith,Authentication,allow,Success,952,9144,Tier 2,low,Normal Activity
+EVT-11117,2026-11-16 15:50:24,192.168.1.41,10.0.0.29,46261,445,TCP,jdoe,Authentication,allow,Success,4251,2474,Tier 1,info,Normal Activity
+EVT-11118,2026-11-16 15:50:42,192.168.1.59,89.248.163.78,55079,443,HTTPS,djohnson,Network Flow,allow,Success,6004,15377,Tier 3,low,Normal Activity
+EVT-11119,2026-11-16 15:51:19,192.168.1.26,81.246.106.21,58037,389,UDP,svc_web,Authentication,allow,Success,1739,2749,Tier 2,low,Normal Activity
+EVT-11120,2026-11-16 15:51:43,192.168.1.50,185.56.80.14,52496,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,14884446,2888,Tier 1,critical,Data Exfiltration Indicator
+EVT-11121,2026-11-16 15:51:54,45.142.212.33,192.168.1.50,40543,3389,TCP,administrator,Failed Login Storm,blocked,Failure,256,107,Tier 1,high,Brute Force Indicator
+EVT-11122,2026-11-16 15:52:29,75.107.81.117,10.0.0.1,41532,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1071,360,Tier 1,medium,Suspicious Login
+EVT-11123,2026-11-16 15:53:09,192.168.1.65,142.157.59.181,61004,8080,HTTPS,admin_local,Network Flow,allow,Success,3815,9432,Tier 2,info,Normal Activity
+EVT-11124,2026-11-16 15:53:38,194.26.135.11,192.168.1.50,46354,3389,TCP,administrator,Failed Login Storm,blocked,Failure,326,145,Tier 1,high,Brute Force Indicator
+EVT-11125,2026-11-16 15:54:21,10.0.0.12,192.168.1.65,39923,445,TCP,asmith,Authentication,allow,Success,1109,7695,Tier 1,info,Normal Activity
+EVT-11126,2026-11-16 15:54:28,192.168.1.40,89.248.163.78,50820,443,DNS,svc_web,Network Flow,allow,Success,3418,3819,Tier 1,low,Normal Activity
+EVT-11127,2026-11-16 15:54:50,192.168.1.31,192.168.1.54,51641,445,HTTPS,admin_local,Authentication,allow,Success,972,6564,Tier 3,low,Normal Activity
+EVT-11128,2026-11-16 15:55:34,192.168.1.49,10.0.0.23,48406,443,HTTPS,jdoe,Network Flow,allow,Success,1565,6638,Tier 2,low,Normal Activity
+EVT-11129,2026-11-16 15:55:48,192.168.1.50,185.56.80.14,64703,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,33717396,2368,Tier 1,critical,Data Exfiltration Indicator
+EVT-11130,2026-11-16 15:55:54,192.168.1.43,192.168.1.31,33405,8080,HTTPS,rbrown,Network Flow,allow,Success,4977,532,Tier 2,low,Normal Activity
+EVT-11131,2026-11-16 15:56:29,192.168.1.12,192.168.1.47,47729,8080,UDP,mchen,Network Flow,allow,Success,6550,3577,Tier 1,low,Normal Activity
+EVT-11132,2026-11-16 15:56:55,10.0.0.29,192.168.1.79,49633,445,DNS,djohnson,Authentication,allow,Success,3184,15532,Tier 1,low,Normal Activity
+EVT-11133,2026-11-16 15:57:19,168.107.79.237,10.0.0.1,55379,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1479,547,Tier 1,medium,Suspicious Login
+EVT-11134,2026-11-16 15:57:31,192.168.1.76,192.168.1.12,42460,389,UDP,mchen,Authentication,allow,Success,3126,16812,Tier 1,low,Normal Activity
+EVT-11135,2026-11-16 15:58:03,192.168.1.21,191.85.222.161,39841,53,DNS,mchen,Network Flow,allow,Success,2373,22751,Tier 2,low,Normal Activity
+EVT-11136,2026-11-16 15:58:33,192.168.1.45,192.168.1.15,55264,8080,TCP,svc_web,Network Flow,allow,Success,6715,15410,Tier 3,low,Normal Activity
+EVT-11137,2026-11-16 15:59:00,192.168.1.11,10.0.0.22,42410,389,UDP,djohnson,Authentication,allow,Success,5310,18789,Tier 3,low,Normal Activity
+EVT-11138,2026-11-16 15:59:36,192.168.1.47,185.220.101.5,47010,53,TCP,admin_local,Network Flow,allow,Success,4200,10521,Tier 1,low,Normal Activity
+EVT-11139,2026-11-16 15:59:41,192.168.1.27,192.168.1.46,42928,80,HTTPS,mchen,Network Flow,allow,Success,6205,6946,Tier 2,low,Normal Activity
+EVT-11140,2026-11-16 15:59:51,192.168.1.14,192.168.1.55,49068,445,DNS,svc_web,Authentication,allow,Success,3469,3715,Tier 2,low,Normal Activity
+EVT-11141,2026-11-16 16:00:34,10.0.0.7,192.168.1.51,41889,445,UDP,djohnson,Authentication,allow,Success,1311,14141,Tier 3,low,Normal Activity
+EVT-11142,2026-11-16 16:00:58,10.0.0.7,192.168.1.69,44785,389,DNS,jdoe,Authentication,allow,Success,1335,17754,Tier 2,low,Normal Activity
+EVT-11143,2026-11-16 16:01:35,192.168.1.50,185.56.80.14,60868,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,36432374,2450,Tier 1,critical,Data Exfiltration Indicator
+EVT-11144,2026-11-16 16:02:07,192.168.1.62,10.0.0.6,34499,389,TCP,mchen,Authentication,allow,Success,5239,10408,Tier 1,low,Normal Activity
+EVT-11145,2026-11-16 16:02:35,192.168.1.79,192.168.1.47,36276,389,UDP,svc_web,Authentication,allow,Success,5689,695,Tier 2,low,Normal Activity
+EVT-11146,2026-11-16 16:03:13,192.168.1.16,51.204.216.41,39783,53,TCP,djohnson,Network Flow,allow,Success,4832,16276,Tier 3,low,Normal Activity
+EVT-11147,2026-11-16 16:03:21,10.0.0.9,10.0.0.29,36242,445,UDP,mchen,Authentication,allow,Success,4804,24762,Tier 2,low,Normal Activity
+EVT-11148,2026-11-16 16:04:06,185.220.101.5,192.168.1.1,42196,80,TCP,unknown,SYN Probe,drop,N/A,63,0,Tier 2,medium,Port Scanning Indicator
+EVT-11149,2026-11-16 16:04:11,185.56.80.14,192.168.1.1,46098,25,TCP,unknown,SYN Probe,drop,N/A,43,0,Tier 2,medium,Port Scanning Indicator
+EVT-11150,2026-11-16 16:04:20,10.0.0.12,192.168.1.76,39116,443,UDP,jdoe,Network Flow,allow,Success,4080,1307,Tier 3,low,Normal Activity
+EVT-11151,2026-11-16 16:04:28,105.205.96.27,192.168.1.100,27537,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2490,120,Tier 2,high,Denial of Service Indicator
+EVT-11152,2026-11-16 16:04:44,185.56.80.14,192.168.1.1,18081,1433,TCP,unknown,SYN Probe,drop,N/A,61,0,Tier 2,medium,Port Scanning Indicator
+EVT-11153,2026-11-16 16:05:17,185.56.80.14,192.168.1.1,9097,139,TCP,unknown,SYN Probe,drop,N/A,44,0,Tier 2,medium,Port Scanning Indicator
+EVT-11154,2026-11-16 16:06:02,192.168.1.28,10.0.0.19,48541,443,UDP,rbrown,Network Flow,allow,Success,4135,10003,Tier 2,low,Normal Activity
+EVT-11155,2026-11-16 16:06:44,10.0.0.20,191.85.222.161,39802,389,DNS,svc_web,Authentication,allow,Success,1413,1416,Tier 2,low,Normal Activity
+EVT-11156,2026-11-16 16:07:25,10.0.0.9,10.0.0.17,61897,80,HTTPS,mchen,Network Flow,allow,Success,4033,24193,Tier 2,low,Normal Activity
+EVT-11157,2026-11-16 16:07:40,192.168.1.74,168.107.79.237,58367,8080,TCP,mchen,Network Flow,allow,Success,5573,5461,Tier 2,low,Normal Activity
+EVT-11158,2026-11-16 16:08:21,10.0.0.26,192.168.1.27,51009,445,HTTPS,svc_web,Authentication,allow,Success,758,21639,Tier 2,low,Normal Activity
+EVT-11159,2026-11-16 16:08:56,192.168.1.33,192.168.1.74,49756,443,HTTPS,svc_backup,Network Flow,allow,Success,4988,20733,Tier 2,info,Normal Activity
+EVT-11160,2026-11-16 16:09:02,45.142.212.33,192.168.1.1,16208,22,TCP,unknown,SYN Probe,drop,N/A,61,0,Tier 2,medium,Port Scanning Indicator
+EVT-11161,2026-11-16 16:09:13,10.0.0.21,192.168.1.39,48274,80,UDP,svc_web,Network Flow,allow,Success,6391,14264,Tier 1,info,Normal Activity
+EVT-11162,2026-11-16 16:09:34,192.168.1.19,192.168.1.57,34698,443,HTTPS,jdoe,Network Flow,allow,Success,5923,15229,Tier 2,low,Normal Activity
+EVT-11163,2026-11-16 16:10:19,192.168.1.35,68.165.172.44,61440,445,HTTPS,asmith,Authentication,allow,Success,1848,24818,Tier 1,low,Normal Activity
+EVT-11164,2026-11-16 16:10:57,45.142.212.33,192.168.1.1,6661,1433,TCP,unknown,SYN Probe,drop,N/A,40,0,Tier 2,medium,Port Scanning Indicator
+EVT-11165,2026-11-16 16:11:42,192.168.1.50,185.56.80.14,52304,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,18659312,1136,Tier 1,critical,Data Exfiltration Indicator
+EVT-11166,2026-11-16 16:11:55,192.168.1.50,185.56.80.14,60934,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,673,418,Tier 1,critical,Malware Indicator
+EVT-11167,2026-11-16 16:12:34,192.168.1.50,185.56.80.14,60316,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,445,477,Tier 1,critical,Malware Indicator
+EVT-11168,2026-11-16 16:13:12,192.168.1.36,192.168.1.70,55843,53,UDP,jdoe,Network Flow,allow,Success,3795,14508,Tier 3,low,Normal Activity
+EVT-11169,2026-11-16 16:13:21,192.168.1.26,192.168.1.48,39381,80,DNS,asmith,Network Flow,allow,Success,621,20209,Tier 3,low,Normal Activity
+EVT-11170,2026-11-16 16:13:40,185.220.101.5,192.168.1.1,61466,80,TCP,unknown,SYN Probe,drop,N/A,52,0,Tier 2,medium,Port Scanning Indicator
+EVT-11171,2026-11-16 16:14:07,192.168.1.30,192.168.1.19,48588,8080,HTTPS,svc_web,Network Flow,allow,Success,5267,2356,Tier 3,low,Normal Activity
+EVT-11172,2026-11-16 16:14:19,192.168.1.43,192.168.1.14,54922,389,HTTPS,asmith,Authentication,allow,Success,2940,2446,Tier 1,low,Normal Activity
+EVT-11173,2026-11-16 16:14:45,194.26.135.11,192.168.1.100,16465,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2510,120,Tier 2,high,Denial of Service Indicator
+EVT-11174,2026-11-16 16:14:54,185.56.80.14,192.168.1.1,60289,1433,TCP,unknown,SYN Probe,drop,N/A,62,0,Tier 2,medium,Port Scanning Indicator
+EVT-11175,2026-11-16 16:15:01,192.168.1.19,10.0.0.11,38049,8080,DNS,mchen,Network Flow,allow,Success,2416,24202,Tier 1,low,Normal Activity
+EVT-11176,2026-11-16 16:15:37,10.0.0.18,192.168.1.71,52652,443,TCP,admin_local,Network Flow,allow,Success,415,6928,Tier 3,low,Normal Activity
+EVT-11177,2026-11-16 16:16:06,45.142.212.33,10.0.0.1,48104,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1293,326,Tier 1,medium,Suspicious Login
+EVT-11178,2026-11-16 16:16:35,45.142.212.33,192.168.1.50,54081,445,TCP,test,Failed Login Storm,blocked,Failure,401,135,Tier 1,high,Brute Force Indicator
+EVT-11179,2026-11-16 16:16:47,10.0.0.13,192.168.1.57,55822,443,HTTPS,svc_web,Network Flow,allow,Success,7720,2398,Tier 1,low,Normal Activity
+EVT-11180,2026-11-16 16:17:29,192.168.1.62,192.168.1.78,35768,80,UDP,admin_local,Network Flow,allow,Success,827,2356,Tier 1,low,Normal Activity
+EVT-11181,2026-11-16 16:17:52,192.168.1.54,192.168.1.41,51931,443,DNS,rbrown,Network Flow,allow,Success,5586,4510,Tier 3,info,Normal Activity
+EVT-11182,2026-11-16 16:18:13,192.168.1.50,185.56.80.14,55897,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,38214139,3888,Tier 1,critical,Data Exfiltration Indicator
+EVT-11183,2026-11-16 16:18:40,192.168.1.50,185.56.80.14,56370,8443,HTTPS,admin_local,LockBit 3.0 C2 Beacon,alert,N/A,710,493,Tier 1,critical,Malware Indicator
+EVT-11184,2026-11-16 16:19:04,192.168.1.50,185.56.80.14,58742,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,21388373,3157,Tier 1,critical,Data Exfiltration Indicator
+EVT-11185,2026-11-16 16:19:26,192.168.1.79,192.168.1.16,55485,389,DNS,djohnson,Authentication,allow,Success,842,7170,Tier 1,low,Normal Activity
+EVT-11186,2026-11-16 16:20:04,10.0.0.29,192.168.1.25,57172,445,UDP,admin_local,Authentication,allow,Success,2125,23383,Tier 2,low,Normal Activity
+EVT-11187,2026-11-16 16:20:38,192.168.1.50,185.56.80.14,49849,443,TLS,svc_backup,Abnormal Egress Stream,alert,Success,38481114,4425,Tier 1,critical,Data Exfiltration Indicator
+EVT-11188,2026-11-16 16:20:45,10.0.0.10,192.168.1.20,36681,53,DNS,rbrown,Network Flow,allow,Success,354,13036,Tier 2,low,Normal Activity
+EVT-11189,2026-11-16 16:21:04,192.168.1.33,192.168.1.78,36192,445,HTTPS,admin_local,Authentication,allow,Success,4636,11896,Tier 1,low,Normal Activity
+EVT-11190,2026-11-16 16:21:30,200.81.217.223,192.168.1.100,54124,80,HTTP,anonymous,HTTP Flood,rate_limited,N/A,2710,120,Tier 2,high,Denial of Service Indicator
+EVT-11191,2026-11-16 16:21:48,185.220.101.5,192.168.1.50,54223,3389,TCP,oracle,Failed Login Storm,blocked,Failure,149,127,Tier 1,high,Brute Force Indicator
+EVT-11192,2026-11-16 16:22:28,10.0.0.27,192.168.1.46,63144,389,HTTPS,mchen,Authentication,allow,Success,3323,15813,Tier 3,low,Normal Activity
+EVT-11193,2026-11-16 16:22:48,192.168.1.11,51.204.216.41,38373,443,HTTPS,svc_backup,Network Flow,allow,Success,4878,13430,Tier 1,low,Normal Activity
+EVT-11194,2026-11-16 16:23:16,192.168.1.42,10.0.0.12,33576,80,HTTPS,svc_backup,Network Flow,allow,Success,7048,9167,Tier 1,low,Normal Activity
+EVT-11195,2026-11-16 16:23:22,192.168.1.69,61.196.127.138,64238,445,UDP,svc_web,Authentication,allow,Success,679,19491,Tier 1,low,Normal Activity
+EVT-11196,2026-11-16 16:24:06,192.168.1.18,192.168.1.43,50865,53,DNS,mchen,Network Flow,allow,Success,2063,21154,Tier 1,low,Normal Activity
+EVT-11197,2026-11-16 16:24:50,193.60.193.167,10.0.0.1,33750,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1470,319,Tier 1,medium,Suspicious Login
+EVT-11198,2026-11-16 16:25:06,75.107.81.117,10.0.0.1,49001,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1124,321,Tier 1,medium,Suspicious Login
+EVT-11199,2026-11-16 16:25:46,194.26.135.11,10.0.0.1,53414,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,1065,431,Tier 1,medium,Suspicious Login
+EVT-11200,2026-11-16 16:25:52,61.196.127.138,10.0.0.1,47709,445,SMB,administrator,Pass-the-Hash Attempt,failed,Failure,845,420,Tier 1,medium,Suspicious Login

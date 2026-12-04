@@ -1,0 +1,871 @@
+/* ============================================================
+   SentinelAI — Cyber Command Center Stylesheet
+   Dark glassmorphism, neon accents, React Bits styling, and animations
+   ============================================================ */
+
+:root {
+  --bg-base: #05070F;
+  --bg-surface-1: #0B0F19;
+  --bg-surface-2: #111827;
+  --bg-surface-3: #1F2937;
+  --bg-glass: rgba(11, 15, 25, 0.78);
+  --bg-glass-card: rgba(17, 24, 39, 0.65);
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-glow: rgba(34, 211, 238, 0.25);
+  
+  --text-main: #F1F5F9;
+  --text-muted: #94A3B8;
+  --text-faint: #64748B;
+  
+  --cyan: #22D3EE;
+  --cyan-glow: rgba(34, 211, 238, 0.4);
+  --violet: #8B5CF6;
+  --violet-glow: rgba(139, 92, 246, 0.4);
+  --blue: #38BDF8;
+  
+  --sev-critical: #EF4444;
+  --sev-critical-glow: rgba(239, 68, 68, 0.45);
+  --sev-high: #F97316;
+  --sev-high-glow: rgba(249, 115, 22, 0.35);
+  --sev-medium: #F59E0B;
+  --sev-medium-glow: rgba(245, 158, 11, 0.3);
+  --sev-low: #10B981;
+  --sev-low-glow: rgba(16, 185, 129, 0.3);
+  
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-full: 9999px;
+  
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+[data-theme="light"] {
+  --bg-base: #F8FAFC;
+  --bg-surface-1: #FFFFFF;
+  --bg-surface-2: #F1F5F9;
+  --bg-surface-3: #E2E8F0;
+  --bg-glass: rgba(255, 255, 255, 0.88);
+  --bg-glass-card: rgba(241, 245, 249, 0.85);
+  --border-subtle: rgba(0, 0, 0, 0.08);
+  --border-glow: rgba(14, 165, 233, 0.3);
+  
+  --text-main: #0F172A;
+  --text-muted: #475569;
+  --text-faint: #94A3B8;
+}
+
+/* Base Reset & Typography */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-base);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+code, pre, .font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Custom Cyber Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-base);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-full);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cyan);
+}
+
+/* Glassmorphism Cards with Spotlight Glow */
+.glass-panel {
+  background: var(--bg-glass);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.glass-panel:hover {
+  border-color: rgba(34, 211, 238, 0.35);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4), 0 0 16px rgba(34, 211, 238, 0.08);
+}
+
+.glass-card {
+  background: var(--bg-glass-card);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  position: relative;
+}
+
+.glass-card:hover {
+  border-color: rgba(139, 92, 246, 0.35);
+}
+
+/* Spotlight Card mouse tracking */
+.spotlight-card {
+  position: relative;
+  background: var(--bg-surface-1);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color 0.2s ease;
+}
+
+.spotlight-card::before {
+  content: '';
+  position: absolute;
+  top: var(--mouse-y, -1000px);
+  left: var(--mouse-x, -1000px);
+  width: 380px;
+  height: 380px;
+  background: radial-gradient(circle, rgba(34, 211, 238, 0.12) 0%, transparent 70%);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.spotlight-card:hover::before {
+  opacity: 1;
+}
+
+/* Buttons */
+.cyber-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface-2);
+  color: var(--text-main);
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.cyber-btn:hover {
+  background: var(--bg-surface-3);
+  border-color: var(--cyan);
+  color: #FFFFFF;
+  box-shadow: 0 0 12px var(--cyan-glow);
+  transform: translateY(-1px);
+}
+
+.cyber-btn:active {
+  transform: translateY(0);
+}
+
+.cyber-btn-primary {
+  background: linear-gradient(135deg, #0284C7 0%, #0369A1 100%);
+  border-color: #38BDF8;
+  color: #FFFFFF;
+}
+
+.cyber-btn-primary:hover {
+  background: linear-gradient(135deg, #0EA5E9 0%, #0284C7 100%);
+  box-shadow: 0 0 16px rgba(56, 189, 248, 0.5);
+}
+
+.cyber-btn-danger {
+  background: linear-gradient(135deg, #DC2626 0%, #991B1B 100%);
+  border-color: #EF4444;
+  color: #FFFFFF;
+}
+
+.cyber-btn-danger:hover {
+  background: linear-gradient(135deg, #EF4444 0%, #DC2626 100%);
+  box-shadow: 0 0 18px var(--sev-critical-glow);
+}
+
+.cyber-btn-accent {
+  background: linear-gradient(135deg, #7C3AED 0%, #5B21B6 100%);
+  border-color: #8B5CF6;
+  color: #FFFFFF;
+}
+
+.cyber-btn-accent:hover {
+  box-shadow: 0 0 18px var(--violet-glow);
+}
+
+/* Badges & Pills */
+.severity-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.pill-critical {
+  background: rgba(239, 68, 68, 0.15);
+  color: var(--sev-critical);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  box-shadow: 0 0 8px rgba(239, 68, 68, 0.2);
+}
+
+.pill-high {
+  background: rgba(249, 115, 22, 0.15);
+  color: var(--sev-high);
+  border: 1px solid rgba(249, 115, 22, 0.35);
+}
+
+.pill-medium {
+  background: rgba(245, 158, 11, 0.15);
+  color: var(--sev-medium);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+}
+
+.pill-low {
+  background: rgba(16, 185, 129, 0.15);
+  color: var(--sev-low);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+}
+
+.pill-cyan {
+  background: rgba(34, 211, 238, 0.12);
+  color: var(--cyan);
+  border: 1px solid rgba(34, 211, 238, 0.3);
+}
+
+.pill-violet {
+  background: rgba(139, 92, 246, 0.15);
+  color: var(--violet);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+}
+
+/* Pulsing Indicators */
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  position: relative;
+  display: inline-block;
+}
+
+.pulse-dot-green {
+  background: #10B981;
+}
+
+.pulse-dot-green::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  border-radius: 50%;
+  border: 2px solid #10B981;
+  animation: pulse-ring 1.8s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+
+.pulse-dot-red {
+  background: #EF4444;
+}
+
+.pulse-dot-red::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  border-radius: 50%;
+  border: 2px solid #EF4444;
+  animation: pulse-ring 1.2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.95); opacity: 0.9; }
+  50% { transform: scale(2.2); opacity: 0; }
+  100% { transform: scale(2.2); opacity: 0; }
+}
+
+/* Glitch Text Effect */
+.glitch-text {
+  position: relative;
+  display: inline-block;
+  color: var(--sev-critical);
+}
+
+.glitch-text::before,
+.glitch-text::after {
+  content: attr(data-text);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.8;
+}
+
+.glitch-text::before {
+  left: 1px;
+  text-shadow: -1px 0 #22D3EE;
+  clip: rect(24px, 550px, 90px, 0);
+  animation: glitch-anim-1 2.5s infinite linear alternate-reverse;
+}
+
+.glitch-text::after {
+  left: -1px;
+  text-shadow: -1px 0 #8B5CF6;
+  clip: rect(85px, 550px, 140px, 0);
+  animation: glitch-anim-2 3s infinite linear alternate-reverse;
+}
+
+@keyframes glitch-anim-1 {
+  0% { clip: rect(10px, 9999px, 30px, 0); }
+  20% { clip: rect(60px, 9999px, 80px, 0); }
+  40% { clip: rect(20px, 9999px, 40px, 0); }
+  60% { clip: rect(90px, 9999px, 110px, 0); }
+  80% { clip: rect(40px, 9999px, 60px, 0); }
+  100% { clip: rect(70px, 9999px, 90px, 0); }
+}
+
+@keyframes glitch-anim-2 {
+  0% { clip: rect(70px, 9999px, 90px, 0); }
+  25% { clip: rect(20px, 9999px, 40px, 0); }
+  50% { clip: rect(90px, 9999px, 110px, 0); }
+  75% { clip: rect(30px, 9999px, 50px, 0); }
+  100% { clip: rect(10px, 9999px, 30px, 0); }
+}
+
+/* Bento Grid */
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 16px;
+}
+
+/* Animated List Feed Item Entrance */
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.feed-item-new {
+  animation: slideInDown 0.35s ease-out forwards;
+}
+
+/* Cyber Tables */
+.cyber-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+}
+
+.cyber-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11.5px;
+  text-align: left;
+}
+
+.cyber-table th {
+  background: var(--bg-surface-2);
+  color: var(--text-muted);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 10px;
+  letter-spacing: 0.5px;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border-subtle);
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.cyber-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--text-main);
+  transition: background 0.15s ease;
+}
+
+.cyber-table tr:hover td {
+  background: rgba(34, 211, 238, 0.04);
+}
+
+/* Command Palette Modal */
+.cmd-palette-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 7, 15, 0.85);
+  backdrop-filter: blur(8px);
+  z-index: 9999;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 14vh;
+}
+
+.cmd-palette-modal {
+  width: 100%;
+  max-width: 620px;
+  background: var(--bg-surface-1);
+  border: 1px solid rgba(34, 211, 238, 0.3);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8), 0 0 20px rgba(34, 211, 238, 0.15);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+/* 3D Attack Globe Canvas container */
+.globe-container {
+  width: 100%;
+  height: 280px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+}
+
+.globe-canvas {
+  width: 100%;
+  height: 100%;
+  outline: none;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   15. MAGICAL VINTAGE LAMP LOGIN EXPERIENCE STYLES
+   ══════════════════════════════════════════════════════════════ */
+
+.magical-room-container {
+  position: relative;
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #03060d;
+  transition: background 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+  font-family: var(--font-sans);
+}
+
+/* Ambient Room Glow when Lamp is ON */
+.magical-room-container.lamp-on {
+  background: radial-gradient(ellipse 90% 70% at 30% 25%, #18140c 0%, #0d0e14 45%, #03060d 100%);
+}
+
+.magical-room-container.lamp-off {
+  background: radial-gradient(ellipse 80% 60% at 50% 30%, #080b14 0%, #04060b 60%, #020306 100%);
+}
+
+/* Subtle architectural room grid/vignette */
+.room-backdrop {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: 
+    radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0,0,0,0.6) 0%, transparent 40%, rgba(0,0,0,0.85) 100%);
+  background-size: 32px 32px, 100% 100%;
+  opacity: 0.8;
+  z-index: 1;
+}
+
+/* Layout Split: Left (Lamp) & Right (Login Card) */
+.magical-layout {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  max-width: 1240px;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 40px 24px;
+  box-sizing: border-box;
+}
+
+/* Left: Lamp Stage */
+.lamp-stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  height: 100%;
+  min-height: 620px;
+}
+
+/* Volumetric Light Cone projecting downwards */
+.light-cone {
+  position: absolute;
+  top: 130px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 580px;
+  height: 700px;
+  pointer-events: none;
+  background: conic-gradient(from 150deg at 50% 0%, transparent 0deg, rgba(255, 183, 77, 0.18) 25deg, rgba(255, 213, 79, 0.28) 30deg, rgba(255, 183, 77, 0.18) 35deg, transparent 60deg);
+  filter: blur(28px);
+  mix-blend-mode: screen;
+  opacity: 0;
+  transition: opacity 0.8s ease, filter 0.8s ease;
+  z-index: 3;
+}
+
+.lamp-on .light-cone {
+  opacity: 1;
+  animation: subtleLightPulse 6s ease-in-out infinite alternate;
+}
+
+@keyframes subtleLightPulse {
+  0% { opacity: 0.85; filter: blur(26px); }
+  50% { opacity: 1; filter: blur(29px); }
+  100% { opacity: 0.9; filter: blur(27px); }
+}
+
+/* Floor Light Pool */
+.light-pool {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 500px;
+  height: 160px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(255, 179, 0, 0.28) 0%, rgba(255, 152, 0, 0.12) 40%, transparent 75%);
+  filter: blur(24px);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 2;
+}
+
+.lamp-on .light-pool {
+  opacity: 1;
+}
+
+/* Filament Spark / Flicker animation on toggle */
+@keyframes filamentIgnition {
+  0% { opacity: 0; filter: drop-shadow(0 0 0px transparent); }
+  12% { opacity: 0.9; filter: drop-shadow(0 0 15px #ffd54f); }
+  22% { opacity: 0.2; filter: drop-shadow(0 0 2px #ff8f00); }
+  35% { opacity: 0.95; filter: drop-shadow(0 0 25px #ffb300); }
+  45% { opacity: 0.4; filter: drop-shadow(0 0 8px #ffa000); }
+  60% { opacity: 1; filter: drop-shadow(0 0 35px #ffe082); }
+  100% { opacity: 1; filter: drop-shadow(0 0 30px #ffca28); }
+}
+
+.filament-igniting {
+  animation: filamentIgnition 0.75s cubic-bezier(0.25, 1, 0.5, 1) forwards !important;
+}
+
+/* Dust particles canvas in the light beam */
+.dust-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 4;
+}
+
+/* Animated Call-to-Action Instruction */
+.cord-instruction {
+  margin-top: 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: rgba(18, 24, 38, 0.65);
+  border: 1px solid rgba(255, 215, 0, 0.2);
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #ffd54f;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  animation: floatInstruction 3.5s ease-in-out infinite;
+  user-select: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cord-instruction:hover {
+  background: rgba(30, 41, 59, 0.85);
+  border-color: rgba(255, 215, 0, 0.45);
+  box-shadow: 0 0 18px rgba(255, 193, 7, 0.25);
+}
+
+@keyframes floatInstruction {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+/* Right: Glassmorphism Login Card Stage */
+.login-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  z-index: 15;
+}
+
+/* The Glassmorphism Card */
+.magical-login-card {
+  width: 100%;
+  max-width: 460px;
+  background: rgba(10, 16, 28, 0.72);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 215, 0, 0.18);
+  border-radius: 20px;
+  padding: 38px 36px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7), 0 0 40px rgba(255, 193, 7, 0.08);
+  transition: all 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  box-sizing: border-box;
+}
+
+.lamp-off .magical-login-card {
+  opacity: 0.12;
+  filter: blur(4px) grayscale(0.6);
+  transform: translateX(40px) scale(0.96);
+  pointer-events: none;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+}
+
+.lamp-on .magical-login-card {
+  opacity: 1;
+  filter: blur(0) grayscale(0);
+  transform: translateX(0) scale(1);
+  pointer-events: auto;
+  border-color: rgba(255, 215, 0, 0.32);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8), 0 0 50px rgba(255, 183, 77, 0.18), inset 0 1px 0 rgba(255, 236, 179, 0.2);
+}
+
+/* Locked Card Overlay when Lamp is OFF */
+.locked-card-overlay {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 30px 20px;
+  text-align: center;
+  color: var(--text-faint);
+  user-select: none;
+}
+
+/* Golden Form Controls */
+.golden-input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.golden-input-label {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #e2e8f0;
+  margin-bottom: 8px;
+  letter-spacing: 0.4px;
+}
+
+.golden-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  transition: all 0.25s ease;
+  overflow: hidden;
+}
+
+.golden-input-wrapper:focus-within {
+  border-color: #f59e0b;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2), 0 0 15px rgba(245, 158, 11, 0.15);
+  background: rgba(20, 30, 52, 0.8);
+}
+
+.golden-input-icon {
+  padding-left: 14px;
+  font-size: 15px;
+  color: #94a3b8;
+  display: flex;
+  align-items: center;
+}
+
+.golden-input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 12px 14px;
+  font-size: 13.5px;
+  color: #ffffff;
+  font-family: inherit;
+}
+
+.golden-input::placeholder {
+  color: #64748b;
+  font-size: 12.5px;
+}
+
+.golden-btn-toggle-eye {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  transition: color 0.2s;
+}
+
+.golden-btn-toggle-eye:hover {
+  color: #ffd54f;
+}
+
+/* Golden Submit Button */
+.golden-login-btn {
+  width: 100%;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #0b0f19;
+  background: linear-gradient(135deg, #fcd34d 0%, #f59e0b 50%, #d97706 100%);
+  cursor: pointer;
+  box-shadow: 0 4px 18px rgba(245, 158, 11, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  position: relative;
+  overflow: hidden;
+}
+
+.golden-login-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #fde68a 0%, #fbbf24 50%, #f59e0b 100%);
+  box-shadow: 0 8px 25px rgba(245, 158, 11, 0.5), 0 0 20px rgba(255, 213, 79, 0.4);
+}
+
+.golden-login-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.golden-login-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* Shine Sweep Effect on Golden Button */
+.golden-login-btn::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -60%;
+  width: 40%;
+  height: 200%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+  transform: rotate(30deg);
+  transition: transform 0.75s ease;
+}
+
+.golden-login-btn:hover::after {
+  transform: rotate(30deg) translate(300%, 0);
+}
+
+/* Custom Checkbox */
+.custom-checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 12px;
+  color: #cbd5e1;
+  cursor: pointer;
+  user-select: none;
+}
+
+.custom-checkbox-input {
+  accent-color: #f59e0b;
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+
+/* Pull Cord Handle Knob styles */
+.pull-chain-bead {
+  fill: #ffd54f;
+  stroke: #b45309;
+  stroke-width: 0.6;
+}
+
+.pull-knob-handle {
+  cursor: grab;
+  transition: filter 0.2s;
+}
+
+.pull-knob-handle:hover {
+  filter: drop-shadow(0 0 8px #ffd54f);
+}
+
+.pull-knob-handle:active {
+  cursor: grabbing;
+}
+
+/* Responsive Stacking for Tablets & Mobile */
+@media (max-width: 900px) {
+  .magical-layout {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding: 20px 16px 60px;
+    gap: 30px;
+  }
+  
+  .lamp-stage {
+    min-height: 380px;
+  }
+  
+  .light-cone {
+    width: 380px;
+    height: 480px;
+  }
+  
+  .magical-login-card {
+    padding: 28px 22px;
+  }
+}
+

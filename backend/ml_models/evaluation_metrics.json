@@ -1,0 +1,115 @@
+{
+  "model_name": "Random Forest Multi-Class Threat Classifier",
+  "version": "2.4.0",
+  "trained_at": "2026-11-17 14:00:00",
+  "training_samples": 900,
+  "testing_samples": 300,
+  "accuracy": 100.0,
+  "precision": 100.0,
+  "recall": 100.0,
+  "f1_score": 100.0,
+  "labels": [
+    "Brute Force Indicator",
+    "Data Exfiltration Indicator",
+    "Denial of Service Indicator",
+    "Malware Indicator",
+    "Normal Activity",
+    "Port Scanning Indicator",
+    "Suspicious Login",
+    "Unauthorized Access Indicator"
+  ],
+  "confusion_matrix": [
+    [
+      23,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      9,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      189,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      20,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      25,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9
+    ]
+  ],
+  "feature_importance": {
+    "destination_port": 0.0381,
+    "bytes_sent": 0.0875,
+    "bytes_received": 0.1897,
+    "total_bytes": 0.2066,
+    "bytes_ratio": 0.1081,
+    "hour": 0.0,
+    "proto_enc": 0.0682,
+    "action_enc": 0.2249,
+    "login_enc": 0.0652,
+    "is_privileged_port": 0.0117
+  }
+}
