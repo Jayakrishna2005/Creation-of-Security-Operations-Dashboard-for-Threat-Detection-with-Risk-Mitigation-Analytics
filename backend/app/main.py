@@ -1,6 +1,7 @@
 import os
+import threading
 import pandas as pd
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse
@@ -32,9 +33,34 @@ app.add_middleware(
 # Include API Router
 app.include_router(router, prefix=settings.API_V1_STR)
 
-# Seed Initial Data if empty
+_db_init_lock = threading.Lock()
+_db_initialized = False
+
+
+def ensure_db_initialized():
+    """Seed initial SOC data once per process (supports serverless cold starts)."""
+    global _db_initialized
+    if _db_initialized:
+        return
+    with _db_init_lock:
+        if _db_initialized:
+            return
+        _seed_initial_data()
+        _db_initialized = True
+
+
 @app.on_event("startup")
 def init_db_data():
+    ensure_db_initialized()
+
+
+@app.middleware("http")
+async def _ensure_db_middleware(request: Request, call_next):
+    ensure_db_initialized()
+    return await call_next(request)
+
+
+def _seed_initial_data():
     db = SessionLocal()
     try:
         # Seed Vulnerabilities if empty
