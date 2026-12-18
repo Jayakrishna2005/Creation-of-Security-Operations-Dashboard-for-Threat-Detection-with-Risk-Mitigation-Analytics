@@ -5,6 +5,7 @@
    ============================================================ */
 
 const { useState, useEffect, useRef, useMemo, useCallback } = React;
+const SentinelLanguageSwitcher = window.SentinelLanguageSwitcher || function () { return null; };
 
 /* ══════════════════════════════════════════════════════════════
    1. AUDIO SYNTHESIS SOUND ENGINE (Web Audio API)
@@ -3296,6 +3297,7 @@ function MagicalLampLogin({ onLoginSuccess, soundMuted, onToggleSound }) {
         </div>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+          <SentinelLanguageSwitcher />
           <div style={{
             display: 'flex',
             alignItems: 'center',

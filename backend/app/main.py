@@ -233,6 +233,10 @@ def serve_sentinel_data_js():
 def serve_sentinel_style_css():
     return FileResponse(_get_file("sentinelStyle.css"), media_type="text/css", headers=NO_CACHE_HEADERS)
 
+@app.get("/i18n.js")
+def serve_i18n_js():
+    return FileResponse(_get_file("i18n.js"), media_type="application/javascript", headers=NO_CACHE_HEADERS)
+
 @app.get("/health")
 def health_check():
     return {

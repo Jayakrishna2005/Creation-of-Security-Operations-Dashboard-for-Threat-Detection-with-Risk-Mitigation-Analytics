@@ -5,6 +5,7 @@
    ============================================================ */
 
 const { useState, useEffect, useRef, useMemo, useCallback } = React;
+const SentinelLanguageSwitcher = window.SentinelLanguageSwitcher || function () { return null; };
 
 const NAV_VIEWS = [
   { id: 'overview', label: 'Overview', icon: '📊', module: 'Hub' },
@@ -2085,6 +2086,7 @@ function DashboardApp() {
         </form>
 
         <div className="topbar-controls">
+          <SentinelLanguageSwitcher />
           <select
             className="select-ctrl"
             aria-label="Time range"

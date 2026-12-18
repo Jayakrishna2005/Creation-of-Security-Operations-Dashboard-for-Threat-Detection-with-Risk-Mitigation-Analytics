@@ -4,6 +4,7 @@
    ============================================================ */
 
 const { useState, useEffect, useRef } = React;
+const SentinelLanguageSwitcher = window.SentinelLanguageSwitcher || function () { return null; };
 
 const AGGREGATION_TOKENS = [
   { raw: '2026-12-04T08:41:02Z splunk-siem src=185.220.101.44 user=admin auth=FAIL', mitre: 'T1110 · Brute Force', tone: 'amber' },
@@ -564,6 +565,7 @@ function LandingApp() {
         </nav>
 
         <div className="nav-actions">
+          <SentinelLanguageSwitcher />
           <button
             type="button"
             className="control-pill hide-mobile"
