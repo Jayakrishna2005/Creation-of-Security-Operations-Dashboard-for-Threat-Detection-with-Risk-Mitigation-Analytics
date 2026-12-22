@@ -1357,7 +1357,7 @@ function renderCopilotText(text) {
 }
 
 /* ── View 7: Threat Map (Lazy 3D Globe + 2D Map Toggle) ───── */
-function ThreatMapView({ severityFilter, calmMode, onFilterBySeverity }) {
+function ThreatMapView({ severityFilter, timeRange, calmMode, onFilterBySeverity }) {
   const [arcs, setArcs] = useState([]);
   const [loading, setLoading] = useState(true);
   const [mode, setMode] = useState(() => (calmMode || window.innerWidth <= 768 ? '2d' : '3d'));
@@ -1373,7 +1373,10 @@ function ThreatMapView({ severityFilter, calmMode, onFilterBySeverity }) {
     (async () => {
       setLoading(true);
       try {
-        const qs = severityFilter && severityFilter !== 'all' ? `?severity=${severityFilter}` : '';
+        const params = new URLSearchParams();
+        if (severityFilter && severityFilter !== 'all') params.set('severity', severityFilter);
+        if (timeRange && timeRange !== 'all') params.set('time_range', timeRange);
+        const qs = params.toString() ? `?${params.toString()}` : '';
         const res = await fetch(`/api/soc/threat-map${qs}`);
         if (res.ok) {
           const json = await res.json();
@@ -1384,7 +1387,7 @@ function ThreatMapView({ severityFilter, calmMode, onFilterBySeverity }) {
       }
     })();
     return () => { active = false; };
-  }, [severityFilter]);
+  }, [severityFilter, timeRange]);
 
   useEffect(() => {
     let active = true;
@@ -1896,11 +1899,12 @@ function DashboardApp() {
     fetchDashboardData();
   }, [fetchDashboardData]);
 
-  // Debounced Live Feed Polling (every 6s)
+  // Debounced Live Feed Polling (every 6s, scoped to active time_range)
   useEffect(() => {
     const timer = setInterval(async () => {
       try {
-        const res = await fetch('/api/soc/live-events');
+        const qs = filters.time_range ? `?time_range=${encodeURIComponent(filters.time_range)}` : '';
+        const res = await fetch(`/api/soc/live-events${qs}`);
         if (!res.ok) return;
         const data = await res.json();
         if (data.event) {
@@ -1912,7 +1916,7 @@ function DashboardApp() {
       } catch (e) {}
     }, 6000);
     return () => clearInterval(timer);
-  }, []);
+  }, [filters.time_range]);
 
   const handleRoleSwitch = (nextRole) => {
     setRole(nextRole);
@@ -2362,6 +2366,7 @@ function DashboardApp() {
         {activeView === 'threat-map' && (
           <ThreatMapView
             severityFilter={filters.severity}
+            timeRange={filters.time_range}
             calmMode={calmMode}
             onFilterBySeverity={(sev) => handleDrillDown('detections', { severity: sev, label: `Threat Map: ${sev}` })}
           />

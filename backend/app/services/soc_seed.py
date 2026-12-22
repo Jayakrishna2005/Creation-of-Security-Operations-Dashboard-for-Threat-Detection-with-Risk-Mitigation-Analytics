@@ -497,6 +497,264 @@ SEEDED_EVENTS = [
         ],
         "incident_id": "INC-2026-1038",
         "raw_log": "2026-12-02T18:05:12Z okta-iam actor=a.patel outcome=FAILURE reason=MFA_DENIED src=109.234.35.12 geo=UA new_country=true"
+    },
+    # ── Additional events spanning 2–6 days ago (visible in 7d & 30d) ──
+    {
+        "event_id": "EVT-8912",
+        "timestamp": "2026-12-02 05:14:22",
+        "hours_ago": 52.0,
+        "source": "CrowdStrike Falcon EDR",
+        "source_type": "logs",
+        "asset": "eng-k8s-04 (10.20.4.18)",
+        "asset_tier": "Tier 2",
+        "source_ip": "198.51.100.77",
+        "destination_ip": "10.20.4.18",
+        "country": "Poland",
+        "new_country": True,
+        "username": "kube-svc",
+        "login_status": "Failure",
+        "event_type": "Container Escape Probe",
+        "threat_category": "Privilege Escalation",
+        "severity": "high",
+        "confidence": 91.2,
+        "confidence_range": 2.1,
+        "anomaly_score": 82.4,
+        "risk_score": 79.5,
+        "tactic": "Execution",
+        "technique": "T1059",
+        "signature": "Privileged Namespace Exec Attempt",
+        "indicators": ["hostPID mount requested", "Unsigned helper binary"],
+        "why_flagged": [
+            "Container process attempted to mount host /proc filesystem",
+            "Execution originated outside approved CI/CD deployment window"
+        ],
+        "incident_id": "INC-2026-1022",
+        "raw_log": "2026-12-02T05:14:22Z edr-falcon host=eng-k8s-04 user=kube-svc action=block reason=HOST_NS_ESCAPE src=198.51.100.77"
+    },
+    {
+        "event_id": "EVT-8840",
+        "timestamp": "2026-11-30 21:08:55",
+        "hours_ago": 84.0,
+        "source": "Okta Workforce Identity",
+        "source_type": "logs",
+        "asset": "hr-sso-gw (10.10.2.15)",
+        "asset_tier": "Tier 2",
+        "source_ip": "91.199.212.52",
+        "destination_ip": "10.10.2.15",
+        "country": "Poland",
+        "new_country": True,
+        "username": "cloud.admin",
+        "login_status": "Success",
+        "event_type": "IAM Access Key Created (Unusual Geo)",
+        "threat_category": "Credential Access",
+        "severity": "high",
+        "confidence": 93.1,
+        "confidence_range": 1.9,
+        "anomaly_score": 85.0,
+        "risk_score": 83.2,
+        "tactic": "Credential Access",
+        "technique": "T1078",
+        "signature": "Long-Lived Cloud API Key Generated",
+        "indicators": ["New country: Poland", "Admin role policy attached"],
+        "why_flagged": [
+            "High-privilege API key created immediately after login from Poland",
+            "No corresponding change ticket found in ITSM workflow"
+        ],
+        "incident_id": "INC-2026-1022",
+        "raw_log": "2026-11-30T21:08:55Z okta-iam actor=cloud.admin event=iam.key.create src=91.199.212.52 geo=PL mfa=bypassed"
+    },
+    {
+        "event_id": "EVT-8755",
+        "timestamp": "2026-11-29 11:22:09",
+        "hours_ago": 118.0,
+        "source": "Palo Alto NGFW",
+        "source_type": "logs",
+        "asset": "dmz-web-02 (172.16.10.22)",
+        "asset_tier": "Tier 3",
+        "source_ip": "185.220.101.5",
+        "destination_ip": "172.16.10.22",
+        "country": "Germany",
+        "new_country": False,
+        "username": "system",
+        "login_status": "N/A",
+        "event_type": "Tor Exit Node HTTP Fuzzing",
+        "threat_category": "Reconnaissance",
+        "severity": "medium",
+        "confidence": 84.7,
+        "confidence_range": 3.0,
+        "anomaly_score": 58.6,
+        "risk_score": 49.0,
+        "tactic": "Discovery",
+        "technique": "T1046",
+        "signature": "Tor Exit Node Path Enumeration",
+        "indicators": ["Known Tor exit IP", "312 404 responses in 2m"],
+        "why_flagged": [
+            "Automated directory brute-force against /admin and /.env endpoints",
+            "Source IP matches active Tor exit node intelligence feed"
+        ],
+        "incident_id": "INC-2026-1028",
+        "raw_log": "2026-11-29T11:22:09Z pan-ngfw action=deny src=185.220.101.5 dst=172.16.10.22 uri=/.env status=404"
+    },
+    {
+        "event_id": "EVT-8690",
+        "timestamp": "2026-11-28 07:15:40",
+        "hours_ago": 146.0,
+        "source": "Splunk Enterprise SIEM",
+        "source_type": "logs",
+        "asset": "corp-dc-01 (10.0.0.1)",
+        "asset_tier": "Tier 1",
+        "source_ip": "192.168.12.44",
+        "destination_ip": "10.0.0.1",
+        "country": "United States",
+        "new_country": False,
+        "username": "svc_sql",
+        "login_status": "Failure",
+        "event_type": "Repeated Kerberos Pre-Auth Failure",
+        "threat_category": "Brute Force",
+        "severity": "medium",
+        "confidence": 81.5,
+        "confidence_range": 3.4,
+        "anomaly_score": 61.2,
+        "risk_score": 56.4,
+        "tactic": "Credential Access",
+        "technique": "T1110",
+        "signature": "Event 4771 Failure Spike",
+        "indicators": ["14 failed pre-auth tickets", "Service account lock risk"],
+        "why_flagged": [
+            "Service account svc_sql generated abnormal Kerberos error bursts",
+            "Deviation of 3.6σ above 14-day authentication baseline"
+        ],
+        "incident_id": "INC-2026-1038",
+        "raw_log": "2026-11-28T07:15:40Z splunk-siem event=4771 user=svc_sql src=192.168.12.44 status=0x18 count=14"
+    },
+    # ── Additional events spanning 10–26 days ago (visible in 30d only) ──
+    {
+        "event_id": "EVT-8410",
+        "timestamp": "2026-11-24 09:04:11",
+        "hours_ago": 240.0,
+        "source": "Palo Alto NGFW",
+        "source_type": "logs",
+        "asset": "edge-gw-01 (10.0.0.254)",
+        "asset_tier": "Tier 1",
+        "source_ip": "194.26.135.11",
+        "destination_ip": "10.0.0.254",
+        "country": "Netherlands",
+        "new_country": True,
+        "username": "system",
+        "login_status": "N/A",
+        "event_type": "JNDI Log4Shell Payload Probe",
+        "threat_category": "Initial Access",
+        "severity": "critical",
+        "confidence": 96.2,
+        "confidence_range": 1.4,
+        "anomaly_score": 91.5,
+        "risk_score": 88.9,
+        "tactic": "Initial Access",
+        "technique": "T1190",
+        "signature": "CVE-2021-44228 JNDI Lookup Header",
+        "indicators": ["${jndi:ldap://...} header", "Known scanner IP"],
+        "why_flagged": [
+            "HTTP User-Agent contained obfuscated JNDI LDAP exploit payload",
+            "Source IP flagged on CISA & AlienVault active exploit blocklist"
+        ],
+        "incident_id": "INC-2026-1014",
+        "raw_log": "2026-11-24T09:04:11Z pan-ngfw action=drop src=194.26.135.11 dst=10.0.0.254 threat=log4shell-jndi"
+    },
+    {
+        "event_id": "EVT-8205",
+        "timestamp": "2026-11-19 08:30:00",
+        "hours_ago": 360.0,
+        "source": "Okta Workforce Identity",
+        "source_type": "logs",
+        "asset": "hr-sso-gw (10.10.2.15)",
+        "asset_tier": "Tier 2",
+        "source_ip": "103.89.14.202",
+        "destination_ip": "10.10.2.15",
+        "country": "Singapore",
+        "new_country": True,
+        "username": "m.chen",
+        "login_status": "Failure",
+        "event_type": "Phishing Relay Credential Replay",
+        "threat_category": "Credential Access",
+        "severity": "medium",
+        "confidence": 87.0,
+        "confidence_range": 2.6,
+        "anomaly_score": 68.3,
+        "risk_score": 61.5,
+        "tactic": "Credential Access",
+        "technique": "T1078",
+        "signature": "Legacy TLS Replay Attempt",
+        "indicators": ["Deprecated TLS 1.0 client", "New country: Singapore"],
+        "why_flagged": [
+            "Sign-in attempted with replayed session cookie over deprecated TLS 1.0",
+            "Impossible travel detected relative to prior US West authentication"
+        ],
+        "incident_id": "INC-2026-1014",
+        "raw_log": "2026-11-19T08:30:00Z okta-iam actor=m.chen outcome=FAILURE src=103.89.14.202 geo=SG tls=1.0"
+    },
+    {
+        "event_id": "EVT-8088",
+        "timestamp": "2026-11-13 23:12:48",
+        "hours_ago": 490.0,
+        "source": "CrowdStrike Falcon EDR",
+        "source_type": "logs",
+        "asset": "ws-finance-50 (192.168.1.50)",
+        "asset_tier": "Tier 1",
+        "source_ip": "192.168.1.50",
+        "destination_ip": "89.248.163.78",
+        "country": "Romania",
+        "new_country": True,
+        "username": "r.kumar",
+        "login_status": "N/A",
+        "event_type": "Suspicious Macro Archive Download",
+        "threat_category": "Malware",
+        "severity": "high",
+        "confidence": 88.9,
+        "confidence_range": 2.3,
+        "anomaly_score": 77.2,
+        "risk_score": 74.8,
+        "tactic": "Execution",
+        "technique": "T1059",
+        "signature": "Office Macro Spawned Curl",
+        "indicators": ["WINWORD.EXE -> curl.exe", "Quarantined payload"],
+        "why_flagged": [
+            "Word macro spawned command-line downloader to known botnet host",
+            "File quarantined by EDR before persistence could establish"
+        ],
+        "incident_id": "INC-2026-1014",
+        "raw_log": "2026-11-13T23:12:48Z edr-falcon host=ws-finance-50 parent=WINWORD.EXE child=curl.exe dst=89.248.163.78"
+    },
+    {
+        "event_id": "EVT-7941",
+        "timestamp": "2026-11-08 13:45:19",
+        "hours_ago": 620.0,
+        "source": "Splunk Enterprise SIEM",
+        "source_type": "logs",
+        "asset": "dmz-web-02 (172.16.10.22)",
+        "asset_tier": "Tier 3",
+        "source_ip": "159.89.112.64",
+        "destination_ip": "172.16.10.22",
+        "country": "Canada",
+        "new_country": False,
+        "username": "system",
+        "login_status": "N/A",
+        "event_type": "External Vulnerability Scanner Sweep",
+        "threat_category": "Reconnaissance",
+        "severity": "low",
+        "confidence": 79.4,
+        "confidence_range": 3.5,
+        "anomaly_score": 31.0,
+        "risk_score": 24.5,
+        "tactic": "Discovery",
+        "technique": "T1046",
+        "signature": "Periodic Shodan-Style Banner Grab",
+        "indicators": ["TCP 80/443 banner grab", "No exploit payload"],
+        "why_flagged": [
+            "Low-volume banner fingerprinting across public DMZ interface",
+            "No follow-on exploitation or authentication activity observed"
+        ],
+        "incident_id": "INC-2026-1028",
+        "raw_log": "2026-11-08T13:45:19Z splunk-siem action=allow src=159.89.112.64 dst=172.16.10.22 port=443 note=banner_grab"
     }
 ]
 
@@ -526,6 +784,7 @@ SEEDED_INCIDENTS = [
         "mitre_techniques": ["T1190", "T1059", "T1071", "T1486"],
         "assigned_analyst": "SOC Lead Analyst",
         "created_at": "2026-12-04 08:42:05",
+        "hours_ago": 0.2,
         "summary": "Adversary probed CVE-2024-3400 on edge-gw-01, pivoted to ws-finance-50, established TLS C2 to 185.56.80.14, and attempted volume shadow copy deletion.",
         "timeline": [
             {"time": "08:42:05", "stage": "Initial Access", "detail": "CVE-2024-3400 command injection probe detected on edge-gw-01 (T1190)."},
@@ -584,6 +843,7 @@ SEEDED_INCIDENTS = [
         "mitre_techniques": ["T1110", "T1078", "T1558"],
         "assigned_analyst": "Tier-2 Analyst",
         "created_at": "2026-12-04 06:18:40",
+        "hours_ago": 3.2,
         "summary": "Coordinated credential spray targeting corporate Okta & AD accounts from new countries (Romania, Brazil, Ukraine) with MFA push fatigue indicators.",
         "timeline": [
             {"time": "06:18:40", "stage": "Impossible Travel", "detail": "m.vance login attempt from Brazil 14m after US session (T1078)."},
@@ -632,6 +892,7 @@ SEEDED_INCIDENTS = [
         "mitre_techniques": ["T1048", "T1071"],
         "assigned_analyst": "Tier-2 Analyst",
         "created_at": "2026-12-04 07:55:19",
+        "hours_ago": 1.5,
         "summary": "Worker pod transmitting 1,420 base64-encoded DNS TXT queries/min to external resolver 91.240.118.210.",
         "timeline": [
             {"time": "07:55:19", "stage": "Exfiltration Anomaly", "detail": "Isolation Forest flagged 18x DNS TXT query rate (T1048)."}
@@ -674,6 +935,7 @@ SEEDED_INCIDENTS = [
         "mitre_techniques": ["T1059", "T1110"],
         "assigned_analyst": "Unassigned",
         "created_at": "2026-12-04 03:45:10",
+        "hours_ago": 5.7,
         "summary": "Developer workstation executed encoded PowerShell ADSearcher query following failed German VPN probe.",
         "timeline": [
             {"time": "22:10:03", "stage": "Credential Probe", "detail": "12 failed VPN auth attempts from Germany (T1110)."},
@@ -716,6 +978,7 @@ SEEDED_INCIDENTS = [
         "mitre_techniques": ["T1046"],
         "assigned_analyst": "Auto-SOAR",
         "created_at": "2026-12-03 14:20:44",
+        "hours_ago": 19.0,
         "summary": "External scanner probed 48 TCP ports on dmz-web-02; all connection attempts blocked cleanly by NGFW.",
         "timeline": [
             {"time": "14:20:44", "stage": "Discovery", "detail": "Port sweep blocked automatically by perimeter firewall (T1046)."}
@@ -733,18 +996,110 @@ SEEDED_INCIDENTS = [
                 {"source": "l1", "target": "l2", "label": "Blocked Scan"}
             ]
         }
+    },
+    {
+        "id": "INC-2026-1022",
+        "title": "Cloud IAM Privilege Escalation & Container Escape Probe",
+        "severity": "high",
+        "status": "Under Investigation",
+        "risk_score": 83.2,
+        "risk_breakdown": {
+            "threat_severity": 8.4,
+            "asset_criticality": 0.85,
+            "vulnerability_exposure": 0.78,
+            "formula_text": "8.4 × 0.85 × 0.78 = 83.2"
+        },
+        "source_ip": "91.199.212.52",
+        "affected_assets": [
+            {"hostname": "hr-sso-gw", "ip": "10.10.2.15", "tier": "Tier 2 (Identity)", "os": "Linux"},
+            {"hostname": "eng-k8s-04", "ip": "10.20.4.18", "tier": "Tier 2 (Compute)", "os": "Ubuntu / K8s"}
+        ],
+        "cves": [{"id": "CVE-2024-21626", "cvss": 8.6, "note": "runc container breakout"}],
+        "tactic": "Credential Access",
+        "mitre_techniques": ["T1078", "T1059"],
+        "assigned_analyst": "Tier-2 Analyst",
+        "created_at": "2026-11-30 21:08:55",
+        "hours_ago": 84.0,
+        "summary": "Unusual API key creation from Poland followed by a privileged container namespace escape attempt on eng-k8s-04.",
+        "timeline": [
+            {"time": "21:08:55", "stage": "Credential Access", "detail": "cloud.admin created long-lived API key from Poland (T1078)."},
+            {"time": "05:14:22", "stage": "Execution", "detail": "Container process attempted hostPID mount on eng-k8s-04 (T1059)."}
+        ],
+        "playbook": [
+            {"id": "pb-601", "action": "Contain", "label": "Revoke Stolen IAM Access Key", "impact": "Stops unauthorized cloud API calls", "done": False},
+            {"id": "pb-602", "action": "Contain", "label": "Cordon eng-k8s-04 Node", "impact": "Prevents lateral pod movement", "done": False}
+        ],
+        "notes": [],
+        "correlation_graph": {
+            "nodes": [
+                {"id": "c1", "label": "91.199.212.52", "kind": "external_ip", "risk": "high"},
+                {"id": "c2", "label": "hr-sso-gw", "kind": "asset", "risk": "high"},
+                {"id": "c3", "label": "eng-k8s-04", "kind": "asset", "risk": "high"}
+            ],
+            "edges": [
+                {"source": "c1", "target": "c2", "label": "IAM Key Create"},
+                {"source": "c2", "target": "c3", "label": "Namespace Probe"}
+            ]
+        }
+    },
+    {
+        "id": "INC-2026-1014",
+        "title": "Log4Shell Probe & Legacy TLS Credential Replay Campaign",
+        "severity": "medium",
+        "status": "Under Investigation",
+        "risk_score": 68.4,
+        "risk_breakdown": {
+            "threat_severity": 6.9,
+            "asset_criticality": 0.75,
+            "vulnerability_exposure": 0.70,
+            "formula_text": "6.9 × 0.75 × 0.70 = 68.4"
+        },
+        "source_ip": "194.26.135.11",
+        "affected_assets": [
+            {"hostname": "edge-gw-01", "ip": "10.0.0.254", "tier": "Tier 1 (Perimeter)", "os": "PAN-OS 11.0.2"},
+            {"hostname": "hr-sso-gw", "ip": "10.10.2.15", "tier": "Tier 2 (Identity)", "os": "Linux"}
+        ],
+        "cves": [{"id": "CVE-2021-44228", "cvss": 10.0, "note": "Log4j JNDI lookup"}],
+        "tactic": "Initial Access",
+        "mitre_techniques": ["T1190", "T1078"],
+        "assigned_analyst": "SOC Manager",
+        "created_at": "2026-11-19 08:30:00",
+        "hours_ago": 360.0,
+        "summary": "Earlier multi-week reconnaissance campaign combining JNDI exploit probes and a replayed SSO session over deprecated TLS 1.0.",
+        "timeline": [
+            {"time": "08:30:00", "stage": "Credential Access", "detail": "Replayed TLS 1.0 session blocked for m.chen from Singapore."},
+            {"time": "09:04:11", "stage": "Initial Access", "detail": "JNDI Log4Shell payload dropped at perimeter gateway (T1190)."}
+        ],
+        "playbook": [
+            {"id": "pb-701", "action": "Contain", "label": "Disable Legacy TLS 1.0/1.1", "impact": "Eliminates downgrade replay path", "done": False},
+            {"id": "pb-702", "action": "Contain", "label": "Block Scanner Subnet 194.26.135.0/24", "impact": "Halts recurring exploit probes", "done": False}
+        ],
+        "notes": [],
+        "correlation_graph": {
+            "nodes": [
+                {"id": "p1", "label": "194.26.135.11", "kind": "external_ip", "risk": "high"},
+                {"id": "p2", "label": "edge-gw-01", "kind": "asset", "risk": "medium"},
+                {"id": "p3", "label": "hr-sso-gw", "kind": "asset", "risk": "medium"}
+            ],
+            "edges": [
+                {"source": "p1", "target": "p2", "label": "JNDI Probe"},
+                {"source": "p2", "target": "p3", "label": "Session Replay"}
+            ]
+        }
     }
 ]
 
 # ── 5. THREAT MAP ARCS (3D GLOBE + 2D MAP) ─────────────────────
 THREAT_MAP_ARCS = [
-    {"id": "arc-1", "from_city": "Moscow, RU", "from_lat": 55.75, "from_lon": 37.61, "to_city": "New York HQ", "to_lat": 40.71, "to_lon": -74.0, "severity": "critical", "label": "LockBit C2 & Ransomware (103.21.244.9)", "volume": "48.2 MB"},
-    {"id": "arc-2", "from_city": "Bucharest, RO", "from_lat": 44.42, "from_lon": 26.10, "to_city": "Ashburn DC", "to_lat": 39.04, "to_lon": -77.48, "severity": "critical", "label": "APT29 Password Spray (45.142.212.33)", "volume": "19 auths"},
-    {"id": "arc-3", "from_city": "Shanghai, CN", "from_lat": 31.23, "from_lon": 121.47, "to_city": "San Jose Edge", "to_lat": 37.33, "to_lon": -121.88, "severity": "critical", "label": "CVE-2024-3400 Exploit Probe", "volume": "12 probes"},
-    {"id": "arc-4", "from_city": "Amsterdam, NL", "from_lat": 52.36, "from_lon": 4.90, "to_city": "San Jose Edge", "to_lat": 37.33, "to_lon": -121.88, "severity": "high", "label": "DNS TXT Exfiltration (91.240.118.210)", "volume": "1,420 q/m"},
-    {"id": "arc-5", "from_city": "Sao Paulo, BR", "from_lat": -23.55, "from_lon": -46.63, "to_city": "New York HQ", "to_lat": 40.71, "to_lon": -74.0, "severity": "high", "label": "Impossible Travel Login (177.84.19.202)", "volume": "4 auths"},
-    {"id": "arc-6", "from_city": "Frankfurt, DE", "from_lat": 50.11, "from_lon": 8.68, "to_city": "Ashburn DC", "to_lat": 39.04, "to_lon": -77.48, "severity": "medium", "label": "VPN Dictionary Probe (195.123.220.88)", "volume": "12 auths"},
-    {"id": "arc-7", "from_city": "San Francisco, US", "from_lat": 37.77, "from_lon": -122.41, "to_city": "Ashburn DC", "to_lat": 39.04, "to_lon": -77.48, "severity": "low", "label": "Blocked DMZ Port Sweep", "volume": "48 ports"}
+    {"id": "arc-1", "hours_ago": 0.2, "from_city": "Moscow, RU", "from_lat": 55.75, "from_lon": 37.61, "to_city": "New York HQ", "to_lat": 40.71, "to_lon": -74.0, "severity": "critical", "label": "LockBit C2 & Ransomware (103.21.244.9)", "volume": "48.2 MB"},
+    {"id": "arc-2", "hours_ago": 0.8, "from_city": "Bucharest, RO", "from_lat": 44.42, "from_lon": 26.10, "to_city": "Ashburn DC", "to_lat": 39.04, "to_lon": -77.48, "severity": "critical", "label": "APT29 Password Spray (45.142.212.33)", "volume": "19 auths"},
+    {"id": "arc-3", "hours_ago": 0.3, "from_city": "Shanghai, CN", "from_lat": 31.23, "from_lon": 121.47, "to_city": "San Jose Edge", "to_lat": 37.33, "to_lon": -121.88, "severity": "critical", "label": "CVE-2024-3400 Exploit Probe", "volume": "12 probes"},
+    {"id": "arc-4", "hours_ago": 1.5, "from_city": "Amsterdam, NL", "from_lat": 52.36, "from_lon": 4.90, "to_city": "San Jose Edge", "to_lat": 37.33, "to_lon": -121.88, "severity": "high", "label": "DNS TXT Exfiltration (91.240.118.210)", "volume": "1,420 q/m"},
+    {"id": "arc-5", "hours_ago": 3.2, "from_city": "Sao Paulo, BR", "from_lat": -23.55, "from_lon": -46.63, "to_city": "New York HQ", "to_lat": 40.71, "to_lon": -74.0, "severity": "high", "label": "Impossible Travel Login (177.84.19.202)", "volume": "4 auths"},
+    {"id": "arc-6", "hours_ago": 5.7, "from_city": "Frankfurt, DE", "from_lat": 50.11, "from_lon": 8.68, "to_city": "Ashburn DC", "to_lat": 39.04, "to_lon": -77.48, "severity": "medium", "label": "VPN Dictionary Probe (195.123.220.88)", "volume": "12 auths"},
+    {"id": "arc-7", "hours_ago": 19.0, "from_city": "San Francisco, US", "from_lat": 37.77, "from_lon": -122.41, "to_city": "Ashburn DC", "to_lat": 39.04, "to_lon": -77.48, "severity": "low", "label": "Blocked DMZ Port Sweep", "volume": "48 ports"},
+    {"id": "arc-8", "hours_ago": 84.0, "from_city": "Warsaw, PL", "from_lat": 52.23, "from_lon": 21.01, "to_city": "Ashburn DC", "to_lat": 39.04, "to_lon": -77.48, "severity": "high", "label": "Cloud IAM Key Creation (91.199.212.52)", "volume": "1 admin key"},
+    {"id": "arc-9", "hours_ago": 360.0, "from_city": "Singapore, SG", "from_lat": 1.35, "from_lon": 103.82, "to_city": "San Jose Edge", "to_lat": 37.33, "to_lon": -121.88, "severity": "medium", "label": "TLS 1.0 Session Replay (103.89.14.202)", "volume": "6 replays"}
 ]
 
 # ── 6. NATURAL LANGUAGE QUERY PARSER ───────────────────────────

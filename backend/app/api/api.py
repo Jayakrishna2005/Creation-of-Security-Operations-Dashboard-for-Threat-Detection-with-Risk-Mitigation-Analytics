@@ -719,6 +719,31 @@ def _filter_events(
         out.append(ev)
     return out
 
+def _max_hours_for_range(time_range: Optional[str]) -> Optional[float]:
+    return {"1h": 1.0, "24h": 24.0, "7d": 168.0, "30d": 720.0}.get((time_range or "").lower())
+
+def _filter_incidents(
+    incidents: List[Dict[str, Any]],
+    severity: Optional[str] = None,
+    tactic: Optional[str] = None,
+    asset: Optional[str] = None,
+    time_range: Optional[str] = None
+) -> List[Dict[str, Any]]:
+    max_hours = _max_hours_for_range(time_range)
+    items = []
+    for inc in incidents:
+        if severity and severity != "all" and inc["severity"] != severity.lower():
+            continue
+        if tactic and tactic != "all" and inc["tactic"].lower() != tactic.lower():
+            continue
+        if asset and asset != "all":
+            if not any(asset.lower() in a["hostname"].lower() or asset.lower() in a["ip"].lower() for a in inc["affected_assets"]):
+                continue
+        if max_hours is not None and inc.get("hours_ago", 0) > max_hours:
+            continue
+        items.append(inc)
+    return items
+
 @router.get("/soc/overview")
 def get_soc_overview(
     time_range: str = "24h",
@@ -728,12 +753,19 @@ def get_soc_overview(
     tactic: Optional[str] = None
 ):
     filtered_evts = _filter_events(SEEDED_EVENTS, severity=severity, asset=asset, source=source, tactic=tactic, time_range=time_range)
-    open_incs = [i for i in SEEDED_INCIDENTS if i["status"] != "Contained"]
-    if severity and severity != "all":
-        open_incs = [i for i in open_incs if i["severity"] == severity.lower()]
+    filtered_incs = _filter_incidents(SEEDED_INCIDENTS, severity=severity, tactic=tactic, asset=asset, time_range=time_range)
+    open_incs = [i for i in filtered_incs if i["status"] != "Contained"]
 
     avg_risk = round(sum(e["risk_score"] for e in filtered_evts) / max(1, len(filtered_evts)), 1)
     posture_score = max(42, min(98, round(100 - avg_risk * 0.28, 1)))
+
+    response_times = {
+        "1h": (3.1, 8.4),
+        "24h": (4.2, 11.8),
+        "7d": (5.6, 14.3),
+        "30d": (6.8, 17.5)
+    }
+    mttd_minutes, mttr_minutes = response_times.get((time_range or "24h").lower(), (4.2, 11.8))
 
     trends_map = {
         "1h": {"labels": ["08:20", "08:30", "08:40", "08:50", "09:00", "09:15"], "critical": [1, 1, 2, 1, 2, 3], "high": [2, 3, 2, 4, 3, 2], "normal": [120, 134, 128, 142, 150, 165]},
@@ -747,19 +779,33 @@ def get_soc_overview(
     for e in filtered_evts:
         dist_counts[e["threat_category"]] = dist_counts.get(e["threat_category"], 0) + 1
 
-    top_assets = [
-        {"asset": "ws-finance-50 (192.168.1.50)", "tier": "Tier 1", "risk": 96.4, "severity": "critical", "active_alerts": 3},
-        {"asset": "edge-gw-01 (10.0.0.254)", "tier": "Tier 1", "risk": 93.5, "severity": "critical", "active_alerts": 2},
-        {"asset": "corp-dc-01 (10.0.0.1)", "tier": "Tier 1", "risk": 91.0, "severity": "critical", "active_alerts": 4},
-        {"asset": "eng-k8s-04 (10.20.4.18)", "tier": "Tier 2", "risk": 78.2, "severity": "high", "active_alerts": 2},
-        {"asset": "hr-sso-gw (10.10.2.15)", "tier": "Tier 2", "risk": 74.0, "severity": "high", "active_alerts": 1}
-    ]
+    # Dynamically derive Top Risky Assets from the filtered events
+    sev_rank = {"critical": 4, "high": 3, "medium": 2, "low": 1}
+    asset_map: Dict[str, Dict[str, Any]] = {}
+    for e in filtered_evts:
+        a = e["asset"]
+        cur = asset_map.get(a)
+        if not cur:
+            asset_map[a] = {
+                "asset": a,
+                "tier": e.get("asset_tier", "Tier 2"),
+                "risk": e["risk_score"],
+                "severity": e["severity"],
+                "active_alerts": 1
+            }
+        else:
+            cur["active_alerts"] += 1
+            if e["risk_score"] > cur["risk"]:
+                cur["risk"] = e["risk_score"]
+            if sev_rank.get(e["severity"].lower(), 0) > sev_rank.get(cur["severity"].lower(), 0):
+                cur["severity"] = e["severity"]
+    top_assets = sorted(asset_map.values(), key=lambda x: x["risk"], reverse=True)[:5]
 
     return {
         "kpis": {
             "open_incidents": len(open_incs),
-            "mttd_minutes": 4.2,
-            "mttr_minutes": 11.8,
+            "mttd_minutes": mttd_minutes,
+            "mttr_minutes": mttr_minutes,
             "overall_risk_score": avg_risk,
             "security_posture_score": posture_score,
             "total_events_analyzed": len(filtered_evts) * 142
@@ -771,9 +817,10 @@ def get_soc_overview(
     }
 
 @router.get("/soc/live-events")
-def get_soc_live_events():
+def get_soc_live_events(time_range: Optional[str] = None):
     import random
-    base = random.choice(SEEDED_EVENTS)
+    pool = _filter_events(SEEDED_EVENTS, time_range=time_range) if time_range else SEEDED_EVENTS
+    base = random.choice(pool or SEEDED_EVENTS)
     return {
         "event": {
             **base,
@@ -845,18 +892,10 @@ def get_soc_events(
 def get_soc_incidents(
     severity: Optional[str] = None,
     tactic: Optional[str] = None,
-    asset: Optional[str] = None
+    asset: Optional[str] = None,
+    time_range: Optional[str] = None
 ):
-    items = []
-    for inc in SEEDED_INCIDENTS:
-        if severity and severity != "all" and inc["severity"] != severity.lower():
-            continue
-        if tactic and tactic != "all" and inc["tactic"].lower() != tactic.lower():
-            continue
-        if asset and asset != "all":
-            if not any(asset.lower() in a["hostname"].lower() or asset.lower() in a["ip"].lower() for a in inc["affected_assets"]):
-                continue
-        items.append(inc)
+    items = _filter_incidents(SEEDED_INCIDENTS, severity=severity, tactic=tactic, asset=asset, time_range=time_range)
     items.sort(key=lambda x: x["risk_score"], reverse=True)
     return {
         "formula": "Risk = Threat Severity × Asset Criticality × Vulnerability Exposure",
@@ -905,10 +944,13 @@ def add_soc_incident_note(incident_id: str, payload: Dict[str, Any]):
     return {"success": True, "notes": inc["notes"]}
 
 @router.get("/soc/threat-map")
-def get_soc_threat_map(severity: Optional[str] = None):
+def get_soc_threat_map(severity: Optional[str] = None, time_range: Optional[str] = None):
     arcs = THREAT_MAP_ARCS
+    max_hours = _max_hours_for_range(time_range)
     if severity and severity != "all":
         arcs = [a for a in arcs if a["severity"] == severity.lower()]
+    if max_hours is not None:
+        arcs = [a for a in arcs if a.get("hours_ago", 0) <= max_hours]
     return {"arcs": arcs}
 
 @router.post("/soc/nl-query")
